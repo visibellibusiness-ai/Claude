@@ -83,7 +83,8 @@ def to_matches(data: dict, events: list[str] | None = None) -> list[Match]:
         winner = ""
         if m.get("status") == "final" and not tbd:
             winner = "a" if a.get("winner") else "b" if b.get("winner") else ""
-        label = m.get("roundLabel", "").strip().lower()
+        # il sito scrive "Semi-Finals" con il trattino (e "Finals" al plurale): si normalizza
+        label = " ".join(m.get("roundLabel", "").lower().replace("-", " ").replace("_", " ").split())
         out.append(
             Match(
                 event=division,
