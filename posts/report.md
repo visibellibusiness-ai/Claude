@@ -1,15 +1,16 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 28/11/2026 alle 04:58 UTC. Follower: 1.
+Aggiornato il 28/11/2026 alle 22:58 UTC. Follower: 0.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 156, di cui da non follower 156 (100%).
+- Visualizzazioni: 361, di cui da non follower 361 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 27/11/2026 | 123 | 123 | 140 | 140 | 2 | 2 |
+| 28/11/2026 | 29 | 29 | 34 | 34 | 0 | 0 |
+| 27/11/2026 | 277 | 284 | 311 | 311 | 3 | 2 |
 | 26/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 25/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 24/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -39,7 +40,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 16/11/2026 00:30 | reel | Your brain can't feel pain | 2 | 2 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 15/11/2026 18:16 | reel | Crows remember your face for years | 17 | 22 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 15/11/2026 00:14 | reel | You make 2 million blood cells every sec | 103 | 113 | 0,0% | 0,0% | 0,0% | n/d |  |
-| 14/11/2026 18:16 | reel | Your eyes see everything upside down | 9 | 11 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 
 ### Reel
 
@@ -47,7 +47,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 14/11/2026 18:16 | Your eyes see everything upside down | 2.469 | 66.7 |
 | 15/11/2026 00:14 | You make 2 million blood cells every sec | 3.674 | 67.3 |
 | 15/11/2026 18:16 | Crows remember your face for years | 1.870 | 94.4 |
 | 16/11/2026 00:30 | Your brain can't feel pain | 1.360 | 100 |
@@ -70,7 +69,7 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 17 | 507 | 0,4% | 0,0% |
+| reel | 16 | 498 | 0,4% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -80,6 +79,6 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 |---|---|---|---|---|
 | answer | 5 | 41.2 | 3700.4 | 54.06 |
 | direct | 5 | 15.6 | 2501.2 | 90.14 |
-| short | 6 | 36.666666666666664 | 2296.0 | 83.58333333333333 |
+| short | 5 | 42.2 | 2261.4 | 86.96000000000001 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.

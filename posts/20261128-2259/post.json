@@ -1,0 +1,106 @@
+{
+  "reasoning": "The topic mix calls for the viewer's own body, so this post covers REM sleep atonia. Sleep deprivation is already published, but REM paralysis is new. The angle is personal and counterintuitive: it happens to every viewer, every night. Sleep paralysis and REM behavior disorder add concrete, relatable stakes. The mandatory DIRECT OPEN experiment applies: a reel with 4 content slides and trial set to false. The hook 'You are paralyzed every night' is under 32 characters, so it works both as the cover hook and as slide 1's title. Slide 1 has no highlight. The facts are backed by Mayo Clinic, Cleveland Clinic, NINDS and a peer-reviewed meta-analysis for the roughly 8% prevalence. Palette 2 and lofi music keep the color and music rotation going. The caption ends with a share prompt, and the question asks about personal experience to test comment rates.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "human body",
+  "topic": "REM sleep paralysis: muscle atonia, eyes and diaphragm spared, sleep paralysis, REM behavior disorder",
+  "hook": "You are paralyzed every night",
+  "slides": [
+    {
+      "title": "You are paralyzed every night",
+      "body": "During REM sleep, your brainstem switches off nearly all your muscles, so you can't act out dreams.",
+      "highlight": "",
+      "image_query": "",
+      "image_prompt": "A dark bedroom at night, an empty rumpled bed lit by pale moonlight through a window, a heavy iron padlock resting on the pillow",
+      "image": "/home/runner/work/Claude/Claude/posts/20261128-2259/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Eyes and breath stay on",
+      "body": "Your eye muscles and diaphragm keep working. That's why it's called rapid eye movement sleep.",
+      "highlight": "REM",
+      "image_query": "",
+      "image_prompt": "Moonlit nightstand with an old brass compass whose needle spins fast beside a softly glowing antique bellows, deep blue night tones",
+      "image": "/home/runner/work/Claude/Claude/posts/20261128-2259/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "When you wake too early",
+      "body": "Wake mid-REM and the paralysis can linger for seconds to minutes. About 8% of people experience it.",
+      "highlight": "8%",
+      "image_query": "",
+      "image_prompt": "An alarm clock glowing at 3 AM on a bedside table, thin ropes draped loosely over an empty bed in a dim blue bedroom",
+      "image": "/home/runner/work/Claude/Claude/posts/20261128-2259/img_03.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "When the switch fails",
+      "body": "In REM sleep behavior disorder, the paralysis doesn't kick in, and people physically act out their dreams.",
+      "highlight": "",
+      "image_query": "",
+      "image_prompt": "A large old electrical switch on a wall stuck halfway between on and off, sparking slightly, in a dark moonlit bedroom",
+      "image": "/home/runner/work/Claude/Claude/posts/20261128-2259/img_04.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for more of your body's secrets",
+  "caption": "Every night, during REM sleep, your brainstem switches off almost every muscle in your body. Only your eye muscles and your diaphragm keep working. It's a safety lock that stops you from acting out your dreams.\n\nWhen the timing slips, you get sleep paralysis: awake, but unable to move for seconds or minutes. A large review found about 8% of people have had it. When the lock fails the other way, people act out their dreams. Doctors call that REM sleep behavior disorder.\n\nHave you ever woken up and couldn't move? Send this to the friend who always says they had the weirdest dream.",
+  "hashtags": [
+    "sleepparalysis",
+    "remsleep",
+    "sleepscience",
+    "humanbody",
+    "brainfacts"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Mayo Clinic: REM sleep behavior disorder, symptoms and causes",
+    "Cleveland Clinic: Sleep paralysis, overview and prevalence",
+    "NINDS (NIH): Brain Basics: Understanding Sleep, REM atonia",
+    "Sharpless BA, Barber JP. Lifetime prevalence rates of sleep paralysis: a systematic review. Sleep Medicine Reviews, 2011",
+    "Peever J, Fuller PM. The biology of REM sleep. Current Biology, 2017"
+  ],
+  "image_query": "",
+  "image_prompt": "A dark moonlit bedroom with an empty rumpled bed, a heavy padlock resting on the pillow, soft blue night light through the window",
+  "design": {
+    "palette": 2,
+    "cover_label": "Sleep science",
+    "swipe_text": "Watch this",
+    "follow_line": "Daily facts about your own body"
+  },
+  "variant": "direct",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261128-2259/img_cover.jpg",
+  "cover_credit": null,
+  "cover_generated": true,
+  "ai_generated": true,
+  "cover_ai_generated": true,
+  "caption_plain": "Every night, during REM sleep, your brainstem switches off almost every muscle in your body. Only your eye muscles and your diaphragm keep working. It's a safety lock that stops you from acting out your dreams.\n\nWhen the timing slips, you get sleep paralysis: awake, but unable to move for seconds or minutes. A large review found about 8% of people have had it. When the lock fails the other way, people act out their dreams. Doctors call that REM sleep behavior disorder.\n\nHave you ever woken up and couldn't move? Send this to the friend who always says they had the weirdest dream.",
+  "design_used": {
+    "style": "mystery",
+    "palette": 2
+  },
+  "reel_fx": {
+    "motion": "in",
+    "entrances": [
+      "left",
+      "scale",
+      "right",
+      "blur",
+      "scale"
+    ],
+    "cuts": [
+      "cut",
+      "cut",
+      "flash",
+      "dip",
+      "cut"
+    ]
+  },
+  "music_used": "lofi"
+}
