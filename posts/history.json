@@ -1842,5 +1842,23 @@
       "follow_line": "Everyday body mysteries, answered fast"
     },
     "media_id": "18126844705933043"
+  },
+  {
+    "date": "20261128-2259",
+    "series": "facts",
+    "topic": "REM sleep paralysis: muscle atonia, eyes and diaphragm spared, sleep paralysis, REM behavior disorder",
+    "format": "reel",
+    "trial": false,
+    "music": "lofi",
+    "category": "human body",
+    "hook": "You are paralyzed every night",
+    "slides": 4,
+    "variant": "direct",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 2
+    },
+    "media_id": "18116220296337217"
   }
 ]
