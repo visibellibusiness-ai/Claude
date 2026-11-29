@@ -1,0 +1,86 @@
+{
+  "reasoning": "The experiment requires a flash answer Reel about the viewer's own body. Knuckle cracking is a habit almost everyone has, and it carries a common myth (arthritis) that invites comments and sends. It has not been covered before. The facts are well documented: an MRI study (Kawchuk 2015) shows a gas cavity forming in the joint fluid, and several studies plus Harvard Health find no arthritis link. The single-case 60-year self-experiment is attributed, not stated as general fact. Music and palette keep rotating: documentary after lofi, palette 3 after 2. No tags, because no listed account is the source.",
+  "format": "reel",
+  "music": "documentary",
+  "trial": false,
+  "category": "human body",
+  "topic": "Knuckle cracking: gas cavity in joint fluid, 20-minute wait, no arthritis link",
+  "hook": "Why your knuckles pop when you crack them",
+  "slides": [
+    {
+      "title": "A bubble, not bones",
+      "body": "Your joints sit in slippery fluid. Pull one apart fast, pressure drops, and a gas cavity forms with a pop.",
+      "highlight": "pop",
+      "image_query": "knuckles close up",
+      "image_prompt": "Macro view of a clear gel with a single gas bubble forming inside it, soft studio light, dark background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261129-0358/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Why you have to wait",
+      "body": "Right after a crack, the same knuckle usually can't pop again for around 20 minutes while the gas dissolves back.",
+      "highlight": "20 min",
+      "image_query": "hourglass sand timer",
+      "image_prompt": "An hourglass beside a glass of fizzy water with rising bubbles, calm neutral background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261129-0358/img_02.jpg",
+      "credit": "User:S Sepp (CC BY-SA 3.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "No arthritis link",
+      "body": "Studies comparing crackers and non-crackers found no extra arthritis. One doctor cracked only one hand for 60 years: neither got it.",
+      "highlight": "0",
+      "image_query": "x-ray hand bones",
+      "image_prompt": "Two identical white plaster joint models side by side on a clean table, soft even light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261129-0358/img_03.jpg",
+      "credit": "Mikael Häggström (CC0) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow for one body fact a day",
+  "caption": "That pop when you crack your knuckles isn't bones grinding. When you pull a joint apart, the pressure in the fluid inside drops and a gas cavity forms. MRI scans have caught it happening in real time.\n\nThe good news: studies comparing people who crack their knuckles with people who don't have found no higher rate of arthritis. One doctor even cracked the knuckles of only one hand for 60 years, and neither hand got arthritis.\n\nWho told you knuckle cracking causes arthritis? Send this to the friend who cracks their knuckles all day. Sources: Kawchuk et al., PLOS ONE 2015; Harvard Health. Follow for one surprising body fact every day.\n\n📷 User:S Sepp (CC BY-SA 3.0) via wikimedia · Mikael Häggström (CC0) via wikimedia",
+  "hashtags": [
+    "knucklecracking",
+    "humanbody",
+    "bodyfacts",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Kawchuk GN et al. (2015) Real-time visualization of joint cavitation. PLOS ONE 10(4): e0119470",
+    "Harvard Health Publishing: Does cracking knuckles cause arthritis?",
+    "deWeber K et al. (2011) Knuckle cracking and hand osteoarthritis. J Am Board Fam Med 24(2):169-174",
+    "Castellanos J, Axelrod D (1990) Effect of habitual knuckle cracking on hand function. Ann Rheum Dis 49:308-309",
+    "Unsworth A et al. (1971) Cracking joints: a bioengineering study of cavitation in the metacarpophalangeal joint. Ann Rheum Dis 30:348-358",
+    "Unger DL (1998) Does knuckle cracking lead to arthritis of the fingers? Arthritis Rheum 41(5):949"
+  ],
+  "image_query": "knuckles close up",
+  "image_prompt": "Close macro of a single gas bubble bursting inside clear thick gel, dramatic side light, dark background",
+  "design": {
+    "palette": 3,
+    "cover_label": "Your body, explained",
+    "swipe_text": "Watch this",
+    "follow_line": "One surprising body fact every day"
+  },
+  "flash": {
+    "question": "Why do your knuckles make a popping sound?",
+    "answer": "Pulling the joint apart forms a gas bubble in its fluid.",
+    "detail": "Studies have found no link between knuckle cracking and arthritis."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261129-0358/img_cover.jpg",
+  "cover_credit": null,
+  "cover_generated": true,
+  "ai_generated": false,
+  "cover_ai_generated": true,
+  "caption_plain": "That pop when you crack your knuckles isn't bones grinding. When you pull a joint apart, the pressure in the fluid inside drops and a gas cavity forms. MRI scans have caught it happening in real time.\n\nThe good news: studies comparing people who crack their knuckles with people who don't have found no higher rate of arthritis. One doctor even cracked the knuckles of only one hand for 60 years, and neither hand got arthritis.\n\nWho told you knuckle cracking causes arthritis? Send this to the friend who cracks their knuckles all day. Sources: Kawchuk et al., PLOS ONE 2015; Harvard Health. Follow for one surprising body fact every day.",
+  "music_used": "documentary",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 13.36,
+    "question_size": 140
+  }
+}

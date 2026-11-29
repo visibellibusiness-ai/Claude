@@ -1,21 +1,20 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 28/11/2026 alle 22:58 UTC. Follower: 0.
+Aggiornato il 29/11/2026 alle 03:57 UTC. Follower: 0.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 361, di cui da non follower 361 (100%).
+- Visualizzazioni: 388, di cui da non follower 388 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 28/11/2026 | 29 | 29 | 34 | 34 | 0 | 0 |
+| 28/11/2026 | 69 | 69 | 77 | 77 | 0 | 0 |
 | 27/11/2026 | 277 | 284 | 311 | 311 | 3 | 2 |
 | 26/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 25/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 24/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 23/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 22/11/2026 | 17 | 17 | 16 | 16 | 1 | 0 |
 
 La copertura di giorni diversi non si somma: lo stesso account può essere contato più volte.
 
@@ -39,7 +38,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 16/11/2026 18:32 | reel | Blue whale hearts can beat twice a minut | 5 | 6 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 16/11/2026 00:30 | reel | Your brain can't feel pain | 2 | 2 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 15/11/2026 18:16 | reel | Crows remember your face for years | 17 | 22 | 0,0% | 0,0% | 0,0% | n/d |  |
-| 15/11/2026 00:14 | reel | You make 2 million blood cells every sec | 103 | 113 | 0,0% | 0,0% | 0,0% | n/d |  |
 
 ### Reel
 
@@ -47,7 +45,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 15/11/2026 00:14 | You make 2 million blood cells every sec | 3.674 | 67.3 |
 | 15/11/2026 18:16 | Crows remember your face for years | 1.870 | 94.4 |
 | 16/11/2026 00:30 | Your brain can't feel pain | 1.360 | 100 |
 | 16/11/2026 18:32 | Blue whale hearts can beat twice a minut | 2.048 | 80 |
@@ -69,7 +66,7 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 16 | 498 | 0,4% | 0,0% |
+| reel | 15 | 395 | 0,5% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -77,7 +74,7 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
-| answer | 5 | 41.2 | 3700.4 | 54.06 |
+| answer | 4 | 25.75 | 3707.0 | 50.75 |
 | direct | 5 | 15.6 | 2501.2 | 90.14 |
 | short | 5 | 42.2 | 2261.4 | 86.96000000000001 |
 
