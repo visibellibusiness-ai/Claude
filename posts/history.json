@@ -1892,5 +1892,23 @@
       "follow_line": "One surprising body fact every day"
     },
     "media_id": "18122545033768785"
+  },
+  {
+    "date": "20261129-2322",
+    "series": "facts",
+    "topic": "Swallowing stops breathing: epiglottis, swallow apnea, wrong-pipe cough reflex",
+    "format": "reel",
+    "trial": false,
+    "music": "mystery",
+    "category": "human body",
+    "hook": "You can't breathe and swallow at once",
+    "slides": 3,
+    "variant": "short",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 4
+    },
+    "media_id": "18128843113686744"
   }
 ]
