@@ -1860,5 +1860,25 @@
       "palette": 2
     },
     "media_id": "18116220296337217"
+  },
+  {
+    "date": "20261129-0358",
+    "series": "facts",
+    "topic": "Knuckle cracking: gas cavity in joint fluid, 20-minute wait, no arthritis link",
+    "format": "reel",
+    "trial": false,
+    "music": "documentary",
+    "category": "human body",
+    "hook": "Why your knuckles pop when you crack them",
+    "slides": 3,
+    "variant": "flash",
+    "tags": [],
+    "design": {
+      "palette": 3,
+      "cover_label": "Your body, explained",
+      "swipe_text": "Watch this",
+      "follow_line": "One surprising body fact every day"
+    },
+    "media_id": "18122545033768785"
   }
 ]
