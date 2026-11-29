@@ -1,15 +1,16 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 29/11/2026 alle 03:57 UTC. Follower: 0.
+Aggiornato il 29/11/2026 alle 23:22 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 388, di cui da non follower 388 (100%).
+- Visualizzazioni: 513, di cui da non follower 513 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 28/11/2026 | 69 | 69 | 77 | 77 | 0 | 0 |
+| 29/11/2026 | 34 | 34 | 39 | 39 | 2 | 0 |
+| 28/11/2026 | 150 | 150 | 163 | 163 | 1 | 0 |
 | 27/11/2026 | 277 | 284 | 311 | 311 | 3 | 2 |
 | 26/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 25/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -22,6 +23,7 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 27/11/2026 10:06 | reel | Why do your fingers wrinkle in water? | 104 | 120 | 1,0% | 0,0% | 0,0% | n/d |  |
 | 22/11/2026 03:31 | reel | Why ice cream gives you brain freeze | 87 | 95 | 0,0% | 0,0% | 1,1% | n/d |  |
 | 21/11/2026 22:25 | reel | A man hiccuped for 68 years | 1 | 1 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 21/11/2026 19:48 | carousel | Mexico just caught an FBI top-10 fugitiv | 0 | 0 | n/d | n/d | n/d | n/d | copertura sotto 10 |
@@ -37,7 +39,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 17/11/2026 00:25 | reel | Your gut growls to clean itself | 1 | 1 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 16/11/2026 18:32 | reel | Blue whale hearts can beat twice a minut | 5 | 6 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 16/11/2026 00:30 | reel | Your brain can't feel pain | 2 | 2 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
-| 15/11/2026 18:16 | reel | Crows remember your face for years | 17 | 22 | 0,0% | 0,0% | 0,0% | n/d |  |
 
 ### Reel
 
@@ -45,7 +46,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 15/11/2026 18:16 | Crows remember your face for years | 1.870 | 94.4 |
 | 16/11/2026 00:30 | Your brain can't feel pain | 1.360 | 100 |
 | 16/11/2026 18:32 | Blue whale hearts can beat twice a minut | 2.048 | 80 |
 | 17/11/2026 00:25 | Your gut growls to clean itself | 2.074 | 100 |
@@ -60,13 +60,14 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 21/11/2026 19:48 | Mexico just caught an FBI top-10 fugitiv | 2.028 | 100 |
 | 21/11/2026 22:25 | A man hiccuped for 68 years | 1.385 | 100 |
 | 22/11/2026 03:31 | Why ice cream gives you brain freeze | 2.452 | 83 |
+| 27/11/2026 10:06 | Why do your fingers wrinkle in water? | 4.167 | 64.1 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 15 | 395 | 0,5% | 0,0% |
+| reel | 15 | 482 | 0,6% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -75,7 +76,8 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
 | answer | 4 | 25.75 | 3707.0 | 50.75 |
-| direct | 5 | 15.6 | 2501.2 | 90.14 |
+| direct | 4 | 15.25 | 2659.0 | 89.075 |
+| flash | 1 | 104.0 | 4167.0 | 64.1 |
 | short | 5 | 42.2 | 2261.4 | 86.96000000000001 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.

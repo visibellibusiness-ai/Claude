@@ -1,0 +1,95 @@
+{
+  "reasoning": "Mandatory short-Reel experiment: 3 slides, hook of 7 words or fewer, bodies of 12 words or fewer. The strategy keeps body topics as the core because they reach about 100 people, and this one is new to the page. I chose swallowing apnea because it is interactive: the viewer can test it right away, which may lift watch time and comments. It is backed by NIDCD, Cleveland Clinic and StatPearls swallowing physiology. I used no exact durations or counts, because sources vary on them. Rotation: palette 4 follows palette 3, and mystery follows documentary. The caption closes with a try-it question plus a share prompt. No tags, since no listed institution is the source.",
+  "format": "reel",
+  "music": "mystery",
+  "trial": false,
+  "category": "human body",
+  "topic": "Swallowing stops breathing: epiglottis, swallow apnea, wrong-pipe cough reflex",
+  "hook": "You can't breathe and swallow at once",
+  "slides": [
+    {
+      "title": "A flap shuts",
+      "body": "Every swallow, your epiglottis folds down over your windpipe.",
+      "highlight": "Shut",
+      "image_query": "epiglottis anatomy",
+      "image_prompt": "Anatomical model of a human throat showing a small flap folding over an airway tube, soft studio light, dark background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261129-2322/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Breathing pauses",
+      "body": "For a brief moment, your breathing stops every single time.",
+      "highlight": "Pause",
+      "image_query": "glass of water",
+      "image_prompt": "A glass of water mid-pour with a frozen splash, tiny air bubbles suspended still, minimal dark background, cinematic light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261129-2322/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "The wrong pipe",
+      "body": "If food slips into your airway, a cough reflex blasts it out.",
+      "highlight": "Cough",
+      "image_query": "bread crumbs closeup",
+      "image_prompt": "Crumbs exploding outward from a piece of bread in a burst of air, dramatic dark background, high-speed photography style",
+      "image": "/home/runner/work/Claude/Claude/posts/20261129-2322/img_03.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for one body fact a day",
+  "caption": "Try it right now: swallow and breathe in at the same time. You can't. Every time you swallow, a small flap called the epiglottis folds over your windpipe and your breathing briefly stops.\n\nWhen that timing slips, food or water goes \"down the wrong pipe\" and your cough reflex kicks in to clear your airway. Source: NIDCD, Cleveland Clinic.\n\nDid you just try it? Send this to someone who will try it too.\n\n📷 Derek Jensen (Tysto) (Public domain) via wikimedia",
+  "hashtags": [
+    "swallowing",
+    "humanbody",
+    "anatomy",
+    "biologyfacts",
+    "sciencefacts"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "NIDCD - Dysphagia and the normal swallowing process (nidcd.nih.gov)",
+    "Cleveland Clinic - Epiglottis: anatomy and function",
+    "StatPearls (NCBI Bookshelf) - Physiology, Swallowing",
+    "Martin-Harris B. et al., Breathing and swallowing dynamics, Journal of Applied Physiology 2005"
+  ],
+  "image_query": "glass of water drinking",
+  "image_prompt": "A glass of water on a dark table with a single droplet suspended above it, frozen in time, moody cinematic lighting",
+  "design": {
+    "palette": 4,
+    "cover_label": "Try it now",
+    "swipe_text": "Watch this",
+    "follow_line": "Your body, explained in seconds"
+  },
+  "variant": "short",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261129-2322/img_cover.jpg",
+  "cover_credit": "Derek Jensen (Tysto) (Public domain) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": true,
+  "cover_ai_generated": false,
+  "caption_plain": "Try it right now: swallow and breathe in at the same time. You can't. Every time you swallow, a small flap called the epiglottis folds over your windpipe and your breathing briefly stops.\n\nWhen that timing slips, food or water goes \"down the wrong pipe\" and your cough reflex kicks in to clear your airway. Source: NIDCD, Cleveland Clinic.\n\nDid you just try it? Send this to someone who will try it too.",
+  "design_used": {
+    "style": "mystery",
+    "palette": 4
+  },
+  "reel_fx": {
+    "motion": "out",
+    "entrances": [
+      "right",
+      "rise",
+      "right",
+      "blur",
+      "scale"
+    ],
+    "cuts": [
+      "cut",
+      "dip",
+      "cut",
+      "dip",
+      "punch"
+    ]
+  },
+  "music_used": "mystery"
+}
