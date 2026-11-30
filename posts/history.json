@@ -1833,7 +1833,19 @@
       "style": "mystery",
       "palette": 0
     },
-    "media_id": "18348285550254639"
+    "media_id": "18348285550254639",
+    "metrics": {
+      "reach": 105,
+      "views": 115,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 5278,
+      "ig_reels_video_view_total_time": 559537,
+      "reels_skip_rate": 52.4
+    }
   },
   {
     "date": "20261128-0500",

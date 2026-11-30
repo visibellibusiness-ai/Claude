@@ -1,21 +1,20 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 29/11/2026 alle 23:22 UTC. Follower: 1.
+Aggiornato il 30/11/2026 alle 04:32 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 513, di cui da non follower 513 (100%).
+- Visualizzazioni: 538, di cui da non follower 538 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 29/11/2026 | 34 | 34 | 39 | 39 | 2 | 0 |
+| 29/11/2026 | 58 | 58 | 64 | 64 | 2 | 0 |
 | 28/11/2026 | 150 | 150 | 163 | 163 | 1 | 0 |
 | 27/11/2026 | 277 | 284 | 311 | 311 | 3 | 2 |
 | 26/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 25/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 24/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 23/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 La copertura di giorni diversi non si somma: lo stesso account può essere contato più volte.
 
@@ -23,6 +22,7 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 28/11/2026 00:44 | reel | Your pupils grow when you think hard | 105 | 115 | 1,0% | 0,0% | 0,0% | n/d |  |
 | 27/11/2026 10:06 | reel | Why do your fingers wrinkle in water? | 104 | 120 | 1,0% | 0,0% | 0,0% | n/d |  |
 | 22/11/2026 03:31 | reel | Why ice cream gives you brain freeze | 87 | 95 | 0,0% | 0,0% | 1,1% | n/d |  |
 | 21/11/2026 22:25 | reel | A man hiccuped for 68 years | 1 | 1 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
@@ -38,7 +38,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 17/11/2026 18:32 | reel | Your eyes never stop moving | 98 | 112 | 1,0% | 0,0% | 0,0% | n/d |  |
 | 17/11/2026 00:25 | reel | Your gut growls to clean itself | 1 | 1 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 16/11/2026 18:32 | reel | Blue whale hearts can beat twice a minut | 5 | 6 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
-| 16/11/2026 00:30 | reel | Your brain can't feel pain | 2 | 2 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 
 ### Reel
 
@@ -46,7 +45,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 16/11/2026 00:30 | Your brain can't feel pain | 1.360 | 100 |
 | 16/11/2026 18:32 | Blue whale hearts can beat twice a minut | 2.048 | 80 |
 | 17/11/2026 00:25 | Your gut growls to clean itself | 2.074 | 100 |
 | 17/11/2026 18:32 | Your eyes never stop moving | 4.120 | 70 |
@@ -61,13 +59,14 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 21/11/2026 22:25 | A man hiccuped for 68 years | 1.385 | 100 |
 | 22/11/2026 03:31 | Why ice cream gives you brain freeze | 2.452 | 83 |
 | 27/11/2026 10:06 | Why do your fingers wrinkle in water? | 4.167 | 64.1 |
+| 28/11/2026 00:44 | Your pupils grow when you think hard | 5.278 | 52.4 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 15 | 482 | 0,6% | 0,0% |
+| reel | 15 | 585 | 0,7% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -75,9 +74,9 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
-| answer | 4 | 25.75 | 3707.0 | 50.75 |
+| answer | 5 | 41.6 | 4021.2 | 51.08 |
 | direct | 4 | 15.25 | 2659.0 | 89.075 |
 | flash | 1 | 104.0 | 4167.0 | 64.1 |
-| short | 5 | 42.2 | 2261.4 | 86.96000000000001 |
+| short | 4 | 52.25 | 2486.75 | 83.7 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.

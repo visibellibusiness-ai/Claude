@@ -1,0 +1,83 @@
+{
+  "reasoning": "Mandatory flash answer Reel experiment. Flash Reels so far reached 104 with a 64.1 skip rate, among the better results, and body questions are the page's strongest topic. 'Why does your foot fall asleep?' is a near-universal experience, a plain question a viewer would ask, and it has not been covered yet. The answer is backed by the NHS, Cleveland Clinic and NINDS: pressure disrupts a nerve's signals, and the tingle comes as it recovers. The detail line stands on its own. Palette 0 continues the rotation after 4, and lofi rotates the music after the mystery Reel. Trial is false as the experiment requires.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "human body",
+  "topic": "Foot falling asleep: nerve pressure, pins and needles recovery, when to see a doctor",
+  "hook": "Why does your foot fall asleep?",
+  "slides": [
+    {
+      "title": "Pressure on a nerve",
+      "body": "Sitting on your leg or crossing it presses on a nerve and its blood supply, so its signals get disrupted.",
+      "highlight": "",
+      "image_query": "bare feet",
+      "image_prompt": "A pair of bare feet resting on a wooden floor beside a cushion, soft morning light, one foot tucked awkwardly under a chair leg",
+      "image": "/home/runner/work/Claude/Claude/posts/20261130-0433/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "The tingle is recovery",
+      "body": "Pins and needles start when the pressure lifts and the nerve begins firing normal signals again.",
+      "highlight": "",
+      "image_query": "sewing pins needles",
+      "image_prompt": "Dozens of shiny silver sewing pins scattered in a sparkling pattern on dark velvet, glowing like tiny electric sparks",
+      "image": "/home/runner/work/Claude/Claude/posts/20261130-0433/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "When to see a doctor",
+      "body": "Pins and needles that keep coming back or start without pressure can signal a nerve problem worth checking.",
+      "highlight": "",
+      "image_query": "stethoscope",
+      "image_prompt": "A stethoscope coiled on a clean white surface next to a small reflex hammer, calm clinical lighting",
+      "image": "/home/runner/work/Claude/Claude/posts/20261130-0433/img_03.jpg",
+      "credit": "ernstl (CC BY-SA 2.0) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow for a new body fact every day",
+  "caption": "That buzzing, prickly feeling after sitting cross-legged is your nerves waking up. Pressure on a nerve and its blood supply disrupts its signals, and the tingle starts once the pressure lifts and the signals return.\n\nIt is usually harmless and fades within moments. Pins and needles that keep coming back without an obvious cause are worth mentioning to a doctor (NHS, Cleveland Clinic). Follow for a quick body answer every day.\n\nSend this to the friend whose leg always falls asleep during movies. Which part of you falls asleep most often?\n\n📷 Barefootboy2005 (CC0) via wikimedia · ernstl (CC BY-SA 2.0) via wikimedia",
+  "hashtags": [
+    "pinsandneedles",
+    "nervoussystem",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "NHS: Pins and needles (nhs.uk/conditions/pins-and-needles)",
+    "Cleveland Clinic: Paresthesia / Why does my foot fall asleep?",
+    "NINDS (NIH): Paresthesia information page"
+  ],
+  "image_query": "bare feet",
+  "image_prompt": "Bare feet on a cozy rug with faint glowing sparks around the toes, warm evening light, minimal background",
+  "design": {
+    "palette": 0,
+    "cover_label": "Quick body answer",
+    "swipe_text": "Watch till end",
+    "follow_line": "One quick body answer every day"
+  },
+  "flash": {
+    "question": "Why does your foot fall asleep?",
+    "answer": "Pressure on a nerve briefly scrambles its messages to your brain.",
+    "detail": "The pins-and-needles tingle is nerves waking up as pressure lifts."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261130-0433/img_cover.jpg",
+  "cover_credit": "Barefootboy2005 (CC0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "That buzzing, prickly feeling after sitting cross-legged is your nerves waking up. Pressure on a nerve and its blood supply disrupts its signals, and the tingle starts once the pressure lifts and the signals return.\n\nIt is usually harmless and fades within moments. Pins and needles that keep coming back without an obvious cause are worth mentioning to a doctor (NHS, Cleveland Clinic). Follow for a quick body answer every day.\n\nSend this to the friend whose leg always falls asleep during movies. Which part of you falls asleep most often?",
+  "music_used": "lofi",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 12.69,
+    "question_size": 168
+  }
+}
