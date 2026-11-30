@@ -1922,5 +1922,25 @@
       "palette": 4
     },
     "media_id": "18128843113686744"
+  },
+  {
+    "date": "20261130-0433",
+    "series": "facts",
+    "topic": "Foot falling asleep: nerve pressure, pins and needles recovery, when to see a doctor",
+    "format": "reel",
+    "trial": false,
+    "music": "lofi",
+    "category": "human body",
+    "hook": "Why does your foot fall asleep?",
+    "slides": 3,
+    "variant": "flash",
+    "tags": [],
+    "design": {
+      "palette": 0,
+      "cover_label": "Quick body answer",
+      "swipe_text": "Watch till end",
+      "follow_line": "One quick body answer every day"
+    },
+    "media_id": "18141592840726076"
   }
 ]
