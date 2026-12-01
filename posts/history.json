@@ -1978,5 +1978,23 @@
       "follow_line": "One quick body answer every day"
     },
     "media_id": "18141592840726076"
+  },
+  {
+    "date": "20261201-0757",
+    "series": "facts",
+    "topic": "Normal body temperature is below 37°C and falling",
+    "format": "reel",
+    "trial": false,
+    "music": "documentary",
+    "category": "human body",
+    "hook": "Your normal temperature is likely below 37°C",
+    "slides": 4,
+    "variant": "answer",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 1
+    },
+    "media_id": "17902269120396124"
   }
 ]
