@@ -1996,5 +1996,25 @@
       "palette": 1
     },
     "media_id": "17902269120396124"
+  },
+  {
+    "date": "20261201-1213",
+    "series": "facts",
+    "topic": "Ears popping on planes: Eustachian tube, descent pressure, swallowing and yawning fix",
+    "format": "reel",
+    "trial": false,
+    "music": "mystery",
+    "category": "human body",
+    "hook": "Why your ears pop on a plane",
+    "slides": 3,
+    "variant": "flash",
+    "tags": [],
+    "design": {
+      "palette": 2,
+      "cover_label": "Your body, explained",
+      "swipe_text": "Watch this",
+      "follow_line": "One body fact you didn't know, daily"
+    },
+    "media_id": "17992722974874958"
   }
 ]
