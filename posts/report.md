@@ -1,20 +1,20 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 30/11/2026 alle 04:32 UTC. Follower: 1.
+Aggiornato il 01/12/2026 alle 07:56 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 538, di cui da non follower 538 (100%).
+- Visualizzazioni: 641, di cui da non follower 641 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 29/11/2026 | 58 | 58 | 64 | 64 | 2 | 0 |
+| 30/11/2026 | 28 | 28 | 38 | 38 | 0 | 0 |
+| 29/11/2026 | 120 | 120 | 129 | 129 | 2 | 0 |
 | 28/11/2026 | 150 | 150 | 163 | 163 | 1 | 0 |
 | 27/11/2026 | 277 | 284 | 311 | 311 | 3 | 2 |
 | 26/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 25/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 24/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 La copertura di giorni diversi non si somma: lo stesso account può essere contato più volte.
 
@@ -22,6 +22,9 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 29/11/2026 03:58 | reel | Why your knuckles pop when you crack the | 100 | 105 | 0,0% | 0,0% | 2,0% | n/d |  |
+| 28/11/2026 22:59 | reel | You are paralyzed every night | 61 | 64 | 0,0% | 0,0% | 1,6% | n/d |  |
+| 28/11/2026 05:00 | reel | Why onions make you cry | 97 | 113 | 0,0% | 0,0% | 1,0% | n/d |  |
 | 28/11/2026 00:44 | reel | Your pupils grow when you think hard | 105 | 115 | 1,0% | 0,0% | 0,0% | n/d |  |
 | 27/11/2026 10:06 | reel | Why do your fingers wrinkle in water? | 104 | 120 | 1,0% | 0,0% | 0,0% | n/d |  |
 | 22/11/2026 03:31 | reel | Why ice cream gives you brain freeze | 87 | 95 | 0,0% | 0,0% | 1,1% | n/d |  |
@@ -36,8 +39,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 18/11/2026 18:31 | reel | Your enamel never grows back | 35 | 37 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 18/11/2026 00:31 | reel | Sunsets on Mars are blue, not red. | 2 | 2 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 17/11/2026 18:32 | reel | Your eyes never stop moving | 98 | 112 | 1,0% | 0,0% | 0,0% | n/d |  |
-| 17/11/2026 00:25 | reel | Your gut growls to clean itself | 1 | 1 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
-| 16/11/2026 18:32 | reel | Blue whale hearts can beat twice a minut | 5 | 6 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 
 ### Reel
 
@@ -45,8 +46,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 16/11/2026 18:32 | Blue whale hearts can beat twice a minut | 2.048 | 80 |
-| 17/11/2026 00:25 | Your gut growls to clean itself | 2.074 | 100 |
 | 17/11/2026 18:32 | Your eyes never stop moving | 4.120 | 70 |
 | 18/11/2026 00:31 | Sunsets on Mars are blue, not red. | 2.554 | 50 |
 | 18/11/2026 18:31 | Your enamel never grows back | 2.752 | 77.1 |
@@ -60,13 +59,16 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 22/11/2026 03:31 | Why ice cream gives you brain freeze | 2.452 | 83 |
 | 27/11/2026 10:06 | Why do your fingers wrinkle in water? | 4.167 | 64.1 |
 | 28/11/2026 00:44 | Your pupils grow when you think hard | 5.278 | 52.4 |
+| 28/11/2026 05:00 | Why onions make you cry | 4.281 | 64.3 |
+| 28/11/2026 22:59 | You are paralyzed every night | 3.395 | 71.7 |
+| 29/11/2026 03:58 | Why your knuckles pop when you crack the | 2.845 | 79.8 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 15 | 585 | 0,7% | 0,0% |
+| reel | 16 | 837 | 0,5% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -74,9 +76,9 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
-| answer | 5 | 41.6 | 4021.2 | 51.08 |
-| direct | 4 | 15.25 | 2659.0 | 89.075 |
-| flash | 1 | 104.0 | 4167.0 | 64.1 |
+| answer | 4 | 50.75 | 4514.5 | 43.85 |
+| direct | 4 | 30.25 | 2989.25 | 82.0 |
+| flash | 3 | 100.33333333333333 | 3764.3333333333335 | 69.39999999999999 |
 | short | 4 | 52.25 | 2486.75 | 83.7 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.

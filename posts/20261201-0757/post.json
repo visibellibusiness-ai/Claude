@@ -1,0 +1,108 @@
+{
+  "reasoning": "The last body-topic Reels kept reaching about 100 people, and the core rule is that at least 3 in 4 posts are about the viewer's own body, so this one stays a body topic. The mandatory experiment asks for an answer-first hook stating a verified surprising claim, so the cover opens with the fact itself: your normal temperature is likely below 37°C. Several independent sources back it: Mackowiak 1992 in JAMA, Obermeyer 2017 in the BMJ, Protsiv 2020 in eLife, Gurven 2020 in Science Advances, and Mayo Clinic's normal range. The topic has not been covered before, it is counterintuitive, it touches everyone and it invites comments about people's own readings. The format is a Reel with 4 short content slides and trial set to false, as required. I chose documentary music and palette 1 to keep rotating, since recent posts used lofi and mystery, and palette 0 and 4. The explanation for the decline is worded with 'may', as the studies do. No tags, because no listed account is the direct source.",
+  "format": "reel",
+  "music": "documentary",
+  "trial": false,
+  "category": "human body",
+  "topic": "Normal body temperature is below 37°C and falling",
+  "hook": "Your normal temperature is likely below 37°C",
+  "slides": [
+    {
+      "title": "Where 37°C came from",
+      "body": "In 1868, German doctor Carl Wunderlich set 37°C (98.6°F) as normal after measuring about 25,000 patients.",
+      "highlight": "1868",
+      "image_query": "old mercury thermometer",
+      "image_prompt": "Antique glass mercury thermometer resting on an old leather-bound medical ledger, warm vintage light, nineteenth-century study desk",
+      "image": "/home/runner/work/Claude/Claude/posts/20261201-0757/img_01.jpg",
+      "credit": "Jurii (CC BY 3.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Modern checks run cooler",
+      "body": "A 1992 study of healthy adults found an average of 36.8°C. Large recent studies put it nearer 36.6°C.",
+      "highlight": "36.6°C",
+      "image_query": "digital thermometer",
+      "image_prompt": "Modern digital thermometer lying on a clean white surface beside a small glass of water, soft clinical light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261201-0757/img_02.jpg",
+      "credit": "Srini297 (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Falling for 150 years",
+      "body": "US records since the 1800s suggest a drop of about 0.03°C per decade. Fewer infections may be one reason.",
+      "highlight": "-0.03",
+      "image_query": "thermometer cold",
+      "image_prompt": "Row of thermometers from antique glass to modern digital, each showing a slightly lower red line, arranged like a timeline",
+      "image": "/home/runner/work/Claude/Claude/posts/20261201-0757/img_03.jpg",
+      "credit": "Cruccone (CC BY 3.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "It shifts all day",
+      "body": "Your temperature is usually lowest before dawn and highest in late afternoon, often changing by about 0.5°C.",
+      "highlight": "0.5°C",
+      "image_query": "sunrise and sunset sky",
+      "image_prompt": "Split scene of a cool blue pre-dawn sky and a warm orange late-afternoon sky, with a glass thermometer standing in the middle",
+      "image": "/home/runner/work/Claude/Claude/posts/20261201-0757/img_04.jpg",
+      "credit": "Pudelek (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow for a new body fact every day",
+  "caption": "The 37°C (98.6°F) 'normal' temperature comes from Carl Wunderlich, who set it in 1868 after measuring about 25,000 patients. Modern studies of healthy adults keep finding a lower average, closer to 36.6°C.\n\nUS data going back to the 1800s suggest our average has dropped by about 0.03°C per decade. Researchers think fewer infections and less inflammation may be part of the reason. Your own reading also shifts through the day, lowest before dawn and highest in the late afternoon. (Sources: JAMA 1992, BMJ 2017, eLife 2020)\n\nSend this to someone who panics at 37.2°C. What's the usual reading on your thermometer?\n\n📷 Jacek Halicki (CC BY-SA 4.0) via wikimedia · Jurii (CC BY 3.0) via wikimedia · Srini297 (CC BY-SA 4.0) via wikimedia · Cruccone (CC BY 3.0) via wikimedia · Pudelek (CC BY-SA 4.0) via wikimedia",
+  "hashtags": [
+    "bodytemperature",
+    "humanbody",
+    "healthfacts",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Mackowiak PA et al. (1992) A critical appraisal of 98.6°F. JAMA 268(12):1578-1580",
+    "Obermeyer Z et al. (2017) Individual differences in normal body temperature. BMJ 359:j5468",
+    "Protsiv M et al. (2020) Decreasing human body temperature in the United States since the industrial revolution. eLife 9:e49555",
+    "Gurven M et al. (2020) Rapidly declining body temperature in a tropical human population. Science Advances 6(44)",
+    "Mayo Clinic: Fever, symptoms and causes (normal temperature range)"
+  ],
+  "image_query": "glass thermometer",
+  "image_prompt": "Classic glass thermometer with its red line stopping just below a marked 37 line, lying on cool blue fabric, soft dramatic light",
+  "design": {
+    "palette": 1,
+    "cover_label": "Body temperature",
+    "swipe_text": "Watch this",
+    "follow_line": "Daily facts about your own body"
+  },
+  "variant": "answer",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261201-0757/img_cover.jpg",
+  "cover_credit": "Jacek Halicki (CC BY-SA 4.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "The 37°C (98.6°F) 'normal' temperature comes from Carl Wunderlich, who set it in 1868 after measuring about 25,000 patients. Modern studies of healthy adults keep finding a lower average, closer to 36.6°C.\n\nUS data going back to the 1800s suggest our average has dropped by about 0.03°C per decade. Researchers think fewer infections and less inflammation may be part of the reason. Your own reading also shifts through the day, lowest before dawn and highest in the late afternoon. (Sources: JAMA 1992, BMJ 2017, eLife 2020)\n\nSend this to someone who panics at 37.2°C. What's the usual reading on your thermometer?",
+  "design_used": {
+    "style": "mystery",
+    "palette": 1
+  },
+  "reel_fx": {
+    "motion": "in",
+    "entrances": [
+      "rise",
+      "blur",
+      "rise",
+      "blur",
+      "scale",
+      "right"
+    ],
+    "cuts": [
+      "cut",
+      "punch",
+      "glitch",
+      "dip",
+      "punch",
+      "glitch"
+    ]
+  },
+  "music_used": "documentary"
+}

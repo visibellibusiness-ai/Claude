@@ -1865,7 +1865,19 @@
       "swipe_text": "Watch this",
       "follow_line": "Everyday body mysteries, answered fast"
     },
-    "media_id": "18126844705933043"
+    "media_id": "18126844705933043",
+    "metrics": {
+      "reach": 97,
+      "views": 113,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 4281,
+      "ig_reels_video_view_total_time": 423910,
+      "reels_skip_rate": 64.3
+    }
   },
   {
     "date": "20261128-2259",
@@ -1883,7 +1895,19 @@
       "style": "mystery",
       "palette": 2
     },
-    "media_id": "18116220296337217"
+    "media_id": "18116220296337217",
+    "metrics": {
+      "reach": 61,
+      "views": 64,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 3395,
+      "ig_reels_video_view_total_time": 203721,
+      "reels_skip_rate": 71.7
+    }
   },
   {
     "date": "20261129-0358",
@@ -1903,7 +1927,19 @@
       "swipe_text": "Watch this",
       "follow_line": "One surprising body fact every day"
     },
-    "media_id": "18122545033768785"
+    "media_id": "18122545033768785",
+    "metrics": {
+      "reach": 100,
+      "views": 105,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 2845,
+      "ig_reels_video_view_total_time": 281679,
+      "reels_skip_rate": 79.8
+    }
   },
   {
     "date": "20261129-2322",
