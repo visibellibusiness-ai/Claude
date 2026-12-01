@@ -1,0 +1,84 @@
+{
+  "reasoning": "Flash answer Reel experiment, so format is reel with trial set to false. All 5 flash Reels with data reached 97-104, and flash had the best skip rates (64.1, 64.3), so this keeps the flash test balanced. The topic is the viewer's own body, a question nearly everyone has asked, and it has not been covered before. The facts are well documented by Mayo Clinic, NHS and Cleveland Clinic: the Eustachian tube equalizes pressure, problems are most common on descent, and swallowing, yawning or chewing can help. The question uses 'your', and the detail is a practical tip that can be saved and shared before a flight. Music rotates to mystery after lofi and documentary, and palette rotates to 2. The follow line is included and logged for the follow-line experiment. No tags: the fact is general medical knowledge, not owned by one institution.",
+  "format": "reel",
+  "music": "mystery",
+  "trial": false,
+  "category": "human body",
+  "topic": "Ears popping on planes: Eustachian tube, descent pressure, swallowing and yawning fix",
+  "hook": "Why your ears pop on a plane",
+  "slides": [
+    {
+      "title": "A hidden pressure valve",
+      "body": "A narrow tube links your middle ear to the back of your throat. It opens briefly when you swallow or yawn.",
+      "highlight": "",
+      "image_query": "airplane window wing",
+      "image_prompt": "View through an airplane window of a wing above white clouds at sunset, soft cabin light on the window frame",
+      "image": "/home/runner/work/Claude/Claude/posts/20261201-1213/img_01.jpg",
+      "credit": "U.S. Department of Agriculture (Public domain) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Why landing hurts more",
+      "body": "As a plane descends, outside air pressure rises and can push your eardrum inward until the tube opens.",
+      "highlight": "",
+      "image_query": "airplane landing runway",
+      "image_prompt": "Passenger jet descending toward a runway at dusk, landing lights glowing, clouds above",
+      "image": "/home/runner/work/Claude/Claude/posts/20261201-1213/img_02.jpg",
+      "credit": "Kuhnmi (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "The pop is the fix",
+      "body": "Swallowing, yawning or chewing gum can open the tube. Babies can feed or suck a pacifier during descent.",
+      "highlight": "POP",
+      "image_query": "chewing gum pieces",
+      "image_prompt": "A few sticks of chewing gum and a bottle of water on an airplane tray table beside a window",
+      "image": "/home/runner/work/Claude/Claude/posts/20261201-1213/img_03.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow so you never miss the next one",
+  "caption": "That pop in your ears on a plane is a tiny tube between your middle ear and your throat opening to balance the air pressure. It usually happens when you swallow or yawn.\n\nIt often hurts most on landing, because the outside pressure rises and presses on your eardrum. Swallowing, yawning or chewing gum during descent can help. If the pain lasts for days, see a doctor.\n\nSave this for your next flight, or send it to the friend who always complains about their ears. Does landing hurt your ears too?\n\nSources: Mayo Clinic, NHS.\nFollow @you.didnot.know for one body fact a day.\n\n📷 U.S. Department of Agriculture (Public domain) via wikimedia · Kuhnmi (CC BY-SA 4.0) via wikimedia",
+  "hashtags": [
+    "airplaneear",
+    "earpressure",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Mayo Clinic: Airplane ear (ear barotrauma), symptoms and causes",
+    "NHS: Ear barotrauma",
+    "Cleveland Clinic: Eustachian tube dysfunction",
+    "American Academy of Otolaryngology: Ears and Altitude (Barotrauma)"
+  ],
+  "image_query": "airplane window wing",
+  "image_prompt": "Airplane window view of a wing above fluffy clouds, a paper cup and a stick of gum on the tray table below",
+  "design": {
+    "palette": 2,
+    "cover_label": "Your body, explained",
+    "swipe_text": "Watch this",
+    "follow_line": "One body fact you didn't know, daily"
+  },
+  "flash": {
+    "question": "Why do your ears pop on a plane?",
+    "answer": "A tiny tube opens to balance air pressure behind your eardrum.",
+    "detail": "Swallowing, yawning or chewing gum during descent can help ears pop."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261201-1213/img_cover.jpg",
+  "cover_credit": "U.S. Department of Agriculture (Public domain) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "That pop in your ears on a plane is a tiny tube between your middle ear and your throat opening to balance the air pressure. It usually happens when you swallow or yawn.\n\nIt often hurts most on landing, because the outside pressure rises and presses on your eardrum. Swallowing, yawning or chewing gum during descent can help. If the pain lasts for days, see a doctor.\n\nSave this for your next flight, or send it to the friend who always complains about their ears. Does landing hurt your ears too?\n\nSources: Mayo Clinic, NHS.\nFollow @you.didnot.know for one body fact a day.",
+  "music_used": "mystery",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 13.69,
+    "question_size": 168
+  }
+}
