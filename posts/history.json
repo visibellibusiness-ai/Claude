@@ -2040,5 +2040,23 @@
       "follow_line": "One body fact you didn't know, daily"
     },
     "media_id": "17992722974874958"
+  },
+  {
+    "date": "20261202-1440",
+    "series": "facts",
+    "topic": "Hypnic jerks: the falling jolt when drifting off to sleep",
+    "format": "reel",
+    "trial": false,
+    "music": "lofi",
+    "category": "human body",
+    "hook": "That falling jolt at bedtime has a name",
+    "slides": 4,
+    "variant": "direct",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 3
+    },
+    "media_id": "18106715258373297"
   }
 ]
