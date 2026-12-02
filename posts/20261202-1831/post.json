@@ -1,0 +1,84 @@
+{
+  "reasoning": "Mandatory flash answer experiment. It is a body topic that puts the viewer in the sentence and has not been covered before. The runny nose in cold air is a universal, seasonal experience in December, so the question matches what people are living right now. It also makes a good share ('send this to the friend always sniffing in winter'). The answer has two verified mechanisms: nerve-driven gland secretion to humidify cold air, and condensation of warm breath at the nose tip. The tip (a scarf can help) is practical and stands alone. Music rotates to documentary and palette rotates to 4, following the 'keep rotating' rule. Trial is set to false as required.",
+  "format": "reel",
+  "music": "documentary",
+  "trial": false,
+  "category": "human body",
+  "topic": "Runny nose in cold air: cold-induced rhinitis, humidifying glands, breath condensation",
+  "hook": "Why does your nose run in the cold?",
+  "slides": [
+    {
+      "title": "Your built-in humidifier",
+      "body": "Cold, dry air hits your nose, and nerves trigger its glands to release extra fluid to warm and moisten it.",
+      "highlight": "",
+      "image_query": "red winter scarf snow",
+      "image_prompt": "A knitted red scarf lying on fresh snow beside a frosty pine branch, cold blue morning light, visible frost crystals",
+      "image": "/home/runner/work/Claude/Claude/posts/20261202-1831/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Breath turns to drops",
+      "body": "Warm, wet breath cools at the tip of your nose and condenses into water, like fog on a cold window.",
+      "highlight": "",
+      "image_query": "fogged cold window",
+      "image_prompt": "Condensation droplets running down a cold glass window with a snowy landscape blurred behind it",
+      "image": "/home/runner/work/Claude/Claude/posts/20261202-1831/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "It has a name",
+      "body": "Doctors call it cold-induced rhinitis, or 'skier's nose'. It is not a cold or an allergy.",
+      "highlight": "",
+      "image_query": "skier snowy mountain",
+      "image_prompt": "Pair of skis and poles planted upright in deep snow on a bright mountain slope under a clear sky",
+      "image": "/home/runner/work/Claude/Claude/posts/20261202-1831/img_03.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for a new body fact every day",
+  "caption": "That drip at the end of your nose on a cold day isn't a cold. When you breathe cold, dry air, nerves in your nose tell its glands to release extra fluid so the air is warm and moist before it reaches your lungs.\n\nThere's a second source too. Your warm breath condenses into droplets at the cold tip of your nose, the same way a window fogs up. Doctors call the whole thing cold-induced rhinitis, or 'skier's nose'.\n\nSend this to the friend who's always sniffing in winter. Does your nose run the second you step outside?",
+  "hashtags": [
+    "runnynose",
+    "humanbody",
+    "winterfacts",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Cleveland Clinic: Nonallergic rhinitis (cold air as trigger), my.clevelandclinic.org",
+    "American Academy of Allergy, Asthma & Immunology: Why does my nose run in the cold?, aaaai.org",
+    "Silvers WS. The skier's nose: a model of cold-induced rhinorrhea. Annals of Allergy, 1991",
+    "Mayo Clinic: Nonallergic rhinitis, symptoms and causes (weather changes as trigger)"
+  ],
+  "image_query": "red winter scarf snow",
+  "image_prompt": "A single drop of water hanging from an icicle against a snowy winter background, soft cold light, sharp focus on the drop",
+  "design": {
+    "palette": 4,
+    "cover_label": "Winter body fact",
+    "swipe_text": "Watch this",
+    "follow_line": "Your body, explained one fact a day"
+  },
+  "flash": {
+    "question": "Why does your nose run in the cold?",
+    "answer": "Your nose makes extra fluid to warm and moisten cold air.",
+    "detail": "A scarf over your nose warms the air and can help."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261202-1831/img_cover.jpg",
+  "cover_credit": null,
+  "cover_generated": true,
+  "ai_generated": true,
+  "cover_ai_generated": true,
+  "caption_plain": "That drip at the end of your nose on a cold day isn't a cold. When you breathe cold, dry air, nerves in your nose tell its glands to release extra fluid so the air is warm and moist before it reaches your lungs.\n\nThere's a second source too. Your warm breath condenses into droplets at the cold tip of your nose, the same way a window fogs up. Doctors call the whole thing cold-induced rhinitis, or 'skier's nose'.\n\nSend this to the friend who's always sniffing in winter. Does your nose run the second you step outside?",
+  "music_used": "documentary",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 13.69,
+    "question_size": 168
+  }
+}
