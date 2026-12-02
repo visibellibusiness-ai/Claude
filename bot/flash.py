@@ -114,13 +114,19 @@ def _ease(p):
 
 
 def _photo(post: dict) -> tuple[str, bool]:
-    """La foto del soggetto: la prima foto vera delle schede, altrimenti la copertina."""
+    """La foto del soggetto, in quest'ordine: (1) la copertina se è una foto vera, perché è la foto scelta
+    per l'argomento del post; (2) la prima foto vera delle schede; (3) la copertina generata, con l'etichetta AI.
+    Prima prendeva la prima scheda vera, e nel post del piede usciva uno stetoscopio (2/12/2026)."""
+    cover = post.get("cover_image")
+    cover_ok = bool(cover) and Path(cover).exists()
+    cover_ai = bool(post.get("cover_generated") or post.get("cover_ai_generated"))
+    if cover_ok and not cover_ai:
+        return cover, False
     for s in post.get("slides", []):
         if s.get("image") and not s.get("generated") and Path(s["image"]).exists():
             return s["image"], False
-    cover = post.get("cover_image")
-    if cover and Path(cover).exists():
-        return cover, bool(post.get("cover_generated") or post.get("cover_ai_generated"))
+    if cover_ok:
+        return cover, cover_ai
     raise ValueError("nessuna foto disponibile per il formato risposta lampo")
 
 
