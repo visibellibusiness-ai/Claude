@@ -2058,5 +2058,25 @@
       "palette": 3
     },
     "media_id": "18106715258373297"
+  },
+  {
+    "date": "20261202-1831",
+    "series": "facts",
+    "topic": "Runny nose in cold air: cold-induced rhinitis, humidifying glands, breath condensation",
+    "format": "reel",
+    "trial": false,
+    "music": "documentary",
+    "category": "human body",
+    "hook": "Why does your nose run in the cold?",
+    "slides": 3,
+    "variant": "flash",
+    "tags": [],
+    "design": {
+      "palette": 4,
+      "cover_label": "Winter body fact",
+      "swipe_text": "Watch this",
+      "follow_line": "Your body, explained one fact a day"
+    },
+    "media_id": "18110555252254444"
   }
 ]
