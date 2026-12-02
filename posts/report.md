@@ -1,21 +1,21 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 01/12/2026 alle 12:12 UTC. Follower: 1.
+Aggiornato il 02/12/2026 alle 14:40 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 753, di cui da non follower 753 (100%).
+- Visualizzazioni: 760, di cui da non follower 760 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 01/12/2026 | 105 | 105 | 112 | 112 | 0 | 0 |
+| 02/12/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 01/12/2026 | 111 | 111 | 119 | 119 | 0 | 0 |
 | 30/11/2026 | 28 | 28 | 38 | 38 | 0 | 0 |
 | 29/11/2026 | 120 | 120 | 129 | 129 | 2 | 0 |
 | 28/11/2026 | 150 | 150 | 163 | 163 | 1 | 0 |
 | 27/11/2026 | 277 | 284 | 311 | 311 | 3 | 2 |
 | 26/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 25/11/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 La copertura di giorni diversi non si somma: lo stesso account può essere contato più volte.
 
@@ -23,6 +23,8 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 30/11/2026 04:33 | reel | Why does your foot fall asleep? | 56 | 64 | 0,0% | 0,0% | 0,0% | n/d |  |
+| 29/11/2026 23:22 | reel | You can't breathe and swallow at once | 56 | 64 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 29/11/2026 03:58 | reel | Why your knuckles pop when you crack the | 100 | 105 | 0,0% | 0,0% | 2,0% | n/d |  |
 | 28/11/2026 22:59 | reel | You are paralyzed every night | 61 | 64 | 0,0% | 0,0% | 1,6% | n/d |  |
 | 28/11/2026 05:00 | reel | Why onions make you cry | 97 | 113 | 0,0% | 0,0% | 1,0% | n/d |  |
@@ -38,8 +40,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 19/11/2026 18:36 | reel | Tardigrades survived 10 days in open spa | 0 | 0 | n/d | n/d | n/d | n/d | copertura sotto 10 |
 | 19/11/2026 00:33 | reel | Lose half your liver. It grows back. | 2 | 2 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 18/11/2026 18:31 | reel | Your enamel never grows back | 35 | 37 | 0,0% | 0,0% | 0,0% | n/d |  |
-| 18/11/2026 00:31 | reel | Sunsets on Mars are blue, not red. | 2 | 2 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
-| 17/11/2026 18:32 | reel | Your eyes never stop moving | 98 | 112 | 1,0% | 0,0% | 0,0% | n/d |  |
 
 ### Reel
 
@@ -47,8 +47,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 17/11/2026 18:32 | Your eyes never stop moving | 4.120 | 70 |
-| 18/11/2026 00:31 | Sunsets on Mars are blue, not red. | 2.554 | 50 |
 | 18/11/2026 18:31 | Your enamel never grows back | 2.752 | 77.1 |
 | 19/11/2026 00:33 | Lose half your liver. It grows back. | 829 | 100 |
 | 19/11/2026 18:36 | Tardigrades survived 10 days in open spa | 6.852 | 0 |
@@ -63,13 +61,15 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 28/11/2026 05:00 | Why onions make you cry | 4.281 | 64.3 |
 | 28/11/2026 22:59 | You are paralyzed every night | 3.395 | 71.7 |
 | 29/11/2026 03:58 | Why your knuckles pop when you crack the | 2.845 | 79.8 |
+| 29/11/2026 23:22 | You can't breathe and swallow at once | 5.817 | 64.9 |
+| 30/11/2026 04:33 | Why does your foot fall asleep? | 2.750 | 89.3 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 16 | 837 | 0,5% | 0,0% |
+| reel | 16 | 849 | 0,4% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -77,9 +77,9 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
-| answer | 4 | 50.75 | 4514.5 | 43.85 |
+| answer | 3 | 67.0 | 5168.0 | 41.800000000000004 |
 | direct | 4 | 30.25 | 2989.25 | 82.0 |
-| flash | 3 | 100.33333333333333 | 3764.3333333333335 | 69.39999999999999 |
-| short | 4 | 52.25 | 2486.75 | 83.7 |
+| flash | 4 | 89.25 | 3510.75 | 74.375 |
+| short | 4 | 41.75 | 2911.0 | 82.42500000000001 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.

@@ -1957,7 +1957,19 @@
       "style": "mystery",
       "palette": 4
     },
-    "media_id": "18128843113686744"
+    "media_id": "18128843113686744",
+    "metrics": {
+      "reach": 56,
+      "views": 64,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 5817,
+      "ig_reels_video_view_total_time": 337442,
+      "reels_skip_rate": 64.9
+    }
   },
   {
     "date": "20261130-0433",
@@ -1977,7 +1989,19 @@
       "swipe_text": "Watch till end",
       "follow_line": "One quick body answer every day"
     },
-    "media_id": "18141592840726076"
+    "media_id": "18141592840726076",
+    "metrics": {
+      "reach": 56,
+      "views": 64,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2750,
+      "ig_reels_video_view_total_time": 159536,
+      "reels_skip_rate": 89.3
+    }
   },
   {
     "date": "20261201-0757",

@@ -1,0 +1,104 @@
+{
+  "reasoning": "Body and sleep topics are the page's only reliable reach driver, so this post covers the hypnic jerk. It is a near-universal bedtime experience most viewers have felt but cannot name, which puts 'you' in every line and invites comments like 'this happens to me'. It is not a repeat of the REM paralysis post, which covered deep sleep, while this one covers the moment of falling asleep. The mandatory direct-open experiment needs a self-contained first line, so the hook leads with the relatable jolt and slide 1 names it. There are 4 short slides, and the 70% highlight sits on slide 2 to keep slide 1 clean. Mystery music suits the eerie falling sensation. The palette rotates to 3.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "human body",
+  "topic": "Hypnic jerks: the falling jolt when drifting off to sleep",
+  "hook": "That falling jolt at bedtime has a name",
+  "slides": [
+    {
+      "title": "That falling jolt at bedtime has a name",
+      "body": "It's called a hypnic jerk: a sudden muscle twitch right as you drift off to sleep.",
+      "highlight": "",
+      "image_query": "bed pillow night",
+      "image_prompt": "Empty bed with rumpled sheets in a dark bedroom, soft blue moonlight from a window, a pillow slightly lifted as if jolted, dreamy atmosphere",
+      "image": "/home/runner/work/Claude/Claude/posts/20261202-1440/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Most people get them",
+      "body": "Up to 70% of people have them, often with a falling feeling, a flash of light or a loud bang.",
+      "highlight": "70%",
+      "image_query": "falling feather dark",
+      "image_prompt": "A single white feather falling through a dark starry void toward a soft glowing pillow, sense of sudden drop, cinematic lighting",
+      "image": "/home/runner/work/Claude/Claude/posts/20261202-1440/img_02.jpg",
+      "credit": "kevin dooley (CC BY 2.0) via openverse",
+      "generated": false
+    },
+    {
+      "title": "What makes them worse",
+      "body": "Caffeine, stress, poor sleep and late-night exercise can make them happen more often.",
+      "highlight": "",
+      "image_query": "coffee cup night",
+      "image_prompt": "Steaming coffee cup on a nightstand beside an alarm clock showing late night, dim warm lamp, dark bedroom background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261202-1440/img_03.jpg",
+      "credit": "Md.Shabbir Ahmed1 (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Normally harmless",
+      "body": "They're a normal type of muscle twitch, like hiccups. One theory says your brain mistakes relaxing for falling.",
+      "highlight": "",
+      "image_query": "sleeping cat bed",
+      "image_prompt": "Calm moonlit bedroom with a neatly made bed and a softly glowing brain-shaped cloud floating above the pillow, peaceful mood",
+      "image": "/home/runner/work/Claude/Claude/posts/20261202-1440/img_04.jpg",
+      "credit": "It's No Game (CC BY 2.0) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow for one body fact a day",
+  "caption": "You're drifting off, and suddenly your whole body jolts like you missed a step. That's a hypnic jerk, also called a sleep start, and up to 70% of people get them.\n\nThey're a harmless type of muscle twitch, the same family as hiccups. Caffeine, stress and too little sleep can make them more frequent. Scientists still debate exactly why they happen. One theory is that your brain misreads your muscles relaxing as falling.\n\nSend this to the person who kicks you in bed every night. Do you also get the falling feeling, or just the twitch?\n\nSources: Cleveland Clinic, Sleep Foundation.\n\n📷 kevin dooley (CC BY 2.0) via openverse · Md.Shabbir Ahmed1 (CC BY-SA 4.0) via wikimedia · It's No Game (CC BY 2.0) via wikimedia",
+  "hashtags": [
+    "hypnicjerk",
+    "sleepfacts",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Cleveland Clinic: Hypnic Jerks (Sleep Starts), my.clevelandclinic.org",
+    "Sleep Foundation: Hypnic Jerks, sleepfoundation.org",
+    "American Academy of Sleep Medicine, International Classification of Sleep Disorders: Sleep Starts (Hypnic Jerks)"
+  ],
+  "image_query": "bed pillow night",
+  "image_prompt": "Dark moonlit bedroom with an empty bed, sheets mid-air as if suddenly jolted, a faint sense of falling, blue cinematic light",
+  "design": {
+    "palette": 3,
+    "cover_label": "Sleep science",
+    "swipe_text": "Watch this",
+    "follow_line": "Daily facts about your own body"
+  },
+  "variant": "direct",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261202-1440/img_cover.jpg",
+  "cover_credit": null,
+  "cover_generated": true,
+  "ai_generated": true,
+  "cover_ai_generated": true,
+  "caption_plain": "You're drifting off, and suddenly your whole body jolts like you missed a step. That's a hypnic jerk, also called a sleep start, and up to 70% of people get them.\n\nThey're a harmless type of muscle twitch, the same family as hiccups. Caffeine, stress and too little sleep can make them more frequent. Scientists still debate exactly why they happen. One theory is that your brain misreads your muscles relaxing as falling.\n\nSend this to the person who kicks you in bed every night. Do you also get the falling feeling, or just the twitch?\n\nSources: Cleveland Clinic, Sleep Foundation.",
+  "design_used": {
+    "style": "mystery",
+    "palette": 3
+  },
+  "reel_fx": {
+    "motion": "in",
+    "entrances": [
+      "scale",
+      "rise",
+      "blur",
+      "rise",
+      "right"
+    ],
+    "cuts": [
+      "cut",
+      "glitch",
+      "dip",
+      "flash",
+      "cut"
+    ]
+  },
+  "music_used": "lofi"
+}
