@@ -2120,5 +2120,25 @@
       "palette": 0
     },
     "media_id": "18184150894439032"
+  },
+  {
+    "date": "20261203-2221",
+    "series": "facts",
+    "topic": "Eyelid twitching: myokymia, triggers, when to see a doctor",
+    "format": "reel",
+    "trial": false,
+    "music": "flash_piano_marimba",
+    "category": "human body",
+    "hook": "Why does your eyelid twitch?",
+    "slides": 3,
+    "variant": "flash",
+    "tags": [],
+    "design": {
+      "palette": 1,
+      "cover_label": "Your body, explained",
+      "swipe_text": "Watch this",
+      "follow_line": "Your body's quirks, explained daily"
+    },
+    "media_id": "17875342248646954"
   }
 ]
