@@ -1,0 +1,91 @@
+{
+  "reasoning": "Mandatory flash answer Reel experiment, so format is reel with trial off. Body topics hold the reach (about 100 per Reel), so I picked a near-universal, relatable body question that has not been covered yet: eyelid twitching. The answer and detail use only what Mayo Clinic, Cleveland Clinic, the AAO and the NHS all agree on: spasms of the eyelid muscle, common triggers, usually harmless. 'Can' is kept where the sources hedge. Palette 1 and lofi music continue the rotation after the last post (palette 0, mystery). No tags, because the fact is general medical knowledge, not owned by one institution. The caption closes with a share prompt and a relatable question to test comments.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "human body",
+  "topic": "Eyelid twitching: myokymia, triggers, when to see a doctor",
+  "hook": "Why does your eyelid twitch?",
+  "slides": [
+    {
+      "title": "A tiny muscle misfiring",
+      "body": "The twitch is called myokymia: repeated, involuntary spasms of the muscle that closes your eyelid.",
+      "highlight": "",
+      "image_query": "eyelid closeup",
+      "image_prompt": "Extreme macro of a closed eyelid shape rendered as soft sculpted clay, gentle ripple lines across it, warm studio light, minimal background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261203-2221/img_01.jpg",
+      "credit": "orangeacid (CC BY 2.0) via openverse",
+      "generated": false
+    },
+    {
+      "title": "Common triggers",
+      "body": "Stress, tiredness, caffeine, alcohol, eye strain and bright light can all set off a twitch.",
+      "highlight": "",
+      "image_query": "coffee cup",
+      "image_prompt": "Steaming coffee cup beside an alarm clock showing late night, dim desk lamp glow, scattered sticky notes without writing, moody tones",
+      "image": "/home/runner/work/Claude/Claude/posts/20261203-2221/img_02.jpg",
+      "credit": "Julius Schorzman (CC BY-SA 2.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Usually harmless",
+      "body": "Most twitches fade on their own. See a doctor if one lasts for weeks or spreads to other parts of your face.",
+      "highlight": "",
+      "image_query": "",
+      "image_prompt": "Stethoscope resting beside folded reading glasses on a calm wooden desk, soft morning window light, clean minimal scene",
+      "image": "/home/runner/work/Claude/Claude/posts/20261203-2221/img_03.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for more body facts",
+  "caption": "That annoying flicker in your eyelid has a name: myokymia. It's a small muscle in your eyelid firing on its own, again and again, and nobody else can usually see it.\n\nStress, short sleep and too much coffee are the usual suspects. Most twitches are harmless and fade on their own. If one lasts for weeks or spreads across your face, get it checked.\n\nSend this to the friend who always blames their twitch on coffee. Is yours twitching right now? 👁️\n\nSources: Mayo Clinic, Cleveland Clinic, NHS.\n\n📷 orangeacid (CC BY 2.0) via openverse · Julius Schorzman (CC BY-SA 2.0) via wikimedia",
+  "hashtags": [
+    "eyetwitch",
+    "humanbody",
+    "bodyfacts",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Mayo Clinic: Eye twitching – causes and symptoms (mayoclinic.org)",
+    "Cleveland Clinic: Eyelid twitching (myokymia) (my.clevelandclinic.org)",
+    "American Academy of Ophthalmology: What is eyelid twitching? (aao.org)",
+    "NHS: Eye twitching (nhs.uk)"
+  ],
+  "image_query": "eyelid closeup",
+  "image_prompt": "Macro close-up of a closed eyelid shape sculpted from soft clay with a tiny lightning spark above it, warm moody light, minimal dark background",
+  "design": {
+    "palette": 1,
+    "cover_label": "Your body, explained",
+    "swipe_text": "Watch this",
+    "follow_line": "Your body's quirks, explained daily"
+  },
+  "flash": {
+    "question": "Why does your eyelid twitch?",
+    "answer": "Eyelid muscle spasms, often triggered by stress, tiredness or caffeine.",
+    "detail": "Most eyelid twitches are harmless and fade on their own."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261203-2221/img_cover.jpg",
+  "cover_credit": "orangeacid (CC BY 2.0) via openverse",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "That annoying flicker in your eyelid has a name: myokymia. It's a small muscle in your eyelid firing on its own, again and again, and nobody else can usually see it.\n\nStress, short sleep and too much coffee are the usual suspects. Most twitches are harmless and fade on their own. If one lasts for weeks or spreads across your face, get it checked.\n\nSend this to the friend who always blames their twitch on coffee. Is yours twitching right now? 👁️\n\nSources: Mayo Clinic, Cleveland Clinic, NHS.",
+  "music_used": "flash_piano_marimba",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 12.62,
+    "question_size": 110,
+    "style": "B",
+    "contrast": 7.54,
+    "lines": [
+      2,
+      5,
+      3
+    ]
+  }
+}
