@@ -160,9 +160,10 @@ VARIANT_RULES = {
     "flash": (
         "FLASH ANSWER REEL. The video is a 13-second loop with three texts only, written in the 'flash' field: "
         "1) question: the exact question a curious viewer would ask, about the viewer's own body, brain or senses, "
-        "plain words, 8 words at most, ending with '?'; it is shown huge on frame 1 and is the cover. "
-        "2) answer: one sentence that answers it, 11 words at most, concrete and plain. "
-        "3) detail: one practical tip or surprising extra, 11 words at most, that still makes sense on its own "
+        "plain words, 8 words at most AND 34 characters at most (spaces and '?' included, count them), ending with '?'; "
+        "it is shown huge on frame 1 and is the cover, and longer questions do not fit the design. "
+        "2) answer: one sentence that answers it, 11 words at most AND 80 characters at most, concrete and plain. "
+        "3) detail: one practical tip or surprising extra, 11 words at most AND 80 characters at most, that still makes sense on its own "
         "(never 'it' or 'this' pointing back to the answer). "
         "Strict fact rule for these three texts: state as fact only what at least two independent authoritative "
         "sources say (medical institution, peer-reviewed paper, official classification). Never present as fact "
@@ -178,9 +179,9 @@ FLASH_SCHEMA = {
     "type": "object",
     "description": "Texts of the flash answer Reel (see the experiment rules)",
     "properties": {
-        "question": {"type": "string", "description": "8 words at most, ends with '?'"},
-        "answer": {"type": "string", "description": "11 words at most, one sentence"},
-        "detail": {"type": "string", "description": "11 words at most, makes sense on its own"},
+        "question": {"type": "string", "description": "8 words and 34 characters at most, ends with '?'"},
+        "answer": {"type": "string", "description": "11 words and 80 characters at most, one sentence"},
+        "detail": {"type": "string", "description": "11 words and 80 characters at most, makes sense on its own"},
     },
     "required": ["question", "answer", "detail"],
     "additionalProperties": False,
