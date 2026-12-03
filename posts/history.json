@@ -2102,5 +2102,23 @@
       "follow_line": "Your body, explained one fact a day"
     },
     "media_id": "18110555252254444"
+  },
+  {
+    "date": "20261203-1906",
+    "series": "facts",
+    "topic": "Why the stomach doesn't digest itself: acid pH, mucus-bicarbonate barrier, ulcers",
+    "format": "reel",
+    "trial": false,
+    "music": "mystery",
+    "category": "human body",
+    "hook": "Why your stomach doesn't digest itself",
+    "slides": 3,
+    "variant": "short",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 0
+    },
+    "media_id": "18184150894439032"
   }
 ]
