@@ -2019,7 +2019,19 @@
       "style": "mystery",
       "palette": 1
     },
-    "media_id": "17902269120396124"
+    "media_id": "17902269120396124",
+    "metrics": {
+      "reach": 106,
+      "views": 113,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7104,
+      "ig_reels_video_view_total_time": 774410,
+      "reels_skip_rate": 63.6
+    }
   },
   {
     "date": "20261201-1213",
@@ -2039,7 +2051,19 @@
       "swipe_text": "Watch this",
       "follow_line": "One body fact you didn't know, daily"
     },
-    "media_id": "17992722974874958"
+    "media_id": "17992722974874958",
+    "metrics": {
+      "reach": 5,
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4749,
+      "ig_reels_video_view_total_time": 23748,
+      "reels_skip_rate": 60
+    }
   },
   {
     "date": "20261202-1440",

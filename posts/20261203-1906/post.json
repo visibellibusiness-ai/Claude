@@ -1,0 +1,94 @@
+{
+  "reasoning": "Mandatory short-Reel experiment: 3 slides, 7-word hook, bodies of 12 words or fewer. The topic is the viewer's own body, which is the core that reaches about 100 people. It has not been covered before. 'Why your stomach doesn't digest itself' uses the 'why' question shape, which kept skip rates near 64 on fingers and onions. The slides follow an answer structure (problem, shield, failure), the variant with the lowest skip median. Mystery music and palette 0 continue the rotation. The caption ends with a share prompt, and there are no tags because the facts come from general medical references.",
+  "format": "reel",
+  "music": "mystery",
+  "trial": false,
+  "category": "human body",
+  "topic": "Why the stomach doesn't digest itself: acid pH, mucus-bicarbonate barrier, ulcers",
+  "hook": "Why your stomach doesn't digest itself",
+  "slides": [
+    {
+      "title": "Seriously strong acid",
+      "body": "Your stomach acid can reach pH 1.5, more acidic than lemon juice.",
+      "highlight": "pH 1.5",
+      "image_query": "lemon juice acid",
+      "image_prompt": "A glass beaker of bubbling clear liquid beside a sliced lemon on a dark lab bench, dramatic side light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261203-1906/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "A living shield",
+      "body": "A thick mucus layer, loaded with bicarbonate, neutralizes acid at the wall.",
+      "highlight": "",
+      "image_query": "stomach lining microscope",
+      "image_prompt": "A glossy protective gel layer coating a pink textured surface, droplets of acid beading and sliding off, macro view",
+      "image": "/home/runner/work/Claude/Claude/posts/20261203-1906/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "When it fails",
+      "body": "If the shield weakens, acid can eat a sore: an ulcer.",
+      "highlight": "Ulcer",
+      "image_query": "",
+      "image_prompt": "A cracked protective shield with a small glowing red spot burning through, symbolic, dark background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261203-1906/img_03.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for a body fact every day",
+  "caption": "Your stomach holds acid that can reach pH 1.5, which is more acidic than lemon juice. It helps break down your food, so why doesn't it break down your stomach too?\n\nThe answer is a thick layer of mucus rich in bicarbonate. It neutralizes the acid right at the stomach wall. When that barrier is damaged, for example by H. pylori bacteria or by regular use of painkillers like ibuprofen, acid can wear a sore into the lining: a peptic ulcer.\n\nSend this to someone who says they have a stomach of steel. Sources: StatPearls (NIH), NIDDK.",
+  "hashtags": [
+    "stomachfacts",
+    "digestion",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "StatPearls (NCBI Bookshelf): Physiology, Gastric Acid / Gastric Mucosa",
+    "NIDDK (NIH): Symptoms and Causes of Peptic Ulcers",
+    "Britannica: Stomach – gastric mucosal barrier"
+  ],
+  "image_query": "human stomach anatomy",
+  "image_prompt": "An anatomical stomach model glowing softly from inside, with tiny acid bubbles swirling, set on a dark reflective surface",
+  "design": {
+    "palette": 0,
+    "cover_label": "Your body",
+    "swipe_text": "Watch this",
+    "follow_line": "Daily facts about your own body"
+  },
+  "variant": "short",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261203-1906/img_cover.jpg",
+  "cover_credit": null,
+  "cover_generated": true,
+  "ai_generated": true,
+  "cover_ai_generated": true,
+  "caption_plain": "Your stomach holds acid that can reach pH 1.5, which is more acidic than lemon juice. It helps break down your food, so why doesn't it break down your stomach too?\n\nThe answer is a thick layer of mucus rich in bicarbonate. It neutralizes the acid right at the stomach wall. When that barrier is damaged, for example by H. pylori bacteria or by regular use of painkillers like ibuprofen, acid can wear a sore into the lining: a peptic ulcer.\n\nSend this to someone who says they have a stomach of steel. Sources: StatPearls (NIH), NIDDK.",
+  "design_used": {
+    "style": "mystery",
+    "palette": 0
+  },
+  "reel_fx": {
+    "motion": "in",
+    "entrances": [
+      "blur",
+      "scale",
+      "left",
+      "right",
+      "rise"
+    ],
+    "cuts": [
+      "cut",
+      "dip",
+      "cut",
+      "punch",
+      "glitch"
+    ]
+  },
+  "music_used": "mystery"
+}
