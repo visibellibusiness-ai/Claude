@@ -2140,5 +2140,23 @@
       "follow_line": "Your body's quirks, explained daily"
     },
     "media_id": "17875342248646954"
+  },
+  {
+    "date": "20261204-1143",
+    "series": "facts",
+    "topic": "Tongue taste map myth: all tastes everywhere, 1901/1942 origin, taste cell renewal",
+    "format": "reel",
+    "trial": false,
+    "music": "documentary",
+    "category": "human body",
+    "hook": "Every part of your tongue tastes everything",
+    "slides": 4,
+    "variant": "answer",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 2
+    },
+    "media_id": "18120275033593331"
   }
 ]
