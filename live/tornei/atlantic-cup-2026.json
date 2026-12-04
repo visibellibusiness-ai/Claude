@@ -1,0 +1,11 @@
+{
+  "attivo": false,
+  "adapter": "manuale",
+  "base_url": "https://www.theapp.global/tour-schedule/2026-app-atlantic-cup",
+  "tournament": "APP Atlantic Cup presented by Discover",
+  "slug": "atlantic-cup-2026",
+  "events": [],
+  "match_stories": [],
+  "phase_stories": [],
+  "handles": {}
+}

@@ -12,4 +12,8 @@ def get_adapter(name: str):
         from live.adapters import ppatour
 
         return ppatour
+    if name == "tournify":
+        from live.adapters import tournify
+
+        return tournify
     raise ValueError(f"Adapter sconosciuto: {name}")

@@ -11,6 +11,15 @@ on:
         description: "Quanti contenuti della coda saltare dall'inizio"
         type: string
         default: "0"
+      config:
+        description: "File del torneo (es. live/tornei/atlantic-cup-2026.json)"
+        type: string
+        default: "live/torneo.json"
+      account:
+        description: "Account su cui pubblicare (pickleball.spot solo con ok esplicito di Andrea e chiavi PBS_IG_*)"
+        type: choice
+        options: ["you.didnot.know", "pickleball.spot"]
+        default: "you.didnot.know"
 
 permissions:
   contents: read
@@ -37,10 +46,24 @@ jobs:
       # blocchi dell'API. La coda resta intatta (LIVE_PROVA=1).
       - name: Pubblica in modalità prova
         env:
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          ACCOUNT: ${{ inputs.account }}
+          PROVA_USER_ID: ${{ secrets.IG_USER_ID }}
+          PROVA_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PBS_USER_ID: ${{ secrets.PBS_IG_USER_ID }}
+          PBS_TOKEN: ${{ secrets.PBS_IG_ACCESS_TOKEN }}
+          LIVE_CONFIG: ${{ inputs.config }}
           MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
           LIVE_PROVA: "1"
           LIVE_LIMITE: ${{ inputs.limite }}
           LIVE_SALTA: ${{ inputs.salta }}
-        run: python -m live.main publish
+        run: |
+          if [ "$ACCOUNT" = "pickleball.spot" ]; then
+            export IG_USER_ID="$PBS_USER_ID" IG_ACCESS_TOKEN="$PBS_TOKEN"
+          else
+            export IG_USER_ID="$PROVA_USER_ID" IG_ACCESS_TOKEN="$PROVA_TOKEN"
+          fi
+          if [ -z "$IG_USER_ID" ] || [ -z "$IG_ACCESS_TOKEN" ]; then
+            echo "::error::Chiavi Instagram mancanti per $ACCOUNT: niente pubblicato"; exit 1
+          fi
+          echo "Account: $ACCOUNT, torneo: $LIVE_CONFIG"
+          python -m live.main publish
