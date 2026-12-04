@@ -1,0 +1,107 @@
+{
+  "reasoning": "Mandatory answer-first experiment: the cover states the fact itself, 'every part of your tongue tastes everything'. The topic is the viewer's own senses, which matches the body/brain core that reaches about 100 people per Reel. The tongue map is a myth most viewers learned at school, so the claim is counterintuitive. Slide 4 is a self-test that may prompt comments and shares. Settings: Reel, trial off, 4 content slides as required. Music is documentary, the genre used by the two answer Reels with the lowest skip rates (52.4 and 63.6). Palette 2 continues the rotation. The fact is backed by Nature (2006 taste receptor review), NCBI InformedHealth and Smithsonian. No tags, because no listed institution is the source or subject of the fact.",
+  "format": "reel",
+  "music": "documentary",
+  "trial": false,
+  "category": "human body",
+  "topic": "Tongue taste map myth: all tastes everywhere, 1901/1942 origin, taste cell renewal",
+  "hook": "Every part of your tongue tastes everything",
+  "slides": [
+    {
+      "title": "The map was a mistake",
+      "body": "A 1901 German study found tiny sensitivity differences. A 1942 textbook turned them into strict taste zones.",
+      "highlight": "1901",
+      "image_query": "old science textbook",
+      "image_prompt": "An old yellowed anatomy book lying open on a wooden desk, a faded diagram of a tongue split into colored zones, warm lamp light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261204-1143/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "All five, everywhere",
+      "body": "Taste buds all over your tongue detect sweet, salty, sour, bitter and umami. Some spots are only slightly more sensitive.",
+      "highlight": "5",
+      "image_query": "tongue taste buds macro",
+      "image_prompt": "Five small bowls in a row holding sugar, sea salt, a lemon slice, dark coffee beans and mushrooms, on a soft pink surface",
+      "image": "/home/runner/work/Claude/Claude/posts/20261204-1143/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Taste cells don't last",
+      "body": "Each taste receptor cell lives only about one to two weeks before a new one replaces it.",
+      "highlight": "2 wks",
+      "image_query": "taste bud microscope",
+      "image_prompt": "Glowing microscopic cluster of round cells shaped like a bud, some fading and new ones growing, soft pink and teal light, scientific illustration style",
+      "image": "/home/runner/work/Claude/Claude/posts/20261204-1143/img_03.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Test it yourself",
+      "body": "Dab a little sugar on the tip, side and back of your tongue. You will taste sweet every time.",
+      "highlight": "",
+      "image_query": "sugar on spoon",
+      "image_prompt": "A silver teaspoon heaped with white sugar crystals sparkling under bright light, a few grains scattered on a dark table",
+      "image": "/home/runner/work/Claude/Claude/posts/20261204-1143/img_04.jpg",
+      "credit": "APN MJM (CC BY-SA 3.0) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow for facts you can test today",
+  "caption": "Remember the tongue map from school, with sweet on the tip and bitter at the back? It was never true. It traces back to a 1901 German study that found only tiny differences in sensitivity. A 1942 textbook turned those into strict zones.\n\nIn reality, taste buds all over your tongue pick up all five basic tastes. The cells inside them are replaced roughly every one to two weeks.\n\nDid your school teach you the tongue map too? Send this to someone who still believes it. 👅\n\nSources: Nature (Chandrashekar et al., 2006), NCBI InformedHealth, Smithsonian Magazine.\n\n📷 APN MJM (CC BY-SA 3.0) via wikimedia",
+  "hashtags": [
+    "tonguemap",
+    "tastebuds",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Chandrashekar J. et al. (2006) The receptors and cells for mammalian taste. Nature 444:288-294",
+    "InformedHealth.org (NCBI Bookshelf): How does our sense of taste work?",
+    "Smithsonian Magazine: The Tongue Map: Tasteless Myth Debunked",
+    "Scientific American: The tongue map myth (Hänig 1901, Boring 1942)"
+  ],
+  "image_query": "tongue taste map",
+  "image_prompt": "A pink tongue-shaped jelly on a white plate with sugar, salt, lemon and coffee beans scattered across every part of it, bright studio light",
+  "design": {
+    "palette": 2,
+    "cover_label": "School got it wrong",
+    "swipe_text": "Watch this",
+    "follow_line": "One surprising body fact, every day"
+  },
+  "variant": "answer",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261204-1143/img_cover.jpg",
+  "cover_credit": null,
+  "cover_generated": true,
+  "ai_generated": true,
+  "cover_ai_generated": true,
+  "caption_plain": "Remember the tongue map from school, with sweet on the tip and bitter at the back? It was never true. It traces back to a 1901 German study that found only tiny differences in sensitivity. A 1942 textbook turned those into strict zones.\n\nIn reality, taste buds all over your tongue pick up all five basic tastes. The cells inside them are replaced roughly every one to two weeks.\n\nDid your school teach you the tongue map too? Send this to someone who still believes it. 👅\n\nSources: Nature (Chandrashekar et al., 2006), NCBI InformedHealth, Smithsonian Magazine.",
+  "design_used": {
+    "style": "mystery",
+    "palette": 2
+  },
+  "reel_fx": {
+    "motion": "in",
+    "entrances": [
+      "right",
+      "scale",
+      "right",
+      "blur",
+      "left",
+      "blur"
+    ],
+    "cuts": [
+      "cut",
+      "glitch",
+      "flash",
+      "dip",
+      "punch",
+      "dip"
+    ]
+  },
+  "music_used": "documentary"
+}
