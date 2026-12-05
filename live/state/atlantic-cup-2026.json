@@ -2,7 +2,7 @@
  "queue": [
   {
    "tipo": "story",
-   "file": "posts/live/atlantic-cup-2026/sprint_05.png"
+   "file": "posts/live/atlantic-cup-2026/sprint_06.png"
   }
  ],
  "published_phases": [
@@ -12,6 +12,7 @@
   "sprint_02",
   "sprint_03",
   "sprint_04",
-  "sprint_05"
+  "sprint_05",
+  "sprint_06"
  ]
 }
