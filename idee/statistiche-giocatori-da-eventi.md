@@ -71,3 +71,15 @@ If he plays against 7 DPR's players 100 times, he will be the best player, a pre
 Applicazione: il rating nasce solo dai risultati contro gli avversari, tutti partono uguali (niente partenza dal DUPR);
 il livello degli avversari si misura col nostro rating, non col loro DUPR. Il DUPR resta solo come dato mostrato nel
 profilo. Le partite giocate non danno punti da sole: riducono l'incertezza del rating (servono vittorie, non presenze).
+
+## Nuova indicazione di Andrea (5/12/2026, circa 02:50): due ranking, il DUPR si usa
+Parole di Andrea: «regardless all the rules we already put down, we have to use the DPR, because in a kind of ranking we
+can start every year with a 0, and the more a player play, the more they raise ... ranking. Okay, so if you don't play,
+you take 0 points. Then with UPR we could create another one kind of ranking where a variable could be the difference
+between the player DPR and the opponent's DPR, and then with that difference create a multiplication ... ranking.»
+Come l'ho capita:
+1. Ranking stagionale (tipo Race): tutti a 0 il 1 gennaio, punti solo giocando e vincendo, chi non gioca resta a 0.
+2. Ranking DUPR: ogni vittoria vale punti moltiplicati in base alla differenza tra DUPR dell'avversario e DUPR del giocatore
+   (battere uno più forte vale di più). Supera la correzione delle 02:45 per questo ranking.
+Domande aperte ad Andrea: i due ranking sostituiscono il metodo C o si aggiungono; i punti per vittoria (fissi o per
+livello del torneo e turno); le sconfitte; il DUPR di quale data.
