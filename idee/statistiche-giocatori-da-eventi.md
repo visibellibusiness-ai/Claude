@@ -48,3 +48,14 @@ Mio parere in chat: modello valido (come Strava, Spotify Wrapped, UTR: il giocat
 da risolvere: verifica dell'identità, GDPR e consenso, diritti delle foto (solo foto di Andrea o con licenza), spazio
 sponsor nei template (layout spazi A/B/C), misura del traffico (link tracciati). È lavoro del sito: va alla chat SITO WEB
 quando arriva il suo turno. Posizione nel piano: dopo il database e i profili.
+
+## Decisioni di Andrea sull'area riservata (5/12/2026, circa 02:35)
+1. Accesso: il giocatore lo chiede, Andrea modera a mano ogni richiesta.
+2. Privacy (GDPR): ok.
+3. Foto: grafiche con le nostre foto; in più un flusso in cui il giocatore manda foto sue (di sé), spunta una casella
+   con un modulo-contratto in cui dichiara di avere i diritti sulle foto e ce ne concede l'uso, prendendosi la responsabilità.
+   Poi io propongo grafiche con quelle foto, Andrea le approva, il giocatore riceve una mail da PickleballSpot
+   ("nuove grafiche disponibili") e le pubblica. In futuro app mobile con notifica push ("nuovo asset da pubblicare").
+   Mio avviso dato in chat: la dichiarazione del giocatore sposta la responsabilità verso di lui ma non ci protegge del
+   tutto da chi ha scattato la foto (il fotografo può chiedere a noi; noi possiamo poi rivalerci sul giocatore): servono
+   testo del contratto rivisto da un legale, nome del fotografo nel modulo, procedura di rimozione rapida.
