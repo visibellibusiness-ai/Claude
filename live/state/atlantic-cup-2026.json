@@ -2,14 +2,11 @@
  "queue": [
   {
    "tipo": "story",
-   "file": "posts/live/atlantic-cup-2026/relay_lineup_eur.png"
-  },
-  {
-   "tipo": "story",
-   "file": "posts/live/atlantic-cup-2026/relay_lineup_usa.png"
+   "file": "posts/live/atlantic-cup-2026/campioni_usa.png"
   }
  ],
  "published_phases": [
+  "campioni_usa",
   "lineup_eur",
   "lineup_usa",
   "relay_lineup_eur",
