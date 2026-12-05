@@ -1,0 +1,91 @@
+{
+  "reasoning": "The mandatory flash experiment needs a question about the viewer's own body. Ringing ears after loud music is a common, relatable experience. The answer (damaged inner-ear hair cells) is well documented by NIDCD, CDC and Mayo Clinic. The extra detail, that those cells never regrow, is surprising and gives viewers a reason to share it. This topic is new; earlier ear posts covered popping and earwax. Palette rotates to 0 and music to lofi, because the flash_piano_marimba track is not in the allowed list. The caption ends with a share nudge, per the strategy.",
+  "format": "reel",
+  "music": "mystery",
+  "trial": false,
+  "category": "human body",
+  "topic": "Ringing ears after loud noise: inner-ear hair cell damage, temporary tinnitus, no regrowth",
+  "hook": "Why do ears ring after concerts?",
+  "slides": [
+    {
+      "title": "Tiny hair cells",
+      "body": "Your inner ear has about 16,000 hair cells that turn sound vibrations into nerve signals for your brain.",
+      "highlight": "16,000",
+      "image_query": "rock concert stage",
+      "image_prompt": "A glowing concert stage with giant speakers and sound waves rippling through smoky air, dramatic lights, no people",
+      "image": "/home/runner/work/Claude/Claude/posts/20261205-2331/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Ringing is a warning",
+      "body": "Loud noise can overwork and damage those cells. The ringing often fades within 16 to 48 hours.",
+      "highlight": "48h",
+      "image_query": "loudspeaker closeup",
+      "image_prompt": "Close-up of a large vibrating loudspeaker cone with visible sound waves bending delicate glowing fibers nearby",
+      "image": "/home/runner/work/Claude/Claude/posts/20261205-2331/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "They never grow back",
+      "body": "Hair cells destroyed by noise don't regrow in humans, so repeated loud exposure can make hearing loss permanent.",
+      "highlight": "0",
+      "image_query": "foam earplugs",
+      "image_prompt": "A pair of bright foam earplugs resting on a dark surface beside a concert ticket stub without text",
+      "image": "/home/runner/work/Claude/Claude/posts/20261205-2331/img_03.jpg",
+      "credit": "Sokolikmawwer0 (CC BY-SA 3.0) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow so you never miss the next one",
+  "caption": "That ringing after a concert is a sign of strain. Loud sound can damage the tiny hair cells in your inner ear that turn vibrations into signals for your brain.\n\nThe ringing often fades within a day or two. Hair cells destroyed by noise never grow back, though, so repeated loud nights can add up to permanent hearing loss. Foam earplugs cost almost nothing.\n\nSend this to the friend who always stands next to the speakers. 🎧\n\nSources: NIDCD (NIH), CDC, Mayo Clinic\n\n📷 PinkBeachPlanet (CC BY-SA 4.0) via wikimedia · Sokolikmawwer0 (CC BY-SA 3.0) via wikimedia",
+  "hashtags": [
+    "tinnitus",
+    "hearingloss",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "NIDCD (NIH): Noise-Induced Hearing Loss, nidcd.nih.gov",
+    "CDC: What Noises Cause Hearing Loss?, cdc.gov/hearing-loss",
+    "Mayo Clinic: Tinnitus, symptoms and causes",
+    "Hearing Health Foundation: hair cells and hearing loss"
+  ],
+  "image_query": "concert crowd lights",
+  "image_prompt": "Huge concert speakers glowing in a dark arena with visible sound waves rippling outward toward a small fragile seashell",
+  "design": {
+    "palette": 0,
+    "cover_label": "Your ears",
+    "swipe_text": "Watch this",
+    "follow_line": "Daily facts about your own body"
+  },
+  "flash": {
+    "question": "Why do ears ring after concerts?",
+    "answer": "Loud noise can damage your inner ear's hair cells, causing ringing.",
+    "detail": "Inner ear hair cells destroyed by noise never grow back in humans."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261205-2331/img_cover.jpg",
+  "cover_credit": "PinkBeachPlanet (CC BY-SA 4.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "That ringing after a concert is a sign of strain. Loud sound can damage the tiny hair cells in your inner ear that turn vibrations into signals for your brain.\n\nThe ringing often fades within a day or two. Hair cells destroyed by noise never grow back, though, so repeated loud nights can add up to permanent hearing loss. Foam earplugs cost almost nothing.\n\nSend this to the friend who always stands next to the speakers. 🎧\n\nSources: NIDCD (NIH), CDC, Mayo Clinic",
+  "music_used": "flash_piano_marimba",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 13.96,
+    "question_size": 110,
+    "style": "B",
+    "contrast": 4.97,
+    "lines": [
+      2,
+      4,
+      4
+    ]
+  }
+}

@@ -1,15 +1,16 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 05/12/2026 alle 04:45 UTC. Follower: 1.
+Aggiornato il 05/12/2026 alle 23:30 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 463, di cui da non follower 463 (100%).
+- Visualizzazioni: 576, di cui da non follower 576 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 04/12/2026 | 31 | 31 | 39 | 39 | 0 | 0 |
+| 05/12/2026 | 26 | 26 | 32 | 32 | 1 | 0 |
+| 04/12/2026 | 103 | 103 | 120 | 120 | 0 | 0 |
 | 03/12/2026 | 105 | 105 | 119 | 119 | 0 | 0 |
 | 02/12/2026 | 16 | 16 | 19 | 19 | 0 | 0 |
 | 01/12/2026 | 111 | 111 | 119 | 119 | 0 | 0 |
@@ -22,6 +23,8 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 03/12/2026 22:21 | reel | Why does your eyelid twitch? | 103 | 115 | 0,0% | 0,0% | 0,0% | n/d |  |
+| 03/12/2026 19:06 | reel | Why your stomach doesn't digest itself | 2 | 3 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 02/12/2026 18:31 | reel | Why does your nose run in the cold? | 8 | 11 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 02/12/2026 14:40 | reel | That falling jolt at bedtime has a name | 11 | 12 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 01/12/2026 12:13 | reel | Why your ears pop on a plane | 5 | 6 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
@@ -34,9 +37,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 28/11/2026 00:44 | reel | Your pupils grow when you think hard | 105 | 115 | 1,0% | 0,0% | 0,0% | n/d |  |
 | 27/11/2026 10:06 | reel | Why do your fingers wrinkle in water? | 104 | 120 | 1,0% | 0,0% | 0,0% | n/d |  |
 | 22/11/2026 03:31 | reel | Why ice cream gives you brain freeze | 87 | 95 | 0,0% | 0,0% | 1,1% | n/d |  |
-| 21/11/2026 22:25 | reel | A man hiccuped for 68 years | 1 | 1 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
-| 21/11/2026 19:48 | carousel | Mexico just caught an FBI top-10 fugitiv | 0 | 0 | n/d | n/d | n/d | n/d | copertura sotto 10 |
-| 21/11/2026 19:48 | reel | Mexico just caught an FBI top-10 fugitiv | 3 | 3 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 
 ### Reel
 
@@ -44,8 +44,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 21/11/2026 19:48 | Mexico just caught an FBI top-10 fugitiv | 2.028 | 100 |
-| 21/11/2026 22:25 | A man hiccuped for 68 years | 1.385 | 100 |
 | 22/11/2026 03:31 | Why ice cream gives you brain freeze | 2.452 | 83 |
 | 27/11/2026 10:06 | Why do your fingers wrinkle in water? | 4.167 | 64.1 |
 | 28/11/2026 00:44 | Your pupils grow when you think hard | 5.278 | 52.4 |
@@ -58,13 +56,14 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 01/12/2026 12:13 | Why your ears pop on a plane | 4.749 | 60 |
 | 02/12/2026 14:40 | That falling jolt at bedtime has a name | 1.732 | 81.8 |
 | 02/12/2026 18:31 | Why does your nose run in the cold? | 5.051 | 50 |
+| 03/12/2026 19:06 | Why your stomach doesn't digest itself | 16.095 | 50 |
+| 03/12/2026 22:21 | Why does your eyelid twitch? | 2.253 | 82.5 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
-| carousel | 1 | 0 | n/d | n/d |
-| reel | 14 | 800 | 0,2% | 0,0% |
+| reel | 14 | 901 | 0,2% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -73,8 +72,8 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
 | answer | 2 | 105.5 | 6191.0 | 58.0 |
-| direct | 3 | 24.333333333333332 | 2170.6666666666665 | 84.5 |
-| flash | 6 | 61.666666666666664 | 3973.8333333333335 | 67.91666666666667 |
-| short | 2 | 71.5 | 4134.5 | 73.95 |
+| direct | 2 | 36.0 | 2563.5 | 76.75 |
+| flash | 7 | 67.57142857142857 | 3728.0 | 70.0 |
+| short | 3 | 48.333333333333336 | 8121.333333333333 | 65.96666666666667 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.

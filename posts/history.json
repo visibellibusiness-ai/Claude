@@ -2143,7 +2143,19 @@
       "style": "mystery",
       "palette": 0
     },
-    "media_id": "18184150894439032"
+    "media_id": "18184150894439032",
+    "metrics": {
+      "reach": 2,
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 16095,
+      "ig_reels_video_view_total_time": 32191,
+      "reels_skip_rate": 50
+    }
   },
   {
     "date": "20261203-2221",
@@ -2163,7 +2175,19 @@
       "swipe_text": "Watch this",
       "follow_line": "Your body's quirks, explained daily"
     },
-    "media_id": "17875342248646954"
+    "media_id": "17875342248646954",
+    "metrics": {
+      "reach": 103,
+      "views": 115,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2253,
+      "ig_reels_video_view_total_time": 232079,
+      "reels_skip_rate": 82.5
+    }
   },
   {
     "date": "20261204-1143",

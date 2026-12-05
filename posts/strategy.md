@@ -1,71 +1,71 @@
-# Strategy: "You Did Not Know" (v5, 28 Nov 2026)
+# Strategy: "You Did Not Know" (v6, 6 Dec 2026)
 
 ## Data status
-- **Followers:** still 1, unchanged since 20 Nov. Non-followers made up 100% of reach every day except 19 Nov.
-- **Reels with reach ≥10:** 24, which is 3 new since v4.
-- **Not judged yet:** the flash Reel (27 Nov) and the 28 Nov answer Reel have no post data and are under 48h old.
-  - Account reach on 27 Nov was 123 with 2 saves, the best day so far.
-  - Flash was the only post that day, but the reach cannot be attributed to it until post data arrives.
+- **Followers:** 1. The count dipped to 0 on 28–29 Nov. Non-followers make up about 100% of daily reach, so there is no follower growth yet.
+- **Not judged:** tongue (answer), dizzy (flash) and ears (direct) have no data. Eyelid (flash) is about 49h old and is included.
+- **27 Nov account data is unreliable:** reach shows 277 but non-follower reach shows 284.
 
 ## What is working
-- **Bimodal reach holds.** 12 Reels reached 83–109, and none has exceeded 109. *Hypothesis:* each post gets a test pool of about 100 accounts, and no post has broken out of it.
-- **Slide variants (reach ≥10 only):**
+- **Reach ceiling holds:** the best Reels reached 97–106, and none has exceeded 109. *Hypothesis:* each post gets a test pool of about 100 accounts, and none has broken out.
+- **Skip rate (Reels with reach ≥10):**
 
 | Variant | n | Skip median (range) | Watch median |
 |---|---|---|---|
-| Answer | 4 | 67.0 (57.1–73) | 3829 |
-| Short | 5 | 70 (48.8–83) | 3151 |
-| 5-slide (pre-10 Nov) | 11 | 72.7 (51.7–79.2) | ~5500* |
-| Direct | 5 | 77.1 (33.3–94.4) | 3467 |
+| Answer | 6 | 65.2 (52.4–73) | 4631 |
+| Short | 6 | 68.4 (48.8–83) | 3636 |
+| Direct | 7 | 77.1 (33.3–94.4) | 3395 |
+| Flash | 5 | 79.8 (64.1–89.3) | 2845* |
 
-\*5-slide watch time is not comparable because those Reels are longer.
+\*Flash runs 13s, so its watch time is not comparable.
 
-- **What the table shows:**
-  - Answer now has the lowest skip median and the tightest range.
-  - Short's two newest Reels skipped 81.8 and 83.
-  - Direct is the worst for the second review running.
-  - The ranges overlap, so this is a lean, not a conclusion.
+- **Answer leads for the third review running.** Its two newest Reels skipped 52.4 and 63.6 and had the highest watch times (5278 and 7104).
+- **Flash is behind on skip rate:**
+  - Same-period comparison (27 Nov–3 Dec, n=5 each): flash 79.8 vs slide Reels 64.9.
+  - Flash's first two skipped about 64. The last three skipped 79.8–89.3.
+  - Flash has not improved skip rate.
 
 ## What is not
-- **Posting gap:** nothing was posted from 22 Nov 03:31 to 27 Nov 10:06, and reach was 0 on 23–26 Nov. Older posts produced no residual reach.
-- **Engagement remains near zero:**
+- **Engagement:**
   - Shares: 0% since 1 Nov.
-  - Saves: only "eyes moving" (1.0%) and "bacteria" (4.5%, which is 1 save).
-  - Likes: 0–7.1%.
-- **v4 execution gaps repeated:**
-  - No 5-slide control.
-  - No non-news carousel.
-  - CTA not logged.
-  - News posted despite the pause: "fugitive" reached 3 as a Reel and 0 as a carousel.
-  - Posting times drifted between 03:31 and 22:25.
-- **Non-body topics:** tardigrades reached 0. There is still too little data to judge.
+  - Saves: only fingers and pupils, at 1.0% each.
+  - Likes: 0–2%.
+- **Follow line:**
+  - The 5 flash Reels carrying it reached about 460 accounts and produced 0 follows.
+  - It appears only on flash, so the result is confounded with format and supports no conclusion.
+- **Execution gaps repeated:**
+  - Direct was posted 3 times during the pause.
+  - No 5-slide control and no carousel.
+  - No non-body topic since 22 Nov.
+  - Posting times drifted between 04:33 and 23:22.
+- **Too small to judge:** ears, nose and stomach reached under 10.
 
 ## Direction
 - **Formats:**
-  - About 90% Reels, alternating flash and slide Reels.
-  - Post 1 body-topic carousel this week.
+  - Reels only, plus 1 body carousel this week.
   - Use trial reels if available, and log them.
-- **Cadence:** 2 Reels a day at fixed slots (about 00:15 and 18:30), with no gaps.
-- **Slide Reels:**
-  - Default to answer, with short second.
-  - Post a 5-slide control every 3rd day.
-  - Pause direct.
+- **Split per 6 Reels:** 3 answer, 1 short, 1 flash, 1 5-slide control. Drop direct.
+- **Cadence:** 2 a day at fixed slots (about 00:15 and 18:30). No gaps and no drift.
 - **Topics:**
-  - Keep body and psychology as the core.
-  - Make 1 in 4 Reels animals, space or oceans.
-  - Remove news from the queue.
-- **Hooks:** specific, counterintuitive, with the strongest fact up front. No lists.
-- **Colors and music:** keep rotating. No pattern has been found.
-- **Captions:** fact, extra detail, save/share prompt, source, and a one-line follow reason.
+  - Keep body and brain as the core.
+  - Make 1 in 4 Reels animals, space or oceans, always as answer variant.
+  - Earlier non-body Reels used mixed variants, so topic was confounded with variant.
+- **Hooks:**
+  - State the surprising fact with a number or a contradiction, e.g. "likely below 37°C" or "pupils grow when you think hard".
+  - No lists.
+  - All flash hooks were "Why…?" questions. That is a possible weakness, not yet tested.
+- **Colors and music:** no pattern found, so keep rotating. flash_piano_marimba has only 1 Reel, which is too few to judge.
+- **Captions:**
+  - Keep the structure: fact, detail, save/share prompt, source.
+  - Add the follow line per the experiment below.
 
 ## Experiments (judge at 48h+, reach ≥10 only)
-1. **Flash vs slide Reels:**
-   - Alternate the two, balanced across both slots.
-   - Compare skip rate first, then watch time, between Reels only.
-   - Judge when flash has 3 Reels with reach ≥10.
+1. **Flash hook:**
+   - The next 3 flash Reels open with a stated fact instead of a question.
+   - Compare their skip rate with the 5 question-flash Reels (median 79.8) and with answer Reels posted in the same period.
+   - If their median skip stays above 75, retire flash.
 2. **Follow line:**
-   - Log on every Reel whether it carries the follow_line or CTA.
+   - Alternate follow line on/off across answer Reels and log it.
    - Compare follows/reach and profile visits/reach for Reels with and without it.
 
 ## Next review
-When flash has 3 Reels with reach ≥10, or followers reach 5.
+When 3 stated-fact flash Reels reach ≥10, or followers reach 5.
