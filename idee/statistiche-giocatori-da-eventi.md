@@ -64,3 +64,10 @@ quando arriva il suo turno. Posizione nel piano: dopo il database e i profili.
 Rating tipo Glicko-2 con partenza dal DUPR che decide l'ordine; accanto a ogni nome le componenti (vittorie, vittorie
 contro la top 20, livello medio degli avversari, game vinti, partite giocate); soglia minima di partite; metodo pubblicato.
 Prossimo passo: documento del metodo (Google Doc su Drive) da far approvare ad Andrea, poi schema dati e primo evento.
+
+## Correzione di Andrea al metodo (5/12/2026, circa 02:45): il DUPR del giocatore non conta
+Parole di Andrea: «Maybe the player DPR should be unhelpful, because it doesn't matter if it's a 7 DPR or if it's a 3 DPR.
+If he plays against 7 DPR's players 100 times, he will be the best player, a prescindere da his DPR.»
+Applicazione: il rating nasce solo dai risultati contro gli avversari, tutti partono uguali (niente partenza dal DUPR);
+il livello degli avversari si misura col nostro rating, non col loro DUPR. Il DUPR resta solo come dato mostrato nel
+profilo. Le partite giocate non danno punti da sole: riducono l'incertezza del rating (servono vittorie, non presenze).
