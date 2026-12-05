@@ -20,3 +20,14 @@ i punteggi per rotazione non sono stati raccolti.
 
 Ordine proposto (un pezzo alla volta): schema e nomi standard; Atlantic Cup come primo evento; recupero 2026 un circuito
 alla volta con doppia fonte; statistiche extra scelte; grafica di pubblicazione (3 proposte); foglio Google.
+
+## Idea di Andrea: ranking mondiale PickleballSpot (5/12/2026, circa 02:20)
+Parole di Andrea: «we can declare the best player in the world ... create a coefficient based on the player DPR first, and
+then an average of all the DPR ... of the players who the player we are analyzing has played against, and so we can create
+a global ranking based on the game win, the level of the game win, the game won, the average level of the game won, the
+amount of matches played, and its DPR.» (DPR = DUPR.)
+Mio parere dato in chat: idea valida (forza del calendario, come RPI/KenPom; nessun ranking unico tra PPA, APP e MLP);
+attenzioni: DUPR conta già gli avversari (doppio conteggio), doppio = credito da dividere col partner, copertura dati e
+accesso ai rating DUPR da verificare, pesi arbitrari attaccabili. Proposte: A indice pesato, B rating tipo Glicko-2
+partito dal DUPR, C ibrido (B + componenti mostrate). Raccomandata C. In attesa della scelta.
+Base già esistente: ranking DUPR Europa trimestrale (reference_ranking_dupr_europa_metodo.md).
