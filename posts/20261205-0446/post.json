@@ -1,0 +1,106 @@
+{
+  "reasoning": "Body topics keep landing in the ~100-reach test pool, and the viewer's own habits drive relevance. Earwax self-cleaning is new for the page and counterintuitive. It also touches a daily habit (cotton swabs), which can prompt shares and comments. For the mandatory DIRECT OPEN test, the hook 'Your ears clean themselves' is a complete, punchy sentence under 32 characters, so it works both as the hook and as slide 1's title. Slide 1 has no highlight. Then come 3 more cards: swabs, protection and genetics. Documentary music has paired with the lowest skip rates (pupils 52.4, temperature 63.6). Palette 4 continues the rotation. No tags: the facts come from broad medical consensus, not one institution.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "human body",
+  "topic": "Earwax: self-cleaning ear canals, cotton swab risk, protective role, ABCC11 wet/dry gene",
+  "hook": "Your ears clean themselves",
+  "slides": [
+    {
+      "title": "Your ears clean themselves",
+      "body": "Skin inside your ear canal slowly migrates outward, carrying old wax with it like a conveyor belt.",
+      "highlight": "",
+      "image_query": "human ear close up",
+      "image_prompt": "Macro view of a curved tunnel of soft pink tissue with tiny golden droplets moving outward along a glowing conveyor path, warm soft lighting",
+      "image": "/home/runner/work/Claude/Claude/posts/20261205-0446/img_01.jpg",
+      "credit": "BIT0865 (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Swabs make it worse",
+      "body": "Cotton swabs can push wax deeper and pack it against your eardrum. Doctors advise against them.",
+      "highlight": "Deeper",
+      "image_query": "cotton swabs",
+      "image_prompt": "A single cotton swab lying on a clean white surface beside a small red warning triangle shape made of folded paper, minimal studio light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261205-0446/img_02.jpg",
+      "credit": "shahram sharif (CC BY 2.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Wax is a shield",
+      "body": "Earwax traps dust, repels water and is slightly acidic, which may help keep bacteria and fungi away.",
+      "highlight": "",
+      "image_query": "honey drop macro",
+      "image_prompt": "A glossy amber droplet acting as a tiny shield, catching specks of dust while water beads roll off its surface, macro photography style",
+      "image": "/home/runner/work/Claude/Claude/posts/20261205-0446/img_03.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "One gene picks your type",
+      "body": "A single gene, ABCC11, decides if your earwax is wet and sticky or dry and flaky.",
+      "highlight": "1 gene",
+      "image_query": "dna double helix",
+      "image_prompt": "A glowing DNA double helix splitting into two paths, one ending in a sticky amber drop, the other in dry pale flakes, dark background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261205-0446/img_04.jpg",
+      "credit": "National Human Genome Research Institute (Public domain) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow for facts about your own body",
+  "caption": "Your ear canal has its own cleaning system. The skin inside grows slowly outward, like a tiny conveyor belt, carrying old wax and trapped dust out of your ear. Chewing and talking help move it along.\n\nThat is why doctors say most people never need to clean inside their ears. Cotton swabs can push wax deeper and cause blockages. Even the type of wax you make, wet or dry, comes down to one gene.\n\nSend this to someone who still uses cotton swabs every day. Do you know if your earwax is the wet or dry type?\n\nSources: AAO-HNS Clinical Practice Guideline on Cerumen (2017), Mayo Clinic, Nature Genetics (2006).\n\n📷 BIT0865 (CC BY-SA 4.0) via wikimedia · shahram sharif (CC BY 2.0) via wikimedia · National Human Genome Research Institute (Public domain) via wikimedia",
+  "hashtags": [
+    "earwax",
+    "humanbody",
+    "bodyfacts",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Schwartz SR et al. Clinical Practice Guideline (Update): Earwax (Cerumen Impaction). Otolaryngology–Head and Neck Surgery, 2017",
+    "Mayo Clinic: Earwax blockage, symptoms and causes",
+    "Yoshiura K et al. A SNP in the ABCC11 gene is the determinant of human earwax type. Nature Genetics, 2006",
+    "Cleveland Clinic: Earwax buildup and blockage",
+    "NIH MedlinePlus: Ear wax"
+  ],
+  "image_query": "human ear close up",
+  "image_prompt": "Macro view of a curved ear-shaped tunnel of soft tissue with golden droplets gliding outward along a glowing path, warm cinematic light, no people",
+  "design": {
+    "palette": 4,
+    "cover_label": "Your body, explained",
+    "swipe_text": "Watch this",
+    "follow_line": "New body facts every day"
+  },
+  "variant": "direct",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261205-0446/img_cover.jpg",
+  "cover_credit": "BIT0865 (CC BY-SA 4.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": true,
+  "cover_ai_generated": false,
+  "caption_plain": "Your ear canal has its own cleaning system. The skin inside grows slowly outward, like a tiny conveyor belt, carrying old wax and trapped dust out of your ear. Chewing and talking help move it along.\n\nThat is why doctors say most people never need to clean inside their ears. Cotton swabs can push wax deeper and cause blockages. Even the type of wax you make, wet or dry, comes down to one gene.\n\nSend this to someone who still uses cotton swabs every day. Do you know if your earwax is the wet or dry type?\n\nSources: AAO-HNS Clinical Practice Guideline on Cerumen (2017), Mayo Clinic, Nature Genetics (2006).",
+  "design_used": {
+    "style": "mystery",
+    "palette": 4
+  },
+  "reel_fx": {
+    "motion": "in",
+    "entrances": [
+      "right",
+      "blur",
+      "left",
+      "rise",
+      "left"
+    ],
+    "cuts": [
+      "cut",
+      "glitch",
+      "punch",
+      "dip",
+      "flash"
+    ]
+  },
+  "music_used": "lofi"
+}

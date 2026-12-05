@@ -1,15 +1,15 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 05/12/2026 alle 00:12 UTC. Follower: 1.
+Aggiornato il 05/12/2026 alle 04:45 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 456, di cui da non follower 456 (100%).
+- Visualizzazioni: 463, di cui da non follower 463 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 04/12/2026 | 25 | 25 | 32 | 32 | 0 | 0 |
+| 04/12/2026 | 31 | 31 | 39 | 39 | 0 | 0 |
 | 03/12/2026 | 105 | 105 | 119 | 119 | 0 | 0 |
 | 02/12/2026 | 16 | 16 | 19 | 19 | 0 | 0 |
 | 01/12/2026 | 111 | 111 | 119 | 119 | 0 | 0 |
@@ -37,7 +37,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 21/11/2026 22:25 | reel | A man hiccuped for 68 years | 1 | 1 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 21/11/2026 19:48 | carousel | Mexico just caught an FBI top-10 fugitiv | 0 | 0 | n/d | n/d | n/d | n/d | copertura sotto 10 |
 | 21/11/2026 19:48 | reel | Mexico just caught an FBI top-10 fugitiv | 3 | 3 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
-| 21/11/2026 04:19 | reel | Your eyes take oxygen straight from the  | 96 | 105 | 0,0% | 0,0% | 0,0% | n/d |  |
 
 ### Reel
 
@@ -45,7 +44,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 21/11/2026 04:19 | Your eyes take oxygen straight from the  | 3.374 | 73 |
 | 21/11/2026 19:48 | Mexico just caught an FBI top-10 fugitiv | 2.028 | 100 |
 | 21/11/2026 22:25 | A man hiccuped for 68 years | 1.385 | 100 |
 | 22/11/2026 03:31 | Why ice cream gives you brain freeze | 2.452 | 83 |
@@ -66,7 +64,7 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 15 | 896 | 0,2% | 0,0% |
+| reel | 14 | 800 | 0,2% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -74,7 +72,7 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
-| answer | 3 | 102.33333333333333 | 5252.0 | 63.0 |
+| answer | 2 | 105.5 | 6191.0 | 58.0 |
 | direct | 3 | 24.333333333333332 | 2170.6666666666665 | 84.5 |
 | flash | 6 | 61.666666666666664 | 3973.8333333333335 | 67.91666666666667 |
 | short | 2 | 71.5 | 4134.5 | 73.95 |

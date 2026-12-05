@@ -1,0 +1,35 @@
+{
+  "date": "20261205-0446",
+  "series": "facts",
+  "format": "reel",
+  "trial": false,
+  "music": "lofi",
+  "theme_index": 77,
+  "topic": "Earwax: self-cleaning ear canals, cotton swab risk, protective role, ABCC11 wet/dry gene",
+  "category": "human body",
+  "hook": "Your ears clean themselves",
+  "slides": 4,
+  "variant": "direct",
+  "tags": [],
+  "tag_reason": "",
+  "design": {
+    "style": "mystery",
+    "palette": 4
+  },
+  "images": [
+    "posts/20261205-0446/cover.jpg"
+  ],
+  "story": "posts/20261205-0446/story.jpg",
+  "ai": true,
+  "story_ai": false,
+  "caption": "Your ear canal has its own cleaning system. The skin inside grows slowly outward, like a tiny conveyor belt, carrying old wax and trapped dust out of your ear. Chewing and talking help move it along.\n\nThat is why doctors say most people never need to clean inside their ears. Cotton swabs can push wax deeper and cause blockages. Even the type of wax you make, wet or dry, comes down to one gene.\n\nSend this to someone who still uses cotton swabs every day. Do you know if your earwax is the wet or dry type?\n\nSources: AAO-HNS Clinical Practice Guideline on Cerumen (2017), Mayo Clinic, Nature Genetics (2006).\n\n📷 BIT0865 (CC BY-SA 4.0) via wikimedia · shahram sharif (CC BY 2.0) via wikimedia · National Human Genome Research Institute (Public domain) via wikimedia\n\n#earwax #humanbody #bodyfacts #sciencefacts #didyouknow",
+  "carousel_caption": "Your ear canal has its own cleaning system. The skin inside grows slowly outward, like a tiny conveyor belt, carrying old wax and trapped dust out of your ear. Chewing and talking help move it along.\n\nThat is why doctors say most people never need to clean inside their ears. Cotton swabs can push wax deeper and cause blockages. Even the type of wax you make, wet or dry, comes down to one gene.\n\nSend this to someone who still uses cotton swabs every day. Do you know if your earwax is the wet or dry type?\n\nSources: AAO-HNS Clinical Practice Guideline on Cerumen (2017), Mayo Clinic, Nature Genetics (2006).\n\nCover: Your ears clean themselves\n📷 BIT0865 (CC BY-SA 4.0) via wikimedia\n\n1/4 Your ears clean themselves\nSkin inside your ear canal slowly migrates outward, carrying old wax with it like a conveyor belt.\n📷 BIT0865 (CC BY-SA 4.0) via wikimedia\n\n2/4 Swabs make it worse (Deeper)\nCotton swabs can push wax deeper and pack it against your eardrum. Doctors advise against them.\n📷 shahram sharif (CC BY 2.0) via wikimedia\n\n3/4 Wax is a shield\nEarwax traps dust, repels water and is slightly acidic, which may help keep bacteria and fungi away.\n🎨 AI-generated image\n\n4/4 One gene picks your type (1 gene)\nA single gene, ABCC11, decides if your earwax is wet and sticky or dry and flaky.\n📷 National Human Genome Research Institute (Public domain) via wikimedia\n\n#earwax #humanbody #bodyfacts #sciencefacts #didyouknow",
+  "slide_captions": [
+    "Your ears clean themselves\n📷 BIT0865 (CC BY-SA 4.0) via wikimedia",
+    "1/4 Your ears clean themselves\nSkin inside your ear canal slowly migrates outward, carrying old wax with it like a conveyor belt.\n📷 BIT0865 (CC BY-SA 4.0) via wikimedia",
+    "2/4 Swabs make it worse (Deeper)\nCotton swabs can push wax deeper and pack it against your eardrum. Doctors advise against them.\n📷 shahram sharif (CC BY 2.0) via wikimedia",
+    "3/4 Wax is a shield\nEarwax traps dust, repels water and is slightly acidic, which may help keep bacteria and fungi away.\n🎨 AI-generated image",
+    "4/4 One gene picks your type (1 gene)\nA single gene, ABCC11, decides if your earwax is wet and sticky or dry and flaky.\n📷 National Human Genome Research Institute (Public domain) via wikimedia",
+    "Follow for facts about your own body"
+  ]
+}
