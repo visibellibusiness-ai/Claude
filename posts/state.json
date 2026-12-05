@@ -411,6 +411,10 @@
     {
       "date": "20261204-1142",
       "followers": 1
+    },
+    {
+      "date": "20261205-0012",
+      "followers": 1
     }
   ],
   "account_log": [
@@ -1889,12 +1893,12 @@
         "REEL": 105
       },
       "views": {
-        "total": 117,
-        "NON_FOLLOWER": 117
+        "total": 119,
+        "NON_FOLLOWER": 119
       },
       "views_by_product": {
-        "total": 117,
-        "REEL": 117
+        "total": 119,
+        "REEL": 119
       },
       "accounts_engaged": {
         "total": 0
@@ -1918,20 +1922,20 @@
     {
       "date": "2026-12-04",
       "reach": {
-        "total": 2,
-        "NON_FOLLOWER": 2
+        "total": 25,
+        "NON_FOLLOWER": 25
       },
       "reach_by_product": {
-        "total": 2,
-        "REEL": 2
+        "total": 25,
+        "REEL": 25
       },
       "views": {
-        "total": 2,
-        "NON_FOLLOWER": 2
+        "total": 32,
+        "NON_FOLLOWER": 32
       },
       "views_by_product": {
-        "total": 2,
-        "REEL": 2
+        "total": 32,
+        "REEL": 32
       },
       "accounts_engaged": {
         "total": 0

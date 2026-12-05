@@ -1,0 +1,91 @@
+{
+  "reasoning": "Mandatory flash answer Reel. The body-question flash format reached 97–104 on 3 of its 6 Reels, with a skip rate around 64. 'Head rush' when standing up is a universal, everyday experience, so viewers are in the sentence and recognize the topic instantly. It has not been posted before. The mechanism (blood pooling, brief drop in brain blood flow, quick reflex correction) is well documented by Mayo Clinic, NHS and Cleveland Clinic, and it carries a practical tip that can earn saves. The question is exactly 34 characters. Palette and music keep rotating, and trial is false as required.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "human body",
+  "topic": "Head rush on standing: orthostatic blood pooling, baroreflex, when to see a doctor",
+  "hook": "Why you get dizzy when you stand up",
+  "slides": [
+    {
+      "title": "Gravity pulls blood down",
+      "body": "Standing up quickly shifts roughly half a litre of blood or more down into your legs and belly.",
+      "highlight": "0.5 L",
+      "image_query": "wooden chair",
+      "image_prompt": "An empty wooden chair in a sunlit room, a faint red liquid trail flowing downward from the seat toward the floor, soft focus",
+      "image": "/home/runner/work/Claude/Claude/posts/20261205-0013/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Your body fixes it fast",
+      "body": "Pressure sensors in your neck and chest notice the drop and speed up your heart within seconds.",
+      "highlight": "",
+      "image_query": "heart anatomy model",
+      "image_prompt": "Anatomical heart model on a dark table beside a small brass pressure gauge with its needle swinging back up, dramatic side light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261205-0013/img_02.jpg",
+      "credit": "Wagner Souza e Silva (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "When it's worth a check",
+      "body": "Frequent dizziness or fainting when you stand can signal low blood pressure, dehydration or medication side effects.",
+      "highlight": "",
+      "image_query": "glass of water",
+      "image_prompt": "A tall glass of water and a blood pressure cuff resting on a bedside table at dawn, calm muted colors",
+      "image": "/home/runner/work/Claude/Claude/posts/20261205-0013/img_03.jpg",
+      "credit": "Shixart1985 (CC BY 2.0) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow for a new body fact every day",
+  "caption": "That brief 'head rush' when you jump off the couch is gravity at work: standing up sends roughly half a litre of blood or more down toward your legs, and your brain gets a little less for a moment.\n\nSensors in your neck and chest catch the drop and speed up your heart within seconds, which is why the dizziness fades so fast. If it happens often, or you faint, it's worth asking a doctor. Sources: Mayo Clinic, NHS.\n\nSend this to someone who always stands up too fast. How often does it happen to you?\n\n📷 Paulo O from Halifax, Canada (CC BY 2.0) via wikimedia · Wagner Souza e Silva (CC BY-SA 4.0) via wikimedia · Shixart1985 (CC BY 2.0) via wikimedia",
+  "hashtags": [
+    "headrush",
+    "bloodpressure",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Mayo Clinic: Orthostatic hypotension (postural hypotension), symptoms and causes",
+    "NHS: Low blood pressure (hypotension)",
+    "Cleveland Clinic: Orthostatic Hypotension",
+    "Freeman R. et al., Consensus statement on the definition of orthostatic hypotension, Clinical Autonomic Research, 2011"
+  ],
+  "image_query": "empty chair living room",
+  "image_prompt": "An empty armchair in a dim living room with a small swirl of stars floating above the seat, suggesting a sudden head rush, soft cinematic light",
+  "design": {
+    "palette": 3,
+    "cover_label": "Your body, explained",
+    "swipe_text": "Watch why",
+    "follow_line": "Daily facts about your own body"
+  },
+  "flash": {
+    "question": "Why do you get dizzy standing up?",
+    "answer": "Blood drops to your legs, briefly lowering your brain's blood supply.",
+    "detail": "Standing up slowly and staying hydrated can prevent the head rush."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261205-0013/img_cover.jpg",
+  "cover_credit": "Paulo O from Halifax, Canada (CC BY 2.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "That brief 'head rush' when you jump off the couch is gravity at work: standing up sends roughly half a litre of blood or more down toward your legs, and your brain gets a little less for a moment.\n\nSensors in your neck and chest catch the drop and speed up your heart within seconds, which is why the dizziness fades so fast. If it happens often, or you faint, it's worth asking a doctor. Sources: Mayo Clinic, NHS.\n\nSend this to someone who always stands up too fast. How often does it happen to you?",
+  "music_used": "flash_piano_marimba",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 13.96,
+    "question_size": 110,
+    "style": "B",
+    "contrast": 5.69,
+    "lines": [
+      2,
+      5,
+      5
+    ]
+  }
+}

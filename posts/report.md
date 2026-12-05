@@ -1,21 +1,20 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 04/12/2026 alle 11:42 UTC. Follower: 1.
+Aggiornato il 05/12/2026 alle 00:12 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 587, di cui da non follower 587 (100%).
+- Visualizzazioni: 456, di cui da non follower 456 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 04/12/2026 | 2 | 2 | 2 | 2 | 0 | 0 |
-| 03/12/2026 | 105 | 105 | 117 | 117 | 0 | 0 |
+| 04/12/2026 | 25 | 25 | 32 | 32 | 0 | 0 |
+| 03/12/2026 | 105 | 105 | 119 | 119 | 0 | 0 |
 | 02/12/2026 | 16 | 16 | 19 | 19 | 0 | 0 |
 | 01/12/2026 | 111 | 111 | 119 | 119 | 0 | 0 |
 | 30/11/2026 | 28 | 28 | 38 | 38 | 0 | 0 |
 | 29/11/2026 | 120 | 120 | 129 | 129 | 2 | 0 |
-| 28/11/2026 | 150 | 150 | 163 | 163 | 1 | 0 |
 
 La copertura di giorni diversi non si somma: lo stesso account può essere contato più volte.
 
@@ -23,6 +22,8 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 02/12/2026 18:31 | reel | Why does your nose run in the cold? | 8 | 11 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
+| 02/12/2026 14:40 | reel | That falling jolt at bedtime has a name | 11 | 12 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 01/12/2026 12:13 | reel | Why your ears pop on a plane | 5 | 6 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 01/12/2026 07:57 | reel | Your normal temperature is likely below  | 106 | 113 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 30/11/2026 04:33 | reel | Why does your foot fall asleep? | 56 | 64 | 0,0% | 0,0% | 0,0% | n/d |  |
@@ -37,7 +38,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 21/11/2026 19:48 | carousel | Mexico just caught an FBI top-10 fugitiv | 0 | 0 | n/d | n/d | n/d | n/d | copertura sotto 10 |
 | 21/11/2026 19:48 | reel | Mexico just caught an FBI top-10 fugitiv | 3 | 3 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 21/11/2026 04:19 | reel | Your eyes take oxygen straight from the  | 96 | 105 | 0,0% | 0,0% | 0,0% | n/d |  |
-| 20/11/2026 18:39 | reel | Bacteria outnumber your own body's cells | 22 | 23 | 4,5% | 0,0% | 0,0% | n/d |  |
 
 ### Reel
 
@@ -45,7 +45,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 20/11/2026 18:39 | Bacteria outnumber your own body's cells | 2.546 | 81.8 |
 | 21/11/2026 04:19 | Your eyes take oxygen straight from the  | 3.374 | 73 |
 | 21/11/2026 19:48 | Mexico just caught an FBI top-10 fugitiv | 2.028 | 100 |
 | 21/11/2026 22:25 | A man hiccuped for 68 years | 1.385 | 100 |
@@ -59,13 +58,15 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 30/11/2026 04:33 | Why does your foot fall asleep? | 2.750 | 89.3 |
 | 01/12/2026 07:57 | Your normal temperature is likely below  | 7.104 | 63.6 |
 | 01/12/2026 12:13 | Why your ears pop on a plane | 4.749 | 60 |
+| 02/12/2026 14:40 | That falling jolt at bedtime has a name | 1.732 | 81.8 |
+| 02/12/2026 18:31 | Why does your nose run in the cold? | 5.051 | 50 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 14 | 899 | 0,3% | 0,0% |
+| reel | 15 | 896 | 0,2% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -74,8 +75,8 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
 | answer | 3 | 102.33333333333333 | 5252.0 | 63.0 |
-| direct | 2 | 31.0 | 2390.0 | 85.85 |
-| flash | 5 | 72.4 | 3758.4 | 71.5 |
-| short | 3 | 55.0 | 3605.0 | 76.56666666666668 |
+| direct | 3 | 24.333333333333332 | 2170.6666666666665 | 84.5 |
+| flash | 6 | 61.666666666666664 | 3973.8333333333335 | 67.91666666666667 |
+| short | 2 | 71.5 | 4134.5 | 73.95 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.
