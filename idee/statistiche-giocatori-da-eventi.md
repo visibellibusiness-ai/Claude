@@ -83,3 +83,10 @@ Come l'ho capita:
    (battere uno più forte vale di più). Supera la correzione delle 02:45 per questo ranking.
 Domande aperte ad Andrea: i due ranking sostituiscono il metodo C o si aggiungono; i punti per vittoria (fissi o per
 livello del torneo e turno); le sconfitte; il DUPR di quale data.
+
+## Decisioni di Andrea sui ranking (5/12/2026, circa 02:55)
+1. Si creano tutti e tre: Race stagionale da 0, ranking DUPR con moltiplicatore, rating di forza C.
+2. Punti per vittoria: più alti nei tornei più importanti e nei turni avanzati.
+3. Sconfitte: pochi punti per una sconfitta di misura contro un avversario molto più forte.
+4. DUPR: quello del momento della partita (disponibilità dello storico da verificare).
+Prossimo passo: documento del metodo su Drive (Google Doc) da approvare.
