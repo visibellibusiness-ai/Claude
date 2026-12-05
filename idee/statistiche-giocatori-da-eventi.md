@@ -31,3 +31,10 @@ attenzioni: DUPR conta già gli avversari (doppio conteggio), doppio = credito d
 accesso ai rating DUPR da verificare, pesi arbitrari attaccabili. Proposte: A indice pesato, B rating tipo Glicko-2
 partito dal DUPR, C ibrido (B + componenti mostrate). Raccomandata C. In attesa della scelta.
 Base già esistente: ranking DUPR Europa trimestrale (reference_ranking_dupr_europa_metodo.md).
+
+## Decisioni di Andrea (5/12/2026, circa 02:25)
+- Copertura dati 2026: «Every tournament worldwide» (tutti i tornei pro del mondo).
+- Pacchetti di statistiche: A (forma e pressione), B (partner), C (ranking nostro) tutti.
+- Archivio: «A + activate C when we have enough data» = file nel repo ora, pagina online con database quando i dati bastano
+  (il foglio Google non è più nominato).
+- Ancora aperto: il metodo del ranking (A indice pesato, B Glicko-2 dal DUPR, C ibrido; raccomandato C).
