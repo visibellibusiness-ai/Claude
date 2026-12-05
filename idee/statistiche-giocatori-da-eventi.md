@@ -59,3 +59,8 @@ quando arriva il suo turno. Posizione nel piano: dopo il database e i profili.
    Mio avviso dato in chat: la dichiarazione del giocatore sposta la responsabilità verso di lui ma non ci protegge del
    tutto da chi ha scattato la foto (il fotografo può chiedere a noi; noi possiamo poi rivalerci sul giocatore): servono
    testo del contratto rivisto da un legale, nome del fotografo nel modulo, procedura di rimozione rapida.
+
+## Metodo del ranking scelto da Andrea (5/12/2026, circa 02:40): C, ibrido
+Rating tipo Glicko-2 con partenza dal DUPR che decide l'ordine; accanto a ogni nome le componenti (vittorie, vittorie
+contro la top 20, livello medio degli avversari, game vinti, partite giocate); soglia minima di partite; metodo pubblicato.
+Prossimo passo: documento del metodo (Google Doc su Drive) da far approvare ad Andrea, poi schema dati e primo evento.
