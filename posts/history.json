@@ -2202,5 +2202,23 @@
       "follow_line": "Daily facts about your own body"
     },
     "media_id": "18120831623104457"
+  },
+  {
+    "date": "20261205-0446",
+    "series": "facts",
+    "topic": "Earwax: self-cleaning ear canals, cotton swab risk, protective role, ABCC11 wet/dry gene",
+    "format": "reel",
+    "trial": false,
+    "music": "lofi",
+    "category": "human body",
+    "hook": "Your ears clean themselves",
+    "slides": 4,
+    "variant": "direct",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 4
+    },
+    "media_id": "18180596512405670"
   }
 ]
