@@ -90,3 +90,5 @@ livello del torneo e turno); le sconfitte; il DUPR di quale data.
 3. Sconfitte: pochi punti per una sconfitta di misura contro un avversario molto più forte.
 4. DUPR: quello del momento della partita (disponibilità dello storico da verificare).
 Prossimo passo: documento del metodo su Drive (Google Doc) da approvare.
+
+Documento del metodo (bozza da approvare): https://docs.google.com/document/d/1nC18aag8TY6l8BUk-UhPuyMGpb-cYo2tjmIfrnhB2to/edit
