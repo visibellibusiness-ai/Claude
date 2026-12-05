@@ -38,3 +38,13 @@ Base già esistente: ranking DUPR Europa trimestrale (reference_ranking_dupr_eur
 - Archivio: «A + activate C when we have enough data» = file nel repo ora, pagina online con database quando i dati bastano
   (il foglio Google non è più nominato).
 - Ancora aperto: il metodo del ranking (A indice pesato, B Glicko-2 dal DUPR, C ibrido; raccomandato C).
+
+## Idea di Andrea: area riservata dei giocatori (5/12/2026, circa 02:30)
+Parole di Andrea: «Once we create the player profile on PickleballSpot, when we get enough data, then we can give the
+player access to their profile in a reserved area, a private area, where they can download some assets like stories or
+post assets and post them on their social networks ... in the stories we will place the PickleballSpot logo ... with a lot
+of visibility we can get maybe some sponsors that could be interested in having visibility in the players' assets.»
+Mio parere in chat: modello valido (come Strava, Spotify Wrapped, UTR: il giocatore condivide e porta pubblico);
+da risolvere: verifica dell'identità, GDPR e consenso, diritti delle foto (solo foto di Andrea o con licenza), spazio
+sponsor nei template (layout spazi A/B/C), misura del traffico (link tracciati). È lavoro del sito: va alla chat SITO WEB
+quando arriva il suo turno. Posizione nel piano: dopo il database e i profili.
