@@ -2244,5 +2244,25 @@
       "palette": 4
     },
     "media_id": "18180596512405670"
+  },
+  {
+    "date": "20261205-2331",
+    "series": "facts",
+    "topic": "Ringing ears after loud noise: inner-ear hair cell damage, temporary tinnitus, no regrowth",
+    "format": "reel",
+    "trial": false,
+    "music": "flash_piano_marimba",
+    "category": "human body",
+    "hook": "Why do ears ring after concerts?",
+    "slides": 3,
+    "variant": "flash",
+    "tags": [],
+    "design": {
+      "palette": 0,
+      "cover_label": "Your ears",
+      "swipe_text": "Watch this",
+      "follow_line": "Daily facts about your own body"
+    },
+    "media_id": "18456197782125793"
   }
 ]
