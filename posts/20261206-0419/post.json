@@ -1,0 +1,95 @@
+{
+  "reasoning": "Mandatory experiment: a short Reel with exactly 3 content slides, trial set to false. The topic is the viewer's own body, which is the core of the strategy and the only area that has reached about 100 accounts. The angle is counterintuitive and everyone has felt it: the 'funny bone' is the ulnar nerve, not a bone. The hook states the fact as a contradiction, following the answer-style hooks that lead on skip rate. It has no question and no list. Texts are kept very short so the Reel runs about 20 to 25 seconds. Palette 1 and documentary music continue the rotation. The caption ends with a share prompt and a light opinion question.",
+  "format": "reel",
+  "music": "documentary",
+  "trial": false,
+  "category": "human body",
+  "topic": "Funny bone is the ulnar nerve: shallow path at the elbow, ring and little finger tingle",
+  "hook": "Your funny bone isn't a bone",
+  "slides": [
+    {
+      "title": "It's a nerve",
+      "body": "That zing is your ulnar nerve, pressed against your elbow bone.",
+      "highlight": "nerve",
+      "image_query": "elbow anatomy",
+      "image_prompt": "Glowing yellow nerve fiber wrapped around a pale bone joint like a cable, dark anatomical background, soft dramatic light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261206-0419/img_01.jpg",
+      "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  Non (CC0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Almost no padding",
+      "body": "Here it runs just under the skin, with little fat or muscle.",
+      "highlight": "",
+      "image_query": "ulnar nerve diagram",
+      "image_prompt": "Thin glowing wire running through a shallow groove in a smooth bone, covered by a translucent thin layer, macro style",
+      "image": "/home/runner/work/Claude/Claude/posts/20261206-0419/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Why fingers tingle",
+      "body": "The ulnar nerve feeds your ring and little fingers, so they buzz.",
+      "highlight": "buzz",
+      "image_query": "hand nerves illustration",
+      "image_prompt": "Electric sparks traveling along a glowing line toward the last two fingers of a white plaster hand sculpture, dark background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261206-0419/img_03.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for more body secrets",
+  "caption": "That electric zing when you bump your elbow? It's not a bone at all. It's your ulnar nerve, one of the main nerves of your arm, sitting just under the skin at the inner elbow.\n\nWith almost no fat or muscle to protect it there, a small knock presses it against bone. The signal shoots down to your ring and little fingers, which is why they tingle.\n\nSend this to someone who always hits their funny bone. Did you already know it was a nerve?\n\n📷 Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  Non (CC0) via wikimedia",
+  "hashtags": [
+    "funnybone",
+    "ulnarnerve",
+    "humanbody",
+    "anatomyfacts",
+    "sciencefacts"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Cleveland Clinic: Ulnar Nerve Entrapment (funny bone is the ulnar nerve at the elbow)",
+    "AAOS OrthoInfo: Ulnar Nerve Entrapment at the Elbow (cubital tunnel, little padding, ring and little finger)",
+    "Encyclopaedia Britannica: Funny bone / ulnar nerve",
+    "Johns Hopkins Medicine: Cubital Tunnel Syndrome"
+  ],
+  "image_query": "elbow bump",
+  "image_prompt": "Plaster arm sculpture with a bright electric spark bursting at the elbow joint, dark moody background, cinematic light",
+  "design": {
+    "palette": 1,
+    "cover_label": "Body myth",
+    "swipe_text": "Watch this",
+    "follow_line": "Your body, explained in seconds"
+  },
+  "variant": "short",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261206-0419/img_cover.jpg",
+  "cover_credit": null,
+  "cover_generated": true,
+  "ai_generated": true,
+  "cover_ai_generated": true,
+  "caption_plain": "That electric zing when you bump your elbow? It's not a bone at all. It's your ulnar nerve, one of the main nerves of your arm, sitting just under the skin at the inner elbow.\n\nWith almost no fat or muscle to protect it there, a small knock presses it against bone. The signal shoots down to your ring and little fingers, which is why they tingle.\n\nSend this to someone who always hits their funny bone. Did you already know it was a nerve?",
+  "design_used": {
+    "style": "mystery",
+    "palette": 1
+  },
+  "reel_fx": {
+    "motion": "out",
+    "entrances": [
+      "rise",
+      "scale",
+      "rise",
+      "blur",
+      "scale"
+    ],
+    "cuts": [
+      "cut",
+      "cut",
+      "flash",
+      "dip",
+      "flash"
+    ]
+  },
+  "music_used": "documentary"
+}

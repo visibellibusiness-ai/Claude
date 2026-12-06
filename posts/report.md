@@ -1,21 +1,20 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 05/12/2026 alle 23:30 UTC. Follower: 1.
+Aggiornato il 06/12/2026 alle 04:19 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 576, di cui da non follower 576 (100%).
+- Visualizzazioni: 480, di cui da non follower 479 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 05/12/2026 | 26 | 26 | 32 | 32 | 1 | 0 |
+| 05/12/2026 | 55 | 54 | 65 | 64 | 1 | 0 |
 | 04/12/2026 | 103 | 103 | 120 | 120 | 0 | 0 |
 | 03/12/2026 | 105 | 105 | 119 | 119 | 0 | 0 |
 | 02/12/2026 | 16 | 16 | 19 | 19 | 0 | 0 |
 | 01/12/2026 | 111 | 111 | 119 | 119 | 0 | 0 |
 | 30/11/2026 | 28 | 28 | 38 | 38 | 0 | 0 |
-| 29/11/2026 | 120 | 120 | 129 | 129 | 2 | 0 |
 
 La copertura di giorni diversi non si somma: lo stesso account può essere contato più volte.
 
@@ -36,7 +35,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 28/11/2026 05:00 | reel | Why onions make you cry | 97 | 113 | 0,0% | 0,0% | 1,0% | n/d |  |
 | 28/11/2026 00:44 | reel | Your pupils grow when you think hard | 105 | 115 | 1,0% | 0,0% | 0,0% | n/d |  |
 | 27/11/2026 10:06 | reel | Why do your fingers wrinkle in water? | 104 | 120 | 1,0% | 0,0% | 0,0% | n/d |  |
-| 22/11/2026 03:31 | reel | Why ice cream gives you brain freeze | 87 | 95 | 0,0% | 0,0% | 1,1% | n/d |  |
 
 ### Reel
 
@@ -44,7 +42,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 22/11/2026 03:31 | Why ice cream gives you brain freeze | 2.452 | 83 |
 | 27/11/2026 10:06 | Why do your fingers wrinkle in water? | 4.167 | 64.1 |
 | 28/11/2026 00:44 | Your pupils grow when you think hard | 5.278 | 52.4 |
 | 28/11/2026 05:00 | Why onions make you cry | 4.281 | 64.3 |
@@ -63,7 +60,7 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
-| reel | 14 | 901 | 0,2% | 0,0% |
+| reel | 13 | 814 | 0,2% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -74,6 +71,6 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 | answer | 2 | 105.5 | 6191.0 | 58.0 |
 | direct | 2 | 36.0 | 2563.5 | 76.75 |
 | flash | 7 | 67.57142857142857 | 3728.0 | 70.0 |
-| short | 3 | 48.333333333333336 | 8121.333333333333 | 65.96666666666667 |
+| short | 2 | 29.0 | 10956.0 | 57.45 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.
