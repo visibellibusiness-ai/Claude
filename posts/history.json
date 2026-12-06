@@ -2264,5 +2264,23 @@
       "follow_line": "Daily facts about your own body"
     },
     "media_id": "18456197782125793"
+  },
+  {
+    "date": "20261206-0419",
+    "series": "facts",
+    "topic": "Funny bone is the ulnar nerve: shallow path at the elbow, ring and little finger tingle",
+    "format": "reel",
+    "trial": false,
+    "music": "documentary",
+    "category": "human body",
+    "hook": "Your funny bone isn't a bone",
+    "slides": 3,
+    "variant": "short",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 1
+    },
+    "media_id": "18474474637184858"
   }
 ]
