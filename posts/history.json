@@ -2294,5 +2294,25 @@
       "palette": 1
     },
     "media_id": "18474474637184858"
+  },
+  {
+    "date": "20261206-2341",
+    "series": "facts",
+    "topic": "Shivering: muscle contractions make heat, hypothalamus trigger, fever chills",
+    "format": "reel",
+    "trial": false,
+    "music": "flash_piano_marimba",
+    "category": "human body",
+    "hook": "Why do you shiver when cold?",
+    "slides": 3,
+    "variant": "flash",
+    "tags": [],
+    "design": {
+      "palette": 2,
+      "cover_label": "Body explained",
+      "swipe_text": "Watch this",
+      "follow_line": "Your body, explained in seconds"
+    },
+    "media_id": "18113819141246285"
   }
 ]
