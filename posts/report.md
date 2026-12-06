@@ -1,15 +1,16 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 06/12/2026 alle 04:19 UTC. Follower: 1.
+Aggiornato il 06/12/2026 alle 23:41 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 480, di cui da non follower 479 (100%).
+- Visualizzazioni: 602, di cui da non follower 601 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 05/12/2026 | 55 | 54 | 65 | 64 | 1 | 0 |
+| 06/12/2026 | 5 | 5 | 7 | 7 | 6 | 0 |
+| 05/12/2026 | 156 | 155 | 180 | 179 | 1 | 0 |
 | 04/12/2026 | 103 | 103 | 120 | 120 | 0 | 0 |
 | 03/12/2026 | 105 | 105 | 119 | 119 | 0 | 0 |
 | 02/12/2026 | 16 | 16 | 19 | 19 | 0 | 0 |
@@ -22,6 +23,7 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 04/12/2026 11:43 | reel | Every part of your tongue tastes everyth | 30 | 39 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 03/12/2026 22:21 | reel | Why does your eyelid twitch? | 103 | 115 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 03/12/2026 19:06 | reel | Why your stomach doesn't digest itself | 2 | 3 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 02/12/2026 18:31 | reel | Why does your nose run in the cold? | 8 | 11 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
@@ -55,12 +57,13 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 02/12/2026 18:31 | Why does your nose run in the cold? | 5.051 | 50 |
 | 03/12/2026 19:06 | Why your stomach doesn't digest itself | 16.095 | 50 |
 | 03/12/2026 22:21 | Why does your eyelid twitch? | 2.253 | 82.5 |
+| 04/12/2026 11:43 | Every part of your tongue tastes everyth | 3.345 | 72.2 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
-| reel | 13 | 814 | 0,2% | 0,0% |
+| reel | 14 | 844 | 0,2% | 0,0% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -68,7 +71,7 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
-| answer | 2 | 105.5 | 6191.0 | 58.0 |
+| answer | 3 | 80.33333333333333 | 5242.333333333333 | 62.73333333333333 |
 | direct | 2 | 36.0 | 2563.5 | 76.75 |
 | flash | 7 | 67.57142857142857 | 3728.0 | 70.0 |
 | short | 2 | 29.0 | 10956.0 | 57.45 |

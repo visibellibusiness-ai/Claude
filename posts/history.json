@@ -2205,7 +2205,19 @@
       "style": "mystery",
       "palette": 2
     },
-    "media_id": "18120275033593331"
+    "media_id": "18120275033593331",
+    "metrics": {
+      "reach": 30,
+      "views": 39,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3345,
+      "ig_reels_video_view_total_time": 120420,
+      "reels_skip_rate": 72.2
+    }
   },
   {
     "date": "20261205-0013",

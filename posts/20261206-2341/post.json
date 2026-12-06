@@ -1,0 +1,91 @@
+{
+  "reasoning": "The mandatory experiment calls for a flash answer Reel with a question. Shivering is an everyday, unrepeated body topic. The viewer is in the sentence, and the mechanism is well documented by medical sources. The detail adds a standalone surprise: fever chills come from the brain raising its target temperature. This follows the 3-in-4 body mix. Palette 2 continues the color rotation. Trial is false as the experiment requires. Music is mystery, because flash_piano_marimba is not an allowed option.",
+  "format": "reel",
+  "music": "mystery",
+  "trial": false,
+  "category": "human body",
+  "topic": "Shivering: muscle contractions make heat, hypothalamus trigger, fever chills",
+  "hook": "Why do you shiver when cold?",
+  "slides": [
+    {
+      "title": "Heat from tiny twitches",
+      "body": "Shivering is fast, involuntary muscle contraction. Almost all of that energy turns into heat, not movement.",
+      "highlight": "",
+      "image_query": "frost covered window",
+      "image_prompt": "Frosted glass window with ice crystals at dawn, a warm orange glow behind it, cold blue tones outside, cozy winter contrast",
+      "image": "/home/runner/work/Claude/Claude/posts/20261206-2341/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Your brain's thermostat",
+      "body": "Your hypothalamus senses you cooling down and triggers shivering, goosebumps and narrower blood vessels in your skin.",
+      "highlight": "",
+      "image_query": "snowy winter morning",
+      "image_prompt": "Vintage brass thermostat dial covered in frost, needle pointing to cold, snowflakes drifting around it on a dark blue background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261206-2341/img_02.jpg",
+      "credit": "JIP (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Why fevers bring chills",
+      "body": "During a fever your brain raises its target temperature, so you shiver to heat up to the new set point.",
+      "highlight": "",
+      "image_query": "thermometer and blanket",
+      "image_prompt": "Glass thermometer resting on a thick knitted wool blanket next to a steaming mug of tea, soft warm light, winter mood",
+      "image": "/home/runner/work/Claude/Claude/posts/20261206-2341/img_03.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for a new body fact daily",
+  "caption": "Shivering looks like a weakness, but it is your body's emergency heater. Your hypothalamus notices you cooling down and makes your muscles contract fast and out of sync. Nearly all that energy comes out as heat.\n\nThe same system explains fever chills. When you are sick, your brain raises its target temperature, so you feel cold and shiver until you reach it.\n\nSend this to the friend who is always cold. Sources: StatPearls (NIH), Cleveland Clinic.\n\n📷 Downtowngal (CC BY-SA 3.0) via wikimedia · JIP (CC BY-SA 4.0) via wikimedia",
+  "hashtags": [
+    "shivering",
+    "humanbody",
+    "bodyfacts",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "StatPearls (NCBI Bookshelf): Physiology, Temperature Regulation",
+    "Cleveland Clinic: Shivering - Causes and Treatment",
+    "Mayo Clinic: Fever - Symptoms and causes",
+    "MedlinePlus: Fever"
+  ],
+  "image_query": "frost covered window",
+  "image_prompt": "Frosted window pane with delicate ice patterns, a single warm candle glowing behind the glass, cold blue and warm orange contrast",
+  "design": {
+    "palette": 2,
+    "cover_label": "Body explained",
+    "swipe_text": "Watch this",
+    "follow_line": "Your body, explained in seconds"
+  },
+  "flash": {
+    "question": "Why do you shiver when cold?",
+    "answer": "Your muscles contract fast to make heat and warm your body.",
+    "detail": "Fever chills happen when your brain raises its target temperature."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261206-2341/img_cover.jpg",
+  "cover_credit": "Downtowngal (CC BY-SA 3.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "Shivering looks like a weakness, but it is your body's emergency heater. Your hypothalamus notices you cooling down and makes your muscles contract fast and out of sync. Nearly all that energy comes out as heat.\n\nThe same system explains fever chills. When you are sick, your brain raises its target temperature, so you feel cold and shiver until you reach it.\n\nSend this to the friend who is always cold. Sources: StatPearls (NIH), Cleveland Clinic.",
+  "music_used": "flash_piano_marimba",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 13.29,
+    "question_size": 110,
+    "style": "B",
+    "contrast": 6.48,
+    "lines": [
+      2,
+      4,
+      4
+    ]
+  }
+}
