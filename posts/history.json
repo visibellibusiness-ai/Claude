@@ -2326,5 +2326,23 @@
       "follow_line": "Your body, explained in seconds"
     },
     "media_id": "18113819141246285"
+  },
+  {
+    "date": "20261207-0438",
+    "series": "facts",
+    "topic": "Daily hair shedding: 50-100 hairs normal, follicle count, growth and resting phases, delayed stress shedding",
+    "format": "reel",
+    "trial": false,
+    "music": "mystery",
+    "category": "human body",
+    "hook": "Losing 100 hairs a day is normal",
+    "slides": 4,
+    "variant": "answer",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 3
+    },
+    "media_id": "17994620396867323"
   }
 ]
