@@ -1,0 +1,107 @@
+{
+  "reasoning": "Mandatory answer-first test: the hook states the surprising fact outright ('Losing 100 hairs a day is normal') with a concrete number. It uses 4 content slides that explain it. I stayed with the human body, the topic mix behind every Reel that reached about 100, so this hook test is not confounded by topic. The fact is about the viewer, everyday and reassuring, which makes it shareable to anxious friends and good for testing whether a share prompt finally lands. Hair shedding has not been covered. The claims rest on the American Academy of Dermatology, Cleveland Clinic and the NHS, and the caption says 'can' where they do. Palette 3 continues the rotation. Mystery music suits the answer variant, since the last two answer Reels used documentary. The follow line is ON for this answer Reel, to be logged for the follow-line experiment.",
+  "format": "reel",
+  "music": "mystery",
+  "trial": false,
+  "category": "human body",
+  "topic": "Daily hair shedding: 50-100 hairs normal, follicle count, growth and resting phases, delayed stress shedding",
+  "hook": "Losing 100 hairs a day is normal",
+  "slides": [
+    {
+      "title": "100,000 follicles",
+      "body": "Your scalp has about 100,000 hair follicles, so shedding 50 to 100 hairs a day barely makes a dent.",
+      "highlight": "100K",
+      "image_query": "hairbrush hair strands",
+      "image_prompt": "A wooden hairbrush with a few loose hair strands resting on a white bathroom sink, soft morning light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261207-0438/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Most hair is growing",
+      "body": "At any moment, about 90% of the hair on your head is in its growth phase, which lasts for years.",
+      "highlight": "90%",
+      "image_query": "hair follicle microscope",
+      "image_prompt": "Macro view of glowing hair roots growing from soft skin layers, scientific illustration style, warm tones",
+      "image": "/home/runner/work/Claude/Claude/posts/20261207-0438/img_02.jpg",
+      "credit": "Etenia Urquiza (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Then it rests and falls",
+      "body": "Each hair eventually stops growing, rests for about 3 months, then falls out as a new hair grows in.",
+      "highlight": "3 mo",
+      "image_query": "single hair strand",
+      "image_prompt": "A single hair strand drifting down through the air above a dark surface, a tiny new sprout rising below it",
+      "image": "/home/runner/work/Claude/Claude/posts/20261207-0438/img_03.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Stress shows up later",
+      "body": "A major stress, a fever or giving birth can trigger heavy shedding 2 to 3 months later. It usually stops on its own.",
+      "highlight": "",
+      "image_query": "calendar pages turning",
+      "image_prompt": "Calendar pages flipping forward in the wind next to a comb holding a few loose hairs, symbolic of delayed effect",
+      "image": "/home/runner/work/Claude/Claude/posts/20261207-0438/img_04.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow so you never miss the next one",
+  "caption": "Seeing hair in your brush or shower drain? According to dermatologists, losing 50 to 100 hairs a day is completely normal. Your scalp has around 100,000 follicles, and each hair goes through growing, resting and falling phases.\n\nThe surprising part: heavy shedding can show up 2 to 3 months after a big stress, illness or fever. That is long enough that most people never connect the two. It usually settles on its own, but see a doctor if it doesn't. Source: American Academy of Dermatology, Cleveland Clinic.\n\nSend this to someone who panics at their hairbrush. Did you know about the 3-month delay?\n\n📷 en:User:Musical Linguist (CC BY-SA 3.0) via wikimedia · Etenia Urquiza (CC BY-SA 4.0) via wikimedia",
+  "hashtags": [
+    "hairfacts",
+    "humanbody",
+    "didyouknow",
+    "sciencefacts",
+    "healthfacts"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "American Academy of Dermatology: Do you have hair loss or hair shedding? (aad.org)",
+    "Cleveland Clinic: Hair - anatomy, growth phases (my.clevelandclinic.org)",
+    "Cleveland Clinic: Telogen Effluvium (my.clevelandclinic.org)",
+    "NHS: Hair loss (nhs.uk)"
+  ],
+  "image_query": "hairbrush with hair",
+  "image_prompt": "A hairbrush on a marble bathroom counter with a small tangle of loose hair beside it, calm soft light, clean minimal composition",
+  "design": {
+    "palette": 3,
+    "cover_label": "Your hair",
+    "swipe_text": "Here's why",
+    "follow_line": "One fact about your body, every day"
+  },
+  "variant": "answer",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261207-0438/img_cover.jpg",
+  "cover_credit": "en:User:Musical Linguist (CC BY-SA 3.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": true,
+  "cover_ai_generated": false,
+  "caption_plain": "Seeing hair in your brush or shower drain? According to dermatologists, losing 50 to 100 hairs a day is completely normal. Your scalp has around 100,000 follicles, and each hair goes through growing, resting and falling phases.\n\nThe surprising part: heavy shedding can show up 2 to 3 months after a big stress, illness or fever. That is long enough that most people never connect the two. It usually settles on its own, but see a doctor if it doesn't. Source: American Academy of Dermatology, Cleveland Clinic.\n\nSend this to someone who panics at their hairbrush. Did you know about the 3-month delay?",
+  "design_used": {
+    "style": "mystery",
+    "palette": 3
+  },
+  "reel_fx": {
+    "motion": "pan_l",
+    "entrances": [
+      "left",
+      "scale",
+      "right",
+      "left",
+      "rise",
+      "blur"
+    ],
+    "cuts": [
+      "cut",
+      "flash",
+      "cut",
+      "glitch",
+      "punch",
+      "dip"
+    ]
+  },
+  "music_used": "mystery"
+}
