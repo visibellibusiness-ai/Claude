@@ -435,6 +435,10 @@
     {
       "date": "20261207-0437",
       "followers": 1
+    },
+    {
+      "date": "20261208-0549",
+      "followers": 1
     }
   ],
   "account_log": [
@@ -2018,20 +2022,20 @@
     {
       "date": "2026-12-06",
       "reach": {
-        "total": 17,
-        "NON_FOLLOWER": 17
+        "total": 18,
+        "NON_FOLLOWER": 18
       },
       "reach_by_product": {
-        "total": 17,
-        "REEL": 17
+        "total": 18,
+        "REEL": 18
       },
       "views": {
-        "total": 22,
-        "NON_FOLLOWER": 22
+        "total": 23,
+        "NON_FOLLOWER": 23
       },
       "views_by_product": {
-        "total": 22,
-        "REEL": 22
+        "total": 23,
+        "REEL": 23
       },
       "accounts_engaged": {
         "total": 1
@@ -2050,6 +2054,43 @@
       },
       "shares": {
         "total": 3
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "reach": {
+        "total": 6,
+        "NON_FOLLOWER": 6
+      },
+      "reach_by_product": {
+        "total": 6,
+        "REEL": 6
+      },
+      "views": {
+        "total": 11,
+        "NON_FOLLOWER": 11
+      },
+      "views_by_product": {
+        "total": 11,
+        "REEL": 11
+      },
+      "accounts_engaged": {
+        "total": 0
+      },
+      "total_interactions": {
+        "total": 0
+      },
+      "likes": {
+        "total": 0
+      },
+      "comments": {
+        "total": 0
+      },
+      "saves": {
+        "total": 0
+      },
+      "shares": {
+        "total": 0
       }
     }
   ],

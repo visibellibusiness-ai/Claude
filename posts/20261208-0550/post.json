@@ -1,0 +1,91 @@
+{
+  "reasoning": "Mandatory flash answer experiment with a question hook. The topic is about the viewer's own body and is not yet covered: morning breath. Almost everyone notices it daily, so the question is instantly relatable. The answer is well documented: saliva drops during sleep, and mouth bacteria release volatile sulfur compounds (Mayo Clinic, Cleveland Clinic, ADA, peer-reviewed halitosis reviews). The detail gives a practical tip that can be saved. Palette 4 continues the rotation after 2 and 3. Music is lofi, since flash_piano_marimba is not in the allowed enum and no music pattern has been found. No tags, because the fact is general.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "human body",
+  "topic": "Morning breath: low saliva in sleep, sulfur-producing mouth bacteria, tongue coating",
+  "hook": "Why is morning breath so bad?",
+  "slides": [
+    {
+      "title": "Saliva slows at night",
+      "body": "Your mouth makes far less saliva while you sleep, so it stops rinsing away food bits and bacteria.",
+      "highlight": "",
+      "image_query": "toothbrush on bathroom sink",
+      "image_prompt": "A toothbrush with toothpaste resting on a white bathroom sink at dawn, soft morning light through a window, glass of water beside it",
+      "image": "/home/runner/work/Claude/Claude/posts/20261208-0550/img_01.jpg",
+      "credit": "WClarke (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Bacteria make sulfur gases",
+      "body": "Mouth bacteria break down proteins and release sulfur compounds, the same family of smells as rotten eggs.",
+      "highlight": "Sulfur",
+      "image_query": "bacteria microscope",
+      "image_prompt": "Glowing microscopic bacteria clustered on a soft pink textured surface, tiny yellow gas bubbles rising, macro scientific illustration style",
+      "image": "/home/runner/work/Claude/Claude/posts/20261208-0550/img_02.jpg",
+      "credit": "Korinna (CC BY 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Your tongue holds many",
+      "body": "The coating on the back of your tongue traps odor bacteria. Brushing it and drinking water can help.",
+      "highlight": "",
+      "image_query": "tongue scraper",
+      "image_prompt": "A tongue scraper and toothbrush crossed on a clean blue towel next to a full glass of water, bright minimal bathroom scene",
+      "image": "/home/runner/work/Claude/Claude/posts/20261208-0550/img_03.jpg",
+      "credit": "unknown (CC BY 4.0) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow for a new body fact daily",
+  "caption": "Morning breath isn't about what you ate last night. While you sleep, your mouth makes much less saliva, so bacteria get hours to feed undisturbed.\n\nAs they break down proteins, they release sulfur compounds, the same family of smells as rotten eggs. Gently brushing your tongue and drinking water when you wake up can help. Breath that stays bad all day can be worth a dentist visit.\n\nSend this to the person who always needs coffee before talking in the morning ☕ What's the first thing you do after waking up?\n\n📷 WClarke (CC BY-SA 4.0) via wikimedia · Korinna (CC BY 4.0) via wikimedia · unknown (CC BY 4.0) via wikimedia",
+  "hashtags": [
+    "morningbreath",
+    "oralhealth",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Mayo Clinic: Bad breath (halitosis), symptoms and causes",
+    "Cleveland Clinic: Halitosis (bad breath)",
+    "American Dental Association, MouthHealthy: Bad breath",
+    "Scully C, Greenman J. Halitology (breath odour: aetiopathogenesis and management). Oral Diseases, 2012"
+  ],
+  "image_query": "toothbrush on bathroom sink",
+  "image_prompt": "A toothbrush and toothpaste on a bathroom sink beside a steaming coffee mug in soft early morning light, calm minimal scene",
+  "design": {
+    "palette": 4,
+    "cover_label": "Your body explained",
+    "swipe_text": "Watch this",
+    "follow_line": "Your body, explained in seconds"
+  },
+  "flash": {
+    "question": "Why is morning breath so bad?",
+    "answer": "Saliva slows in sleep, so bacteria make smelly sulfur gases.",
+    "detail": "Gently brushing your tongue can help; its coating hides odor bacteria."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261208-0550/img_cover.jpg",
+  "cover_credit": "WClarke (CC BY-SA 4.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "Morning breath isn't about what you ate last night. While you sleep, your mouth makes much less saliva, so bacteria get hours to feed undisturbed.\n\nAs they break down proteins, they release sulfur compounds, the same family of smells as rotten eggs. Gently brushing your tongue and drinking water when you wake up can help. Breath that stays bad all day can be worth a dentist visit.\n\nSend this to the person who always needs coffee before talking in the morning ☕ What's the first thing you do after waking up?",
+  "music_used": "flash_piano_marimba",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 13.29,
+    "question_size": 110,
+    "style": "B",
+    "contrast": 6.18,
+    "lines": [
+      2,
+      4,
+      4
+    ]
+  }
+}

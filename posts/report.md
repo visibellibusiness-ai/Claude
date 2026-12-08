@@ -1,20 +1,20 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 07/12/2026 alle 04:37 UTC. Follower: 1.
+Aggiornato il 08/12/2026 alle 05:49 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 579, di cui da non follower 578 (100%).
+- Visualizzazioni: 472, di cui da non follower 471 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 06/12/2026 | 17 | 17 | 22 | 22 | 6 | 0 |
+| 07/12/2026 | 6 | 6 | 11 | 11 | 0 | 0 |
+| 06/12/2026 | 18 | 18 | 23 | 23 | 6 | 0 |
 | 05/12/2026 | 156 | 155 | 180 | 179 | 1 | 0 |
 | 04/12/2026 | 103 | 103 | 120 | 120 | 0 | 0 |
 | 03/12/2026 | 105 | 105 | 119 | 119 | 0 | 0 |
 | 02/12/2026 | 16 | 16 | 19 | 19 | 0 | 0 |
-| 01/12/2026 | 111 | 111 | 119 | 119 | 0 | 0 |
 
 La copertura di giorni diversi non si somma: lo stesso account può essere contato più volte.
 
@@ -22,6 +22,9 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 06/12/2026 04:19 | reel | Your funny bone isn't a bone | 95 | 108 | 0,0% | 0,0% | 0,0% | n/d |  |
+| 05/12/2026 23:31 | reel | Why do ears ring after concerts? | 21 | 25 | 0,0% | 14,3% | 0,0% | n/d |  |
+| 05/12/2026 04:46 | reel | Your ears clean themselves | 94 | 103 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 05/12/2026 00:13 | reel | Why you get dizzy when you stand up | 30 | 31 | 0,0% | 0,0% | 3,3% | n/d |  |
 | 04/12/2026 11:43 | reel | Every part of your tongue tastes everyth | 30 | 39 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 03/12/2026 22:21 | reel | Why does your eyelid twitch? | 103 | 115 | 0,0% | 0,0% | 0,0% | n/d |  |
@@ -59,12 +62,15 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 03/12/2026 22:21 | Why does your eyelid twitch? | 2.253 | 82.5 |
 | 04/12/2026 11:43 | Every part of your tongue tastes everyth | 3.345 | 72.2 |
 | 05/12/2026 00:13 | Why you get dizzy when you stand up | 2.509 | 80 |
+| 05/12/2026 04:46 | Your ears clean themselves | 2.630 | 77.7 |
+| 05/12/2026 23:31 | Why do ears ring after concerts? | 4.400 | 71.4 |
+| 06/12/2026 04:19 | Your funny bone isn't a bone | 2.319 | 82.4 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
-| reel | 15 | 874 | 0,2% | 0,0% |
+| reel | 18 | 1084 | 0,2% | 0,3% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -73,8 +79,8 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
 | answer | 3 | 80.33333333333333 | 5242.333333333333 | 62.73333333333333 |
-| direct | 2 | 36.0 | 2563.5 | 76.75 |
-| flash | 8 | 62.875 | 3575.625 | 71.25 |
-| short | 2 | 29.0 | 10956.0 | 57.45 |
+| direct | 3 | 55.333333333333336 | 2585.6666666666665 | 77.06666666666666 |
+| flash | 9 | 58.22222222222222 | 3667.222222222222 | 71.26666666666667 |
+| short | 3 | 51.0 | 8077.0 | 65.76666666666667 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.
