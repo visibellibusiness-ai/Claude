@@ -2400,5 +2400,23 @@
       "follow_line": "Your body, explained in seconds"
     },
     "media_id": "18159643222534493"
+  },
+  {
+    "date": "20261208-0836",
+    "series": "facts",
+    "topic": "Nail growth: fingernails vs toenails, regrowth time, dead keratin, after-death myth",
+    "format": "reel",
+    "trial": false,
+    "music": "documentary",
+    "category": "human body",
+    "hook": "Your fingernails grow twice as fast as toenails",
+    "slides": 4,
+    "variant": "direct",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 0
+    },
+    "media_id": "18127535077909471"
   }
 ]
