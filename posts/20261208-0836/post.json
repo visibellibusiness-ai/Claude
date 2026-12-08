@@ -1,0 +1,106 @@
+{
+  "reasoning": "Mandatory DIRECT OPEN experiment: the video starts on slide 1, so the hook must be a complete, number-based contradiction. This follows the strategy's best hook shape (a stated fact with a number). Nail growth is a new body topic in the core category, with the viewer in every sentence. Each claim is well documented: growth rates from the AAD and a peer-reviewed study (Yaemsiri 2010), regrowth times from the AAD and Mayo Clinic, and the after-death myth debunked by several medical sources. Four slides keep the Reel short. Documentary music and palette 0 continue the rotation (the last three used palettes 2, 3 and 4). No tags, because no institution is the subject. The caption ends on a playful question and a share prompt.",
+  "format": "reel",
+  "music": "documentary",
+  "trial": false,
+  "category": "human body",
+  "topic": "Nail growth: fingernails vs toenails, regrowth time, dead keratin, after-death myth",
+  "hook": "Your fingernails grow twice as fast as toenails",
+  "slides": [
+    {
+      "title": "Twice as fast",
+      "body": "Fingernails grow about 3.5 mm a month. Toenails manage only about 1.6 mm.",
+      "highlight": "",
+      "image_query": "fingernails close up",
+      "image_prompt": "Macro view of a fingernail beside a toenail on soft linen, a tiny ruler between them, warm natural light, minimal clean background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261208-0836/img_01.jpg",
+      "credit": "Petar Milošević (CC BY-SA 3.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Slow to grow back",
+      "body": "A lost fingernail takes about 4 to 6 months to regrow. A toenail can take 12 to 18 months.",
+      "highlight": "18 mo",
+      "image_query": "toenail foot close up",
+      "image_prompt": "An hourglass next to a small seashell shaped like a nail, sand slowly falling, calm beige background, soft shadows",
+      "image": "/home/runner/work/Claude/Claude/posts/20261208-0836/img_02.jpg",
+      "credit": "Seb2233 (CC BY-SA 3.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "You trim dead cells",
+      "body": "The nail you see is dead keratin with no nerves. It only grows from the root under your cuticle.",
+      "highlight": "Dead",
+      "image_query": "nail clippers",
+      "image_prompt": "Steel nail clippers resting on a white towel beside tiny curved nail clippings, bright clean studio light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261208-0836/img_03.jpg",
+      "credit": "Matthew Bellemare (CC BY-SA 3.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "The after-death myth",
+      "body": "Nails don't keep growing after death. Drying skin pulls back, so they only look longer.",
+      "highlight": "Myth",
+      "image_query": "",
+      "image_prompt": "A wilting rose on dark marble, petals slightly shrinking, moody low light, quiet and mysterious atmosphere",
+      "image": "/home/runner/work/Claude/Claude/posts/20261208-0836/img_04.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for a new body fact daily",
+  "caption": "Your fingernails grow about 3.5 mm a month, more than twice as fast as your toenails. That's why a lost toenail can take over a year to fully grow back.\n\nThe part you clip is dead keratin. And no, nails don't keep growing after death. The skin dries and pulls back, so they only look longer.\n\nWhen did you last cut your toenails? Be honest 👀 Send this to the friend who always forgets.\n\n📷 Petar Milošević (CC BY-SA 3.0) via wikimedia · Seb2233 (CC BY-SA 3.0) via wikimedia · Matthew Bellemare (CC BY-SA 3.0) via wikimedia",
+  "hashtags": [
+    "nailfacts",
+    "humanbodyfacts",
+    "bodyfacts",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "American Academy of Dermatology: Nail care and nail growth facts",
+    "Yaemsiri S. et al. (2010), Growth rate of human fingernails and toenails in healthy American young adults, J Eur Acad Dermatol Venereol",
+    "Mayo Clinic: Nails, how to keep your fingernails healthy and strong",
+    "Cleveland Clinic: Nails, anatomy and function",
+    "Scientific American: Do hair and fingernails continue to grow after death?"
+  ],
+  "image_query": "fingernails close up",
+  "image_prompt": "Macro shot of a polished fingernail next to a toenail on soft linen, a tiny measuring tape between them, warm light, minimal background",
+  "design": {
+    "palette": 0,
+    "cover_label": "Body facts",
+    "swipe_text": "Watch this",
+    "follow_line": "Weird body facts you never knew"
+  },
+  "variant": "direct",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261208-0836/img_cover.jpg",
+  "cover_credit": "Petar Milošević (CC BY-SA 3.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": true,
+  "cover_ai_generated": false,
+  "caption_plain": "Your fingernails grow about 3.5 mm a month, more than twice as fast as your toenails. That's why a lost toenail can take over a year to fully grow back.\n\nThe part you clip is dead keratin. And no, nails don't keep growing after death. The skin dries and pulls back, so they only look longer.\n\nWhen did you last cut your toenails? Be honest 👀 Send this to the friend who always forgets.",
+  "design_used": {
+    "style": "mystery",
+    "palette": 0
+  },
+  "reel_fx": {
+    "motion": "pan_l",
+    "entrances": [
+      "blur",
+      "scale",
+      "right",
+      "rise",
+      "right"
+    ],
+    "cuts": [
+      "cut",
+      "flash",
+      "punch",
+      "cut",
+      "punch"
+    ]
+  },
+  "music_used": "documentary"
+}

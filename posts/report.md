@@ -1,15 +1,16 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 08/12/2026 alle 05:49 UTC. Follower: 1.
+Aggiornato il 08/12/2026 alle 08:36 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 472, di cui da non follower 471 (100%).
+- Visualizzazioni: 497, di cui da non follower 496 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 07/12/2026 | 6 | 6 | 11 | 11 | 0 | 0 |
+| 08/12/2026 | 2 | 2 | 2 | 2 | 0 | 0 |
+| 07/12/2026 | 24 | 24 | 34 | 34 | 0 | 0 |
 | 06/12/2026 | 18 | 18 | 23 | 23 | 6 | 0 |
 | 05/12/2026 | 156 | 155 | 180 | 179 | 1 | 0 |
 | 04/12/2026 | 103 | 103 | 120 | 120 | 0 | 0 |

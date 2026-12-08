@@ -439,6 +439,10 @@
     {
       "date": "20261208-0549",
       "followers": 1
+    },
+    {
+      "date": "20261208-0835",
+      "followers": 1
     }
   ],
   "account_log": [
@@ -2059,20 +2063,57 @@
     {
       "date": "2026-12-07",
       "reach": {
-        "total": 6,
-        "NON_FOLLOWER": 6
+        "total": 24,
+        "NON_FOLLOWER": 24
       },
       "reach_by_product": {
-        "total": 6,
-        "REEL": 6
+        "total": 24,
+        "REEL": 24
       },
       "views": {
-        "total": 11,
-        "NON_FOLLOWER": 11
+        "total": 34,
+        "NON_FOLLOWER": 34
       },
       "views_by_product": {
-        "total": 11,
-        "REEL": 11
+        "total": 34,
+        "REEL": 34
+      },
+      "accounts_engaged": {
+        "total": 0
+      },
+      "total_interactions": {
+        "total": 0
+      },
+      "likes": {
+        "total": 0
+      },
+      "comments": {
+        "total": 0
+      },
+      "saves": {
+        "total": 0
+      },
+      "shares": {
+        "total": 0
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "reach": {
+        "total": 2,
+        "NON_FOLLOWER": 2
+      },
+      "reach_by_product": {
+        "total": 2,
+        "REEL": 2
+      },
+      "views": {
+        "total": 2,
+        "NON_FOLLOWER": 2
+      },
+      "views_by_product": {
+        "total": 2,
+        "REEL": 2
       },
       "accounts_engaged": {
         "total": 0
