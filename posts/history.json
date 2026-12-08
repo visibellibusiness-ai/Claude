@@ -2380,5 +2380,25 @@
       "palette": 3
     },
     "media_id": "17994620396867323"
+  },
+  {
+    "date": "20261208-0550",
+    "series": "facts",
+    "topic": "Morning breath: low saliva in sleep, sulfur-producing mouth bacteria, tongue coating",
+    "format": "reel",
+    "trial": false,
+    "music": "flash_piano_marimba",
+    "category": "human body",
+    "hook": "Why is morning breath so bad?",
+    "slides": 3,
+    "variant": "flash",
+    "tags": [],
+    "design": {
+      "palette": 4,
+      "cover_label": "Your body explained",
+      "swipe_text": "Watch this",
+      "follow_line": "Your body, explained in seconds"
+    },
+    "media_id": "18159643222534493"
   }
 ]
