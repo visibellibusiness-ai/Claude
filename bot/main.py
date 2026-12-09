@@ -219,7 +219,7 @@ def create(post_file: str | None, series: str = "facts") -> None:
         post = generate_post(history, strategy, variant)
         if variant:
             post["variant"] = variant
-            post["format"] = "reel"  # l'esperimento riguarda solo i Reel
+            post["format"] = "carousel" if variant == "carousel" else "reel"  # l'esperimento riguarda i Reel; ogni 6 post un carosello
             post["trial"] = False  # il Trial non è disponibile a questo numero di follower
             print(f"Esperimento Reel: versione {variant}")
 

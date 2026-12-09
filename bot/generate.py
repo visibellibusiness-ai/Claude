@@ -139,6 +139,14 @@ def _performance_table(history: list[dict]) -> str:
 
 
 VARIANT_RULES = {
+    "carousel": (
+        "CAROUSEL. A swipeable carousel built to be saved and shared, not a video. Topic: the viewer's own body, brain, "
+        "senses, sleep, memory or habits, written so the viewer is in the sentence. The cover hook states the strongest "
+        "verified fact with a number or a contradiction, 8 words at most; it is not a list title such as 'N things'. "
+        "Then exactly 5 content slides in card style: each slide has a title naming the item (2 to 5 words) and one short "
+        "factual paragraph (22 words at most, one idea). The last slide invites people to save and follow, 8 words at most. "
+        "Close the caption with a line inviting a save or a share. The music field is ignored."
+    ),
     "short": (
         "SHORT REEL. Exactly 3 content slides. Cover hook 7 words at most. Slide title 2 to 4 words. "
         "Slide body 12 words at most, one idea only, no filler. The whole Reel should last about 20 to 25 seconds. "
@@ -212,7 +220,7 @@ def generate_post(history: list[dict], strategy: str, variant: str | None = None
     if variant:
         prompt += (
             f"\n\n## Experiment for this post (mandatory, overrides the strategy where they differ)\n"
-            f"{VARIANT_RULES[variant]}\nSet format to \"reel\" and trial to false."
+            f"{VARIANT_RULES[variant]}\nSet format to \"{'carousel' if variant == 'carousel' else 'reel'}\" and trial to false."
         )
     response = client.beta.messages.create(
         model=config.MODEL,

@@ -51,9 +51,23 @@ VARIANTS = ["short", "answer", "direct"]
 FLASH_EVERY_OTHER = True
 
 
+# Un post di fatti su CAROUSEL_EVERY è un carosello, gli altri sono Reel (ordine di Andrea del 9/12/2026:
+# «Yes, bring them back», un carosello ogni 6 post). Dal 9/11 il codice forzava solo Reel. 0 per spegnerlo.
+CAROUSEL_EVERY = 6
+
+
 def next_variant(history: list) -> str:
-    """La versione che tocca al prossimo Reel. Con FLASH_EVERY_OTHER un Reel su due è "flash";
-    gli altri ruotano tra le versioni a schede già usate (campo "variant" nello storico)."""
+    """La versione che tocca al prossimo post di fatti: "carousel" ogni CAROUSEL_EVERY post, altrimenti
+    con FLASH_EVERY_OTHER un Reel su due è "flash" e gli altri ruotano tra le versioni a schede già usate
+    (campo "variant" nello storico). Le rubriche news non contano."""
+    posts = [h for h in history if h.get("format") in ("reel", "carousel") and h.get("series", "facts") != "news"]
+    since = 0
+    for h in reversed(posts):
+        if h["format"] == "carousel":
+            break
+        since += 1
+    if CAROUSEL_EVERY and since >= CAROUSEL_EVERY - 1:
+        return "carousel"
     reels = [h for h in history if h.get("format") == "reel" and h.get("series", "facts") != "news"]
     if FLASH_EVERY_OTHER and (not reels or reels[-1].get("variant") != "flash"):
         return "flash"
