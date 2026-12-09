@@ -443,6 +443,10 @@
     {
       "date": "20261208-0835",
       "followers": 1
+    },
+    {
+      "date": "20261209-0256",
+      "followers": 1
     }
   ],
   "account_log": [
@@ -2100,20 +2104,20 @@
     {
       "date": "2026-12-08",
       "reach": {
-        "total": 2,
-        "NON_FOLLOWER": 2
+        "total": 86,
+        "NON_FOLLOWER": 86
       },
       "reach_by_product": {
-        "total": 2,
-        "REEL": 2
+        "total": 86,
+        "REEL": 86
       },
       "views": {
-        "total": 2,
-        "NON_FOLLOWER": 2
+        "total": 107,
+        "NON_FOLLOWER": 107
       },
       "views_by_product": {
-        "total": 2,
-        "REEL": 2
+        "total": 107,
+        "REEL": 107
       },
       "accounts_engaged": {
         "total": 0

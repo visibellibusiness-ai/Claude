@@ -1,0 +1,36 @@
+{
+  "date": "20261209-0257",
+  "series": "facts",
+  "format": "reel",
+  "trial": false,
+  "music": "flash_piano_marimba",
+  "theme_index": 84,
+  "topic": "Eye floaters: collagen clumps in vitreous gel, age, warning signs",
+  "category": "human body",
+  "hook": "What are floaters in your eyes?",
+  "slides": 3,
+  "variant": "flash",
+  "tags": [],
+  "tag_reason": "",
+  "design": {
+    "palette": 1,
+    "cover_label": "Your eyes",
+    "swipe_text": "Watch this",
+    "follow_line": "Daily facts about your own body"
+  },
+  "images": [
+    "posts/20261209-0257/cover.jpg"
+  ],
+  "story": "posts/20261209-0257/story.jpg",
+  "ai": false,
+  "story_ai": false,
+  "caption": "Those little squiggles that drift away when you try to look at them are real. They are tiny clumps of collagen floating in the gel that fills your eye, and what you see are their shadows on your retina.\n\nMost floaters are harmless and become more common with age. But a sudden burst of new ones, flashes of light or a dark curtain over your vision can mean a retinal tear, and that needs urgent care.\n\nSend this to someone who keeps chasing specks across the sky. Do you see floaters most against a blue sky or a white wall?\n\nSources: National Eye Institute, Mayo Clinic\n\n📷 Basile Morin (CC BY-SA 4.0) via wikimedia · Tony Webster (CC BY 2.0) via wikimedia\n\n#eyefloaters #eyehealth #humanbody #sciencefacts #didyouknow",
+  "carousel_caption": "Those little squiggles that drift away when you try to look at them are real. They are tiny clumps of collagen floating in the gel that fills your eye, and what you see are their shadows on your retina.\n\nMost floaters are harmless and become more common with age. But a sudden burst of new ones, flashes of light or a dark curtain over your vision can mean a retinal tear, and that needs urgent care.\n\nSend this to someone who keeps chasing specks across the sky. Do you see floaters most against a blue sky or a white wall?\n\nSources: National Eye Institute, Mayo Clinic\n\nCover: What are floaters in your eyes?\n📷 Basile Morin (CC BY-SA 4.0) via wikimedia\n\n1/3 Shadows, not specks\nFloaters are shadows cast on your retina by tiny clumps of collagen drifting in the clear gel inside your eye.\n📷 Basile Morin (CC BY-SA 4.0) via wikimedia\n\n2/3 They grow with age\nAs you age, the gel inside your eye slowly turns more liquid, and loose fibers clump together into floaters.\n🎨 AI-generated image\n\n3/3 When to act fast\nA sudden shower of new floaters, light flashes or a dark curtain can signal a retinal tear. See a doctor fast.\n📷 Tony Webster (CC BY 2.0) via wikimedia\n\n#eyefloaters #eyehealth #humanbody #sciencefacts #didyouknow",
+  "slide_captions": [
+    "What are floaters in your eyes?\n📷 Basile Morin (CC BY-SA 4.0) via wikimedia",
+    "1/3 Shadows, not specks\nFloaters are shadows cast on your retina by tiny clumps of collagen drifting in the clear gel inside your eye.\n📷 Basile Morin (CC BY-SA 4.0) via wikimedia",
+    "2/3 They grow with age\nAs you age, the gel inside your eye slowly turns more liquid, and loose fibers clump together into floaters.\n🎨 AI-generated image",
+    "3/3 When to act fast\nA sudden shower of new floaters, light flashes or a dark curtain can signal a retinal tear. See a doctor fast.\n📷 Tony Webster (CC BY 2.0) via wikimedia",
+    "Follow so you never miss the next one"
+  ]
+}

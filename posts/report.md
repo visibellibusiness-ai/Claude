@@ -1,21 +1,20 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 08/12/2026 alle 08:36 UTC. Follower: 1.
+Aggiornato il 09/12/2026 alle 02:56 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 497, di cui da non follower 496 (100%).
+- Visualizzazioni: 583, di cui da non follower 582 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 08/12/2026 | 2 | 2 | 2 | 2 | 0 | 0 |
+| 08/12/2026 | 86 | 86 | 107 | 107 | 0 | 0 |
 | 07/12/2026 | 24 | 24 | 34 | 34 | 0 | 0 |
 | 06/12/2026 | 18 | 18 | 23 | 23 | 6 | 0 |
 | 05/12/2026 | 156 | 155 | 180 | 179 | 1 | 0 |
 | 04/12/2026 | 103 | 103 | 120 | 120 | 0 | 0 |
 | 03/12/2026 | 105 | 105 | 119 | 119 | 0 | 0 |
-| 02/12/2026 | 16 | 16 | 19 | 19 | 0 | 0 |
 
 La copertura di giorni diversi non si somma: lo stesso account può essere contato più volte.
 
@@ -23,6 +22,7 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 06/12/2026 23:41 | reel | Why do you shiver when cold? | 16 | 24 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 06/12/2026 04:19 | reel | Your funny bone isn't a bone | 95 | 108 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 05/12/2026 23:31 | reel | Why do ears ring after concerts? | 21 | 25 | 0,0% | 14,3% | 0,0% | n/d |  |
 | 05/12/2026 04:46 | reel | Your ears clean themselves | 94 | 103 | 0,0% | 0,0% | 0,0% | n/d |  |
@@ -66,12 +66,13 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 05/12/2026 04:46 | Your ears clean themselves | 2.630 | 77.7 |
 | 05/12/2026 23:31 | Why do ears ring after concerts? | 4.400 | 71.4 |
 | 06/12/2026 04:19 | Your funny bone isn't a bone | 2.319 | 82.4 |
+| 06/12/2026 23:41 | Why do you shiver when cold? | 6.303 | 81.3 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
-| reel | 18 | 1084 | 0,2% | 0,3% |
+| reel | 19 | 1100 | 0,2% | 0,3% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -81,7 +82,7 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 |---|---|---|---|---|
 | answer | 3 | 80.33333333333333 | 5242.333333333333 | 62.73333333333333 |
 | direct | 3 | 55.333333333333336 | 2585.6666666666665 | 77.06666666666666 |
-| flash | 9 | 58.22222222222222 | 3667.222222222222 | 71.26666666666667 |
+| flash | 10 | 54.0 | 3930.8 | 72.27000000000001 |
 | short | 3 | 51.0 | 8077.0 | 65.76666666666667 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.
