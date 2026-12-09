@@ -1,0 +1,94 @@
+{
+  "reasoning": "Mandatory short-reel experiment: 3 slides, a hook of 7 words or fewer, bodies of 12 words or fewer. The topic is the viewer's own body and brain, per the 3-in-4 rule and the data showing body and brain Reels reach about 100. I avoid the 'Why...?' question style and use the answer-variant shape that leads on skip rate: a stated, counterintuitive fact. The sugar-hyperactivity myth is universal and easy to argue about in the comments. It is backed by a JAMA meta-analysis and a separate controlled expectation study. Documentary music has been paired with the best answer Reels. Palette 2 continues the rotation.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "psychology",
+  "topic": "Sugar hyperactivity myth: blind trials, parental expectation, party context",
+  "hook": "Sugar doesn't make you hyper",
+  "slides": [
+    {
+      "title": "16 blind trials",
+      "body": "A 1995 review of 16 blind trials found no effect on behavior.",
+      "highlight": "16",
+      "image_query": "sugar cubes",
+      "image_prompt": "A neat pile of white sugar cubes on a dark table under dramatic side light, a few grains scattered, calm and still",
+      "image": "/home/runner/work/Claude/Claude/posts/20261209-0758/img_01.jpg",
+      "credit": "rockindave1 (CC BY 2.0) via openverse",
+      "generated": false
+    },
+    {
+      "title": "Expectation does it",
+      "body": "Told their son had sugar, mothers rated him hyperactive. It was placebo.",
+      "highlight": "0 g",
+      "image_query": "artificial sweetener packets",
+      "image_prompt": "Two identical drink glasses side by side, one labeled only by a sugar cube and one by an empty spoon, soft studio light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261209-0758/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "The real trigger",
+      "body": "Excitement at parties is the likely cause. Sugar takes the blame.",
+      "highlight": "",
+      "image_query": "birthday party balloons cake",
+      "image_prompt": "A birthday cake with candles, colorful balloons and confetti scattered on a table, festive warm lighting, no people",
+      "image": "/home/runner/work/Claude/Claude/posts/20261209-0758/img_03.jpg",
+      "credit": "Wayne National Forest (CC BY 2.0) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow for facts that rewire your brain",
+  "caption": "Sugar rush is one of the most repeated parenting beliefs. Yet a 1995 JAMA meta-analysis of 16 blind, placebo-controlled trials found sugar did not change children's behavior or thinking.\n\nThe twist: in another study, mothers who were told their son had eaten sugar rated him as more hyperactive. He had only had a placebo. Parties, holidays and excitement are the likely trigger, and sugar gets the blame.\n\nSend this to someone who still blames the cake. Did you grow up believing in the sugar rush?\n\n📷 Faldrian (CC BY-SA 3.0) via wikimedia · rockindave1 (CC BY 2.0) via openverse · Wayne National Forest (CC BY 2.0) via wikimedia",
+  "hashtags": [
+    "sugarrush",
+    "mythbusting",
+    "psychologyfacts",
+    "didyouknow",
+    "sciencefacts"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Wolraich ML, Wilson DB, White JW. The effect of sugar on behavior or cognition in children: a meta-analysis. JAMA. 1995;274(20):1617-1621",
+    "Hoover DW, Milich R. Effects of sugar ingestion expectancies on mother-child interactions. Journal of Abnormal Child Psychology. 1994;22(4):501-515",
+    "Harvard Health Publishing: Sugar and hyperactivity myth (Harvard Medical School)"
+  ],
+  "image_query": "sugar cubes spoon",
+  "image_prompt": "A silver spoon heaped with sugar resting beside a scattered pile of sugar cubes on a dark surface, moody dramatic lighting",
+  "design": {
+    "palette": 2,
+    "cover_label": "Myth busted",
+    "swipe_text": "Watch this",
+    "follow_line": "Daily facts your brain will love"
+  },
+  "variant": "short",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261209-0758/img_cover.jpg",
+  "cover_credit": "Faldrian (CC BY-SA 3.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": true,
+  "cover_ai_generated": false,
+  "caption_plain": "Sugar rush is one of the most repeated parenting beliefs. Yet a 1995 JAMA meta-analysis of 16 blind, placebo-controlled trials found sugar did not change children's behavior or thinking.\n\nThe twist: in another study, mothers who were told their son had eaten sugar rated him as more hyperactive. He had only had a placebo. Parties, holidays and excitement are the likely trigger, and sugar gets the blame.\n\nSend this to someone who still blames the cake. Did you grow up believing in the sugar rush?",
+  "design_used": {
+    "style": "mystery",
+    "palette": 2
+  },
+  "reel_fx": {
+    "motion": "in",
+    "entrances": [
+      "right",
+      "blur",
+      "rise",
+      "blur",
+      "left"
+    ],
+    "cuts": [
+      "cut",
+      "dip",
+      "flash",
+      "punch",
+      "glitch"
+    ]
+  },
+  "music_used": "lofi"
+}
