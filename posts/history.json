@@ -2462,5 +2462,23 @@
       "follow_line": "Daily facts about your own body"
     },
     "media_id": "18048117038832193"
+  },
+  {
+    "date": "20261209-0758",
+    "series": "facts",
+    "topic": "Sugar hyperactivity myth: blind trials, parental expectation, party context",
+    "format": "reel",
+    "trial": false,
+    "music": "lofi",
+    "category": "psychology",
+    "hook": "Sugar doesn't make you hyper",
+    "slides": 3,
+    "variant": "short",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 2
+    },
+    "media_id": "18118670429135049"
   }
 ]
