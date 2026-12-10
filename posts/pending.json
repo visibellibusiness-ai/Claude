@@ -1,0 +1,41 @@
+{
+  "date": "20261210-0709",
+  "series": "facts",
+  "format": "carousel",
+  "trial": false,
+  "music": null,
+  "theme_index": 86,
+  "topic": "Muscle soreness (DOMS): not lactic acid, micro-damage, 24-72h peak, eccentric moves, repeated bout effect",
+  "category": "human body",
+  "hook": "Lactic acid isn't why your muscles ache",
+  "slides": 5,
+  "variant": "carousel",
+  "tags": [],
+  "tag_reason": "",
+  "design": {
+    "style": "template"
+  },
+  "images": [
+    "posts/20261210-0709/slide_01.jpg",
+    "posts/20261210-0709/slide_02.jpg",
+    "posts/20261210-0709/slide_03.jpg",
+    "posts/20261210-0709/slide_04.jpg",
+    "posts/20261210-0709/slide_05.jpg",
+    "posts/20261210-0709/slide_06.jpg",
+    "posts/20261210-0709/slide_07.jpg"
+  ],
+  "story": "posts/20261210-0709/story.jpg",
+  "ai": true,
+  "story_ai": true,
+  "caption": "That stiff, painful feeling two days after leg day? It is not lactic acid. Your body clears lactate within about an hour after exercise, long before the ache even starts.\n\nThe real cause is tiny damage and inflammation in your muscle fibers, especially from moves where the muscle lengthens under load, like walking downhill. The good news: your muscles adapt fast, so the same workout hurts less next time.\n\nSend this to the gym friend who still blames lactic acid 💪 Which workout leaves you the most sore?\n\n📷 Ganímedes (CC BY-SA 3.0) via wikimedia · Richard Eriksson from Toronto, Canada (CC BY 2.0) via wikimedia\n\n#musclesoreness #doms #exercisescience #humanbody #sciencefacts",
+  "carousel_caption": "That stiff, painful feeling two days after leg day? It is not lactic acid. Your body clears lactate within about an hour after exercise, long before the ache even starts.\n\nThe real cause is tiny damage and inflammation in your muscle fibers, especially from moves where the muscle lengthens under load, like walking downhill. The good news: your muscles adapt fast, so the same workout hurts less next time.\n\nSend this to the gym friend who still blames lactic acid 💪 Which workout leaves you the most sore?\n\nCover: Lactic acid isn't why your muscles ache\n🎨 AI-generated image\n\n1/5 Tiny muscle damage (DOMS)\nThat ache days after a workout comes from microscopic damage and inflammation in your muscle fibers, not leftover acid.\n📷 Ganímedes (CC BY-SA 3.0) via wikimedia\n\n2/5 It peaks days later (72h)\nSoreness usually starts 12 to 24 hours after exercise and is often worst between 24 and 72 hours.\n🎨 AI-generated image\n\n3/5 Lactate leaves fast (1 hr)\nYour blood clears lactate within about an hour after exercise, and your body can burn much of it as fuel.\n📷 Richard Eriksson from Toronto, Canada (CC BY 2.0) via wikimedia\n\n4/5 Downhill hurts more\nMoves where your muscle lengthens under load, like walking downhill or lowering a weight slowly, cause the most soreness.\n🎨 AI-generated image\n\n5/5 Your muscles adapt\nAfter one tough session, the same workout makes you far less sore next time. It's called the repeated bout effect.\n🎨 AI-generated image\n\n#musclesoreness #doms #exercisescience #humanbody #sciencefacts",
+  "slide_captions": [
+    "Lactic acid isn't why your muscles ache\n🎨 AI-generated image",
+    "1/5 Tiny muscle damage (DOMS)\nThat ache days after a workout comes from microscopic damage and inflammation in your muscle fibers, not leftover acid.\n📷 Ganímedes (CC BY-SA 3.0) via wikimedia",
+    "2/5 It peaks days later (72h)\nSoreness usually starts 12 to 24 hours after exercise and is often worst between 24 and 72 hours.\n🎨 AI-generated image",
+    "3/5 Lactate leaves fast (1 hr)\nYour blood clears lactate within about an hour after exercise, and your body can burn much of it as fuel.\n📷 Richard Eriksson from Toronto, Canada (CC BY 2.0) via wikimedia",
+    "4/5 Downhill hurts more\nMoves where your muscle lengthens under load, like walking downhill or lowering a weight slowly, cause the most soreness.\n🎨 AI-generated image",
+    "5/5 Your muscles adapt\nAfter one tough session, the same workout makes you far less sore next time. It's called the repeated bout effect.\n🎨 AI-generated image",
+    "Save this and follow for more"
+  ]
+}

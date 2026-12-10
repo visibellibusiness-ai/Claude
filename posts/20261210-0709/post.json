@@ -1,0 +1,97 @@
+{
+  "reasoning": "Mandatory experiment: a body carousel built for saves and shares. I chose muscle soreness because it is personal, felt by almost everyone who exercises, and carries a strong contradiction hook: lactic acid is not what makes you sore. It has not been covered before. The hook states the fact directly, with no list title, in line with the strategy's finding that stated-fact hooks perform best. There are exactly 5 card slides, each with one verified idea, and short highlights where a number helps. No tags, because no listed institution is the single source. The caption closes with a share nudge aimed at gym friends, a new question type to test.",
+  "format": "carousel",
+  "music": "documentary",
+  "trial": false,
+  "category": "human body",
+  "topic": "Muscle soreness (DOMS): not lactic acid, micro-damage, 24-72h peak, eccentric moves, repeated bout effect",
+  "hook": "Lactic acid isn't why your muscles ache",
+  "slides": [
+    {
+      "title": "Tiny muscle damage",
+      "body": "That ache days after a workout comes from microscopic damage and inflammation in your muscle fibers, not leftover acid.",
+      "highlight": "DOMS",
+      "image_query": "muscle fibers microscope",
+      "image_prompt": "Close-up of frayed red rope fibers under warm studio light, symbolizing tiny tears in muscle tissue, dark background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261210-0709/img_01.jpg",
+      "credit": "Ganímedes (CC BY-SA 3.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "It peaks days later",
+      "body": "Soreness usually starts 12 to 24 hours after exercise and is often worst between 24 and 72 hours.",
+      "highlight": "72h",
+      "image_query": "hourglass on table",
+      "image_prompt": "An hourglass beside a pair of dumbbells on a wooden gym floor, morning light, calm minimal scene",
+      "image": "/home/runner/work/Claude/Claude/posts/20261210-0709/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Lactate leaves fast",
+      "body": "Your blood clears lactate within about an hour after exercise, and your body can burn much of it as fuel.",
+      "highlight": "1 hr",
+      "image_query": "running track empty",
+      "image_prompt": "Empty running track at sunrise with a single water bottle on the lane line, soft golden light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261210-0709/img_03.jpg",
+      "credit": "Richard Eriksson from Toronto, Canada (CC BY 2.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Downhill hurts more",
+      "body": "Moves where your muscle lengthens under load, like walking downhill or lowering a weight slowly, cause the most soreness.",
+      "highlight": "",
+      "image_query": "steep downhill trail",
+      "image_prompt": "A steep rocky mountain trail descending into a valley, dramatic perspective, no people, clear sky",
+      "image": "/home/runner/work/Claude/Claude/posts/20261210-0709/img_04.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Your muscles adapt",
+      "body": "After one tough session, the same workout makes you far less sore next time. It's called the repeated bout effect.",
+      "highlight": "",
+      "image_query": "dumbbells gym floor",
+      "image_prompt": "Neat row of dumbbells increasing in size on a gym rack, soft side lighting, clean minimal composition",
+      "image": "/home/runner/work/Claude/Claude/posts/20261210-0709/img_05.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Save this and follow for more",
+  "caption": "That stiff, painful feeling two days after leg day? It is not lactic acid. Your body clears lactate within about an hour after exercise, long before the ache even starts.\n\nThe real cause is tiny damage and inflammation in your muscle fibers, especially from moves where the muscle lengthens under load, like walking downhill. The good news: your muscles adapt fast, so the same workout hurts less next time.\n\nSend this to the gym friend who still blames lactic acid 💪 Which workout leaves you the most sore?\n\n📷 Ganímedes (CC BY-SA 3.0) via wikimedia · Richard Eriksson from Toronto, Canada (CC BY 2.0) via wikimedia",
+  "hashtags": [
+    "musclesoreness",
+    "doms",
+    "exercisescience",
+    "humanbody",
+    "sciencefacts"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "American College of Sports Medicine: Delayed Onset Muscle Soreness (DOMS) information sheet",
+    "Cheung K, Hume P, Maxwell L. Delayed onset muscle soreness: treatment strategies and performance factors. Sports Medicine, 2003",
+    "McHugh MP. Recent advances in the understanding of the repeated bout effect. Scandinavian Journal of Medicine & Science in Sports, 2003",
+    "Brooks GA. The science and translation of lactate shuttle theory. Cell Metabolism, 2018",
+    "Cleveland Clinic: Muscle soreness / DOMS overview"
+  ],
+  "image_query": "sore muscles workout",
+  "image_prompt": "A dumbbell resting on a gym floor beside a melting ice pack, moody side lighting, dark background, symbolizing post-workout ache",
+  "design": {
+    "palette": 3,
+    "cover_label": "Body myth busted",
+    "swipe_text": "Swipe to see",
+    "follow_line": "Daily facts about your own body"
+  },
+  "variant": "carousel",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261210-0709/img_cover.jpg",
+  "cover_credit": null,
+  "cover_generated": true,
+  "ai_generated": true,
+  "cover_ai_generated": true,
+  "caption_plain": "That stiff, painful feeling two days after leg day? It is not lactic acid. Your body clears lactate within about an hour after exercise, long before the ache even starts.\n\nThe real cause is tiny damage and inflammation in your muscle fibers, especially from moves where the muscle lengthens under load, like walking downhill. The good news: your muscles adapt fast, so the same workout hurts less next time.\n\nSend this to the gym friend who still blames lactic acid 💪 Which workout leaves you the most sore?",
+  "design_used": {
+    "style": "template"
+  }
+}
