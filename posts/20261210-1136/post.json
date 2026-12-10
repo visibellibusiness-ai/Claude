@@ -1,0 +1,91 @@
+{
+  "reasoning": "Mandatory flash answer experiment, so the format is a reel and trial is false. I chose car sickness because it is a universal, relatable body experience that has never appeared on the page. The answer comes from the sensory conflict explanation that NHS, CDC and Mayo Clinic all describe, and the detail is a practical tip those same sources give. The 'poison' idea is a hypothesis, so slide 2 attributes it as a theory. Palette 3 continues the rotation. Music is lofi because only mystery, lofi and documentary are allowed here. The caption closes with a share nudge plus a question about personal experience, to test comment response. No tags, since no single listed institution is the source.",
+  "format": "reel",
+  "music": "mystery",
+  "trial": false,
+  "category": "human body",
+  "topic": "Car sickness: eye and inner ear signal conflict, poison theory, horizon tip",
+  "hook": "Why do you get carsick?",
+  "slides": [
+    {
+      "title": "Mixed signals",
+      "body": "Reading in a car, your eyes see a still page while your inner ear feels every turn and bump.",
+      "highlight": "",
+      "image_query": "car window road",
+      "image_prompt": "View from a car back seat through the window at a winding country road, an open book resting on the seat, soft daylight",
+      "image": "/home/runner/work/Claude/Claude/posts/20261210-1136/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "A brain on alert",
+      "body": "One leading theory: your brain may read the clash as poisoning and try to empty your stomach.",
+      "highlight": "",
+      "image_query": "winding mountain road",
+      "image_prompt": "A winding mountain road seen from above, curving in tight loops through green hills, symbolic of motion and nausea",
+      "image": "/home/runner/work/Claude/Claude/posts/20261210-1136/img_02.jpg",
+      "credit": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but p (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "How to ease it",
+      "body": "Sit in front, watch the horizon, get fresh air, and skip reading or screens while moving.",
+      "highlight": "",
+      "image_query": "horizon from car",
+      "image_prompt": "Calm flat horizon seen through a car windshield at sunrise, open road ahead, soft warm light, no text",
+      "image": "/home/runner/work/Claude/Claude/posts/20261210-1136/img_03.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for a new body fact every day",
+  "caption": "Car sickness starts when your senses disagree. Your inner ear feels the car turning and braking, but your eyes, fixed on a page or phone, report that you are sitting still.\n\nYour brain gets two opposite reports about motion, and nausea follows. That is why reading in the back seat is the classic trigger, and why looking out at the horizon helps.\n\nSend this to the friend who always calls the front seat. Do you get carsick, or are you the one reading in the back?\n\n📷 Mamatimo (CC BY-SA 4.0) via wikimedia · This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but p (CC BY-SA 4.0) via wikimedia",
+  "hashtags": [
+    "motionsickness",
+    "carsickness",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "NHS: Motion sickness (nhs.uk/conditions/motion-sickness)",
+    "CDC Yellow Book: Motion Sickness",
+    "Mayo Clinic: Motion sickness: First aid",
+    "Golding JF. Motion sickness. Handbook of Clinical Neurology, 2016"
+  ],
+  "image_query": "car window road",
+  "image_prompt": "Back seat of a moving car, open book on the seat, blurred winding road outside the window, soft daylight",
+  "design": {
+    "palette": 3,
+    "cover_label": "Body question",
+    "swipe_text": "Watch",
+    "follow_line": "Daily facts about your own body"
+  },
+  "flash": {
+    "question": "Why do you get carsick?",
+    "answer": "Your eyes and inner ear send your brain mismatched motion signals.",
+    "detail": "Sitting in front and watching the horizon can ease car sickness."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261210-1136/img_cover.jpg",
+  "cover_credit": "Mamatimo (CC BY-SA 4.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "Car sickness starts when your senses disagree. Your inner ear feels the car turning and braking, but your eyes, fixed on a page or phone, report that you are sitting still.\n\nYour brain gets two opposite reports about motion, and nausea follows. That is why reading in the back seat is the classic trigger, and why looking out at the horizon helps.\n\nSend this to the friend who always calls the front seat. Do you get carsick, or are you the one reading in the back?",
+  "music_used": "flash_piano_marimba",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 13.29,
+    "question_size": 110,
+    "style": "B",
+    "contrast": 7.12,
+    "lines": [
+      2,
+      4,
+      4
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 10/12/2026 alle 07:09 UTC. Follower: 1.
+Aggiornato il 10/12/2026 alle 11:36 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
@@ -9,6 +9,7 @@ Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 o
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
+| 10/12/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 09/12/2026 | 60 | 60 | 66 | 66 | 0 | 0 |
 | 08/12/2026 | 134 | 134 | 165 | 165 | 3 | 1 |
 | 07/12/2026 | 24 | 24 | 34 | 34 | 0 | 0 |
@@ -22,6 +23,7 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 08/12/2026 08:36 | reel | Your fingernails grow twice as fast as t | 2 | 6 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 08/12/2026 05:50 | reel | Why is morning breath so bad? | 102 | 131 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 07/12/2026 04:38 | reel | Losing 100 hairs a day is normal | 4 | 4 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 06/12/2026 23:41 | reel | Why do you shiver when cold? | 16 | 24 | 0,0% | 0,0% | 0,0% | n/d |  |
@@ -71,12 +73,13 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 06/12/2026 23:41 | Why do you shiver when cold? | 6.303 | 81.3 |
 | 07/12/2026 04:38 | Losing 100 hairs a day is normal | 2.579 | 75 |
 | 08/12/2026 05:50 | Why is morning breath so bad? | 6.119 | 61.2 |
+| 08/12/2026 08:36 | Your fingernails grow twice as fast as t | 25.813 | 0 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
-| reel | 21 | 1206 | 0,2% | 0,2% |
+| reel | 22 | 1208 | 0,2% | 0,2% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -85,7 +88,7 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
 | answer | 4 | 61.25 | 4576.5 | 65.8 |
-| direct | 3 | 55.333333333333336 | 2585.6666666666665 | 77.06666666666666 |
+| direct | 4 | 42.0 | 8392.5 | 57.8 |
 | flash | 11 | 58.36363636363637 | 4129.727272727273 | 71.26363636363637 |
 | short | 3 | 51.0 | 8077.0 | 65.76666666666667 |
 
