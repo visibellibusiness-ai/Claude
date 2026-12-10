@@ -2492,5 +2492,22 @@
       "palette": 2
     },
     "media_id": "18118670429135049"
+  },
+  {
+    "date": "20261210-0709",
+    "series": "facts",
+    "topic": "Muscle soreness (DOMS): not lactic acid, micro-damage, 24-72h peak, eccentric moves, repeated bout effect",
+    "format": "carousel",
+    "trial": false,
+    "music": null,
+    "category": "human body",
+    "hook": "Lactic acid isn't why your muscles ache",
+    "slides": 5,
+    "variant": null,
+    "tags": [],
+    "design": {
+      "style": "template"
+    },
+    "media_id": "17972768049208097"
   }
 ]
