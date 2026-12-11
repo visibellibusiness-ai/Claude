@@ -1,0 +1,36 @@
+{
+  "date": "20261211-1221",
+  "series": "facts",
+  "format": "reel",
+  "trial": false,
+  "music": "flash_piano_marimba",
+  "theme_index": 89,
+  "topic": "Spicy food burn: capsaicin activates TRPV1 heat sensors, 43°C threshold, fat-soluble so milk helps",
+  "category": "human body",
+  "hook": "Why does spicy food feel hot?",
+  "slides": 3,
+  "variant": "flash",
+  "tags": [],
+  "tag_reason": "",
+  "design": {
+    "palette": 0,
+    "cover_label": "Your senses",
+    "swipe_text": "Watch this",
+    "follow_line": "Your body, explained in seconds"
+  },
+  "images": [
+    "posts/20261211-1221/cover.jpg"
+  ],
+  "story": "posts/20261211-1221/story.jpg",
+  "ai": false,
+  "story_ai": false,
+  "caption": "That burn from chili isn't real heat. A molecule called capsaicin switches on TRPV1, the same nerve sensor that warns you about anything hotter than about 43°C. Your brain gets a fire alarm with no fire.\n\nIt's also why water barely seems to help: capsaicin dissolves in fat, not water, so whole milk can calm it faster.\n\nSend this to the friend who always orders extra spicy 🌶️\n\n📷 Azimronnie (CC BY-SA 4.0) via wikimedia · Basile Morin (CC BY-SA 4.0) via wikimedia · Robert Couse-Baker from Sacramento, California (CC BY 2.0) via wikimedia\n\n#spicyfood #capsaicin #humanbody #sciencefacts #didyouknow",
+  "carousel_caption": "That burn from chili isn't real heat. A molecule called capsaicin switches on TRPV1, the same nerve sensor that warns you about anything hotter than about 43°C. Your brain gets a fire alarm with no fire.\n\nIt's also why water barely seems to help: capsaicin dissolves in fat, not water, so whole milk can calm it faster.\n\nSend this to the friend who always orders extra spicy 🌶️\n\nCover: Why does spicy food feel hot?\n📷 Azimronnie (CC BY-SA 4.0) via wikimedia\n\n1/3 Chili tricks your nerves (TRPV1)\nCapsaicin in chili binds to TRPV1, a sensor on nerve endings in your mouth that normally detects heat.\n📷 Basile Morin (CC BY-SA 4.0) via wikimedia\n\n2/3 A false fire alarm (43°C)\nTRPV1 usually fires above about 43°C. Capsaicin opens it at body temperature, so your brain reports burning.\n📷 Robert Couse-Baker from Sacramento, California (CC BY 2.0) via wikimedia\n\n3/3 Why milk works better (milk)\nCapsaicin dissolves in fat, not water. Whole milk can wash it from your mouth better than plain water.\n🎨 AI-generated image\n\n#spicyfood #capsaicin #humanbody #sciencefacts #didyouknow",
+  "slide_captions": [
+    "Why does spicy food feel hot?\n📷 Azimronnie (CC BY-SA 4.0) via wikimedia",
+    "1/3 Chili tricks your nerves (TRPV1)\nCapsaicin in chili binds to TRPV1, a sensor on nerve endings in your mouth that normally detects heat.\n📷 Basile Morin (CC BY-SA 4.0) via wikimedia",
+    "2/3 A false fire alarm (43°C)\nTRPV1 usually fires above about 43°C. Capsaicin opens it at body temperature, so your brain reports burning.\n📷 Robert Couse-Baker from Sacramento, California (CC BY 2.0) via wikimedia",
+    "3/3 Why milk works better (milk)\nCapsaicin dissolves in fat, not water. Whole milk can wash it from your mouth better than plain water.\n🎨 AI-generated image",
+    "Follow for daily body facts"
+  ]
+}

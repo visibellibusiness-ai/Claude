@@ -1,0 +1,91 @@
+{
+  "reasoning": "The mandatory flash answer experiment needs a plain question about the viewer's own body. Spicy food burning is universal, everyday and counterintuitive: there is no real heat, only a heat sensor tricked by a molecule. It is backed by the 1997 Nature TRPV1 paper and the 2021 Nobel Prize. It has not been posted before, and it fits the body/senses core that reaches about 100 people. The detail gives a practical milk tip that suits saves and shares. The answer is phrased to match sources, using 'can' for the milk tip. Palette 0 continues the rotation after 3 and 4. Lofi is chosen because the music enum excludes the flash piano track. No tags, because no listed account is the source.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "human body",
+  "topic": "Spicy food burn: capsaicin activates TRPV1 heat sensors, 43°C threshold, fat-soluble so milk helps",
+  "hook": "Why does spicy food feel hot?",
+  "slides": [
+    {
+      "title": "Chili tricks your nerves",
+      "body": "Capsaicin in chili binds to TRPV1, a sensor on nerve endings in your mouth that normally detects heat.",
+      "highlight": "TRPV1",
+      "image_query": "red chili peppers",
+      "image_prompt": "Pile of glossy red chili peppers on a dark slate surface, one sliced open showing seeds, dramatic warm side light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261211-1221/img_01.jpg",
+      "credit": "Basile Morin (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "A false fire alarm",
+      "body": "TRPV1 usually fires above about 43°C. Capsaicin opens it at body temperature, so your brain reports burning.",
+      "highlight": "43°C",
+      "image_query": "chili pepper flame",
+      "image_prompt": "A single red chili pepper resting on a cool blue plate while glowing orange flames rise from it, surreal still life",
+      "image": "/home/runner/work/Claude/Claude/posts/20261211-1221/img_02.jpg",
+      "credit": "Robert Couse-Baker from Sacramento, California (CC BY 2.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Why milk works better",
+      "body": "Capsaicin dissolves in fat, not water. Whole milk can wash it from your mouth better than plain water.",
+      "highlight": "milk",
+      "image_query": "glass of milk",
+      "image_prompt": "Tall glass of cold milk beside a bowl of red chili peppers on a wooden table, soft daylight, clean minimal composition",
+      "image": "/home/runner/work/Claude/Claude/posts/20261211-1221/img_03.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for daily body facts",
+  "caption": "That burn from chili isn't real heat. A molecule called capsaicin switches on TRPV1, the same nerve sensor that warns you about anything hotter than about 43°C. Your brain gets a fire alarm with no fire.\n\nIt's also why water barely seems to help: capsaicin dissolves in fat, not water, so whole milk can calm it faster.\n\nSend this to the friend who always orders extra spicy 🌶️\n\n📷 Azimronnie (CC BY-SA 4.0) via wikimedia · Basile Morin (CC BY-SA 4.0) via wikimedia · Robert Couse-Baker from Sacramento, California (CC BY 2.0) via wikimedia",
+  "hashtags": [
+    "spicyfood",
+    "capsaicin",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Caterina MJ et al. (1997) The capsaicin receptor: a heat-activated ion channel in the pain pathway. Nature 389:816-824",
+    "The Nobel Prize in Physiology or Medicine 2021, press release on David Julius and TRPV1 (nobelprize.org)",
+    "Nolden AA, Lenart G, Hayes JE (2019) Putting out the fire: efficacy of common beverages in reducing oral burn from capsaicin. Physiology & Behavior",
+    "PubChem: Capsaicin compound summary (low water solubility, soluble in fats and alcohol), NIH National Library of Medicine"
+  ],
+  "image_query": "red chili peppers",
+  "image_prompt": "Glossy red chili peppers on black background with faint glowing heat haze rising from them, dramatic studio lighting",
+  "design": {
+    "palette": 0,
+    "cover_label": "Your senses",
+    "swipe_text": "Watch this",
+    "follow_line": "Your body, explained in seconds"
+  },
+  "flash": {
+    "question": "Why does spicy food feel hot?",
+    "answer": "Capsaicin triggers the same nerve sensors that detect real heat.",
+    "detail": "Capsaicin dissolves in fat, not water, so milk can help more."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261211-1221/img_cover.jpg",
+  "cover_credit": "Azimronnie (CC BY-SA 4.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "That burn from chili isn't real heat. A molecule called capsaicin switches on TRPV1, the same nerve sensor that warns you about anything hotter than about 43°C. Your brain gets a fire alarm with no fire.\n\nIt's also why water barely seems to help: capsaicin dissolves in fat, not water, so whole milk can calm it faster.\n\nSend this to the friend who always orders extra spicy 🌶️",
+  "music_used": "flash_piano_marimba",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 13.29,
+    "question_size": 110,
+    "style": "B",
+    "contrast": 11.31,
+    "lines": [
+      2,
+      4,
+      4
+    ]
+  }
+}

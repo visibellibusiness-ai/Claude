@@ -1,16 +1,16 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 11/12/2026 alle 08:42 UTC. Follower: 1.
+Aggiornato il 11/12/2026 alle 12:20 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 581, di cui da non follower 580 (100%).
+- Visualizzazioni: 583, di cui da non follower 582 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 11/12/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 10/12/2026 | 104 | 104 | 113 | 113 | 4 | 0 |
+| 11/12/2026 | 0 | 0 | 1 | 1 | 0 | 0 |
+| 10/12/2026 | 105 | 105 | 114 | 114 | 4 | 0 |
 | 09/12/2026 | 60 | 60 | 66 | 66 | 0 | 0 |
 | 08/12/2026 | 134 | 134 | 165 | 165 | 3 | 1 |
 | 07/12/2026 | 24 | 24 | 34 | 34 | 0 | 0 |
@@ -46,7 +46,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 28/11/2026 22:59 | reel | You are paralyzed every night | 61 | 64 | 0,0% | 0,0% | 1,6% | n/d |  |
 | 28/11/2026 05:00 | reel | Why onions make you cry | 97 | 113 | 0,0% | 0,0% | 1,0% | n/d |  |
 | 28/11/2026 00:44 | reel | Your pupils grow when you think hard | 105 | 115 | 1,0% | 0,0% | 0,0% | n/d |  |
-| 27/11/2026 10:06 | reel | Why do your fingers wrinkle in water? | 104 | 120 | 1,0% | 0,0% | 0,0% | n/d |  |
 
 ### Reel
 
@@ -54,7 +53,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 27/11/2026 10:06 | Why do your fingers wrinkle in water? | 4.167 | 64.1 |
 | 28/11/2026 00:44 | Your pupils grow when you think hard | 5.278 | 52.4 |
 | 28/11/2026 05:00 | Why onions make you cry | 4.281 | 64.3 |
 | 28/11/2026 22:59 | You are paralyzed every night | 3.395 | 71.7 |
@@ -83,7 +81,7 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
-| reel | 24 | 1320 | 0,2% | 0,3% |
+| reel | 23 | 1216 | 0,2% | 0,3% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -93,7 +91,7 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 |---|---|---|---|---|
 | answer | 4 | 61.25 | 4576.5 | 65.8 |
 | direct | 4 | 42.0 | 8392.5 | 57.8 |
-| flash | 12 | 59.833333333333336 | 4123.083333333333 | 70.77499999999999 |
+| flash | 11 | 55.81818181818182 | 4119.090909090909 | 71.38181818181819 |
 | short | 4 | 47.25 | 7116.25 | 67.17500000000001 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.
