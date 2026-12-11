@@ -2583,5 +2583,25 @@
       "palette": 4
     },
     "media_id": "18185703955430681"
+  },
+  {
+    "date": "20261211-1221",
+    "series": "facts",
+    "topic": "Spicy food burn: capsaicin activates TRPV1 heat sensors, 43°C threshold, fat-soluble so milk helps",
+    "format": "reel",
+    "trial": false,
+    "music": "flash_piano_marimba",
+    "category": "human body",
+    "hook": "Why does spicy food feel hot?",
+    "slides": 3,
+    "variant": "flash",
+    "tags": [],
+    "design": {
+      "palette": 0,
+      "cover_label": "Your senses",
+      "swipe_text": "Watch this",
+      "follow_line": "Your body, explained in seconds"
+    },
+    "media_id": "18080513864752481"
   }
 ]
