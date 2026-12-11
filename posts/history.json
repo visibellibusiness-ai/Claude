@@ -2565,5 +2565,23 @@
       "follow_line": "Daily facts about your own body"
     },
     "media_id": "18124343725951961"
+  },
+  {
+    "date": "20261211-0843",
+    "series": "facts",
+    "topic": "Bone remodeling: skeleton replaced about every 10 years, osteoclasts/osteoblasts, peak bone mass at 30, load builds bone",
+    "format": "reel",
+    "trial": false,
+    "music": "documentary",
+    "category": "human body",
+    "hook": "Your skeleton is replaced about every 10 years",
+    "slides": 4,
+    "variant": "answer",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 4
+    },
+    "media_id": "18185703955430681"
   }
 ]
