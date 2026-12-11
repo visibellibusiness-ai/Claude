@@ -459,6 +459,10 @@
     {
       "date": "20261210-1135",
       "followers": 1
+    },
+    {
+      "date": "20261211-0842",
+      "followers": 1
     }
   ],
   "account_log": [
@@ -2189,6 +2193,43 @@
     },
     {
       "date": "2026-12-10",
+      "reach": {
+        "total": 104,
+        "NON_FOLLOWER": 104
+      },
+      "reach_by_product": {
+        "total": 104,
+        "REEL": 104
+      },
+      "views": {
+        "total": 113,
+        "NON_FOLLOWER": 113
+      },
+      "views_by_product": {
+        "total": 113,
+        "REEL": 113
+      },
+      "accounts_engaged": {
+        "total": 3
+      },
+      "total_interactions": {
+        "total": 4
+      },
+      "likes": {
+        "total": 2
+      },
+      "comments": {
+        "total": 0
+      },
+      "saves": {
+        "total": 0
+      },
+      "shares": {
+        "total": 1
+      }
+    },
+    {
+      "date": "2026-12-11",
       "reach": {
         "total": 0
       },

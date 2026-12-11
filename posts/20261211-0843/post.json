@@ -1,0 +1,107 @@
+{
+  "reasoning": "Mandatory answer-first hook experiment: the cover states the fact with a number ('about every 10 years') in 7 words, and 4 content slides explain it. The topic is the viewer's own body, the core of the topic mix, and has not been covered before. The earlier bone post was about fusion from 300 to 206 bones, not remodeling. Answer Reels lead on skip rate, and two of the best answer Reels used documentary music, so I keep documentary. Palette 4 continues the rotation after palette 3 on the carsick Reel. The follow line is on, logged for the follow-line experiment. The caption ends with a save/share line and an opinion question, a variation on earlier questions. No tag: NIH backs the fact, but I am leaving the array empty to stay safe.",
+  "format": "reel",
+  "music": "documentary",
+  "trial": false,
+  "category": "human body",
+  "topic": "Bone remodeling: skeleton replaced about every 10 years, osteoclasts/osteoblasts, peak bone mass at 30, load builds bone",
+  "hook": "Your skeleton is replaced about every 10 years",
+  "slides": [
+    {
+      "title": "Bone is alive",
+      "body": "Your bones are not dead scaffolding. They are living tissue full of cells, blood vessels and nerves.",
+      "highlight": "",
+      "image_query": "bone tissue microscope",
+      "image_prompt": "Cross-section of a human bone under warm light, showing porous spongy inner structure with tiny red blood channels, macro photography style",
+      "image": "/home/runner/work/Claude/Claude/posts/20261211-0843/img_01.jpg",
+      "credit": "Jbakalovic (CC BY 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Tear down, build up",
+      "body": "Osteoclasts dissolve old bone and osteoblasts lay down new bone. This cycle renews your skeleton about every 10 years.",
+      "highlight": "10 yrs",
+      "image_query": "spongy bone structure",
+      "image_prompt": "Tiny construction cranes rebuilding a white porous bone structure, demolition rubble on one side and fresh bone on the other, clean studio light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261211-0843/img_02.jpg",
+      "credit": "Laboratoires Servier (CC BY-SA 3.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Peak bone by 30",
+      "body": "Until your late 20s you build bone faster than you lose it. Most people reach peak bone mass around age 30.",
+      "highlight": "30",
+      "image_query": "human skeleton model",
+      "image_prompt": "An hourglass filled with white bone powder, top half nearly empty, resting beside a model skeleton leg on a dark wooden table",
+      "image": "/home/runner/work/Claude/Claude/posts/20261211-0843/img_03.jpg",
+      "credit": "Sam Nabi (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Load makes it stronger",
+      "body": "Bones respond to load. Walking, running and lifting push them to build more, while long bed rest makes them lose bone.",
+      "highlight": "",
+      "image_query": "dumbbells running shoes",
+      "image_prompt": "A pair of running shoes and a dumbbell beside a glowing white femur bone on a gym floor, dramatic side lighting",
+      "image": "/home/runner/work/Claude/Claude/posts/20261211-0843/img_04.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for a new body fact every day",
+  "caption": "The skeleton you have today is not the one you had 10 years ago. Bone is living tissue, and special cells keep dissolving old bone and laying down new bone in its place.\n\nYou build bone faster than you lose it until about age 30. After that, walking, running and lifting are some of the best ways to keep it strong.\n\nSend this to someone who skips leg day. Did you think bones were alive or just a frame?\n\n📷 Amongesle (CC BY-SA 3.0) via wikimedia · Jbakalovic (CC BY 4.0) via wikimedia · Laboratoires Servier (CC BY-SA 3.0) via wikimedia · Sam Nabi (CC BY-SA 4.0) via wikimedia",
+  "hashtags": [
+    "bonehealth",
+    "humanbody",
+    "skeleton",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "NIH Osteoporosis and Related Bone Diseases National Resource Center: Bone Health for Life (skeleton replaced about every 10 years, peak bone mass around age 30)",
+    "U.S. Surgeon General, Bone Health and Osteoporosis: A Report of the Surgeon General (2004), chapter on bone remodeling",
+    "Cleveland Clinic: Osteoclasts and osteoblasts / bone remodeling overview",
+    "Mayo Clinic: Bone health tips (weight-bearing exercise)"
+  ],
+  "image_query": "human skeleton bones",
+  "image_prompt": "A white human skeleton hand and forearm bones half made of old cracked bone and half of fresh smooth bone, dark background, soft dramatic light",
+  "design": {
+    "palette": 4,
+    "cover_label": "Your body",
+    "swipe_text": "Watch this",
+    "follow_line": "Daily facts about your own body"
+  },
+  "variant": "answer",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261211-0843/img_cover.jpg",
+  "cover_credit": "Amongesle (CC BY-SA 3.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": true,
+  "cover_ai_generated": false,
+  "caption_plain": "The skeleton you have today is not the one you had 10 years ago. Bone is living tissue, and special cells keep dissolving old bone and laying down new bone in its place.\n\nYou build bone faster than you lose it until about age 30. After that, walking, running and lifting are some of the best ways to keep it strong.\n\nSend this to someone who skips leg day. Did you think bones were alive or just a frame?",
+  "design_used": {
+    "style": "mystery",
+    "palette": 4
+  },
+  "reel_fx": {
+    "motion": "in",
+    "entrances": [
+      "left",
+      "scale",
+      "blur",
+      "rise",
+      "right",
+      "blur"
+    ],
+    "cuts": [
+      "cut",
+      "punch",
+      "cut",
+      "dip",
+      "flash",
+      "punch"
+    ]
+  },
+  "music_used": "documentary"
+}

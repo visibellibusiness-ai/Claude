@@ -1,21 +1,21 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 10/12/2026 alle 11:36 UTC. Follower: 1.
+Aggiornato il 11/12/2026 alle 08:42 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 588, di cui da non follower 587 (100%).
+- Visualizzazioni: 581, di cui da non follower 580 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 10/12/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 11/12/2026 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 10/12/2026 | 104 | 104 | 113 | 113 | 4 | 0 |
 | 09/12/2026 | 60 | 60 | 66 | 66 | 0 | 0 |
 | 08/12/2026 | 134 | 134 | 165 | 165 | 3 | 1 |
 | 07/12/2026 | 24 | 24 | 34 | 34 | 0 | 0 |
 | 06/12/2026 | 18 | 18 | 23 | 23 | 6 | 0 |
 | 05/12/2026 | 156 | 155 | 180 | 179 | 1 | 0 |
-| 04/12/2026 | 103 | 103 | 120 | 120 | 0 | 0 |
 
 La copertura di giorni diversi non si somma: lo stesso account può essere contato più volte.
 
@@ -23,6 +23,8 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 09/12/2026 07:58 | reel | Sugar doesn't make you hyper | 36 | 36 | 0,0% | 0,0% | 0,0% | n/d |  |
+| 09/12/2026 02:57 | reel | What are floaters in your eyes? | 76 | 89 | 1,3% | 1,3% | 0,0% | n/d |  |
 | 08/12/2026 08:36 | reel | Your fingernails grow twice as fast as t | 2 | 6 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 08/12/2026 05:50 | reel | Why is morning breath so bad? | 102 | 131 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 07/12/2026 04:38 | reel | Losing 100 hairs a day is normal | 4 | 4 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
@@ -74,12 +76,14 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 07/12/2026 04:38 | Losing 100 hairs a day is normal | 2.579 | 75 |
 | 08/12/2026 05:50 | Why is morning breath so bad? | 6.119 | 61.2 |
 | 08/12/2026 08:36 | Your fingernails grow twice as fast as t | 25.813 | 0 |
+| 09/12/2026 02:57 | What are floaters in your eyes? | 4.050 | 65.4 |
+| 09/12/2026 07:58 | Sugar doesn't make you hyper | 4.234 | 71.4 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
-| reel | 22 | 1208 | 0,2% | 0,2% |
+| reel | 24 | 1320 | 0,2% | 0,3% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -89,7 +93,7 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 |---|---|---|---|---|
 | answer | 4 | 61.25 | 4576.5 | 65.8 |
 | direct | 4 | 42.0 | 8392.5 | 57.8 |
-| flash | 11 | 58.36363636363637 | 4129.727272727273 | 71.26363636363637 |
-| short | 3 | 51.0 | 8077.0 | 65.76666666666667 |
+| flash | 12 | 59.833333333333336 | 4123.083333333333 | 70.77499999999999 |
+| short | 4 | 47.25 | 7116.25 | 67.17500000000001 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.

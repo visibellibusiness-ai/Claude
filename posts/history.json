@@ -2485,7 +2485,19 @@
       "swipe_text": "Watch this",
       "follow_line": "Daily facts about your own body"
     },
-    "media_id": "18048117038832193"
+    "media_id": "18048117038832193",
+    "metrics": {
+      "reach": 76,
+      "views": 89,
+      "likes": 0,
+      "comments": 0,
+      "shares": 1,
+      "saved": 1,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 4050,
+      "ig_reels_video_view_total_time": 315920,
+      "reels_skip_rate": 65.4
+    }
   },
   {
     "date": "20261209-0758",
@@ -2503,7 +2515,19 @@
       "style": "mystery",
       "palette": 2
     },
-    "media_id": "18118670429135049"
+    "media_id": "18118670429135049",
+    "metrics": {
+      "reach": 36,
+      "views": 36,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4234,
+      "ig_reels_video_view_total_time": 148224,
+      "reels_skip_rate": 71.4
+    }
   },
   {
     "date": "20261210-0709",
