@@ -1,0 +1,56 @@
+{
+ "attivo": false,
+ "adapter": "tournated",
+ "base_url": "https://play.rtapickleballtour.com/tournament/8525",
+ "tournament": "RTA European Finals 2026 - Arlberg Pickleball Championship",
+ "slug": "rta-finals-arlberg-2026",
+ "date": "2026-12-18/2026-12-20",
+ "events": [],
+ "match_stories": [
+  "terzo posto",
+  "finale"
+ ],
+ "phase_stories": [
+  "quarti",
+  "semifinali"
+ ],
+ "notte": {
+  "sfondo": "#00102E",
+  "logo": "live/tornei/assets/rta-arlberg/logo_arlberg.png",
+  "logo_larghezza": 380,
+  "logo_css": "filter: brightness(0) invert(1);",
+  "sottotitolo": "RTA European Finals · St. Anton am Arlberg",
+  "disclaimer": "Event logo and trademarks belong to their owners. Editorial use only.",
+  "categorie": {
+   "APC Women's Singles, 5.0+ OPEN": "Women's Singles",
+   "APC Men's Singles, 5.0+ OPEN": "Men's Singles",
+   "APC Women's Doubles, 5.0+ OPEN": "Women's Doubles",
+   "APC Men's Doubles, 5.0+ OPEN": "Men's Doubles",
+   "APC Mixed Doubles, 5.0+ OPEN": "Mixed Doubles"
+  }
+ },
+ "fonti_identita": {
+  "logo": "https://arlbergpickleball.b-cdn.net/wp-content/uploads/2024/02/logo_arlberg_pickleball_championship_black_500x184px-1.webp (reso bianco)",
+  "colori": "arlberg-pickleball.com, variabili CSS del tema: navy #00102E, magenta #C41F73"
+ },
+ "handles": {
+  "Louis Laville": "@louislaville.pb",
+  "Ben Cawston": "@ben_cawston",
+  "Bakó Bálint": "@bakobalint_pb",
+  "Thaddea Lock": "@thaddea23",
+  "David Illescas Cases": "@david.illescas.cases",
+  "Karina Zustakova": "@k_zustakova",
+  "Caroline Nothnagel": "@car0_racketsports",
+  "Pep Canyadell": "@pepcanyadell",
+  "Jesus Garcia Garre": "@jesusgarciagarre",
+  "Evie Kenna": "@pickleball.evie",
+  "Joshua Bright": "@joshbrightpb",
+  "Katherine Serrano": "@serranokatty"
+ },
+ "cognomi": {
+  "Bakó Bálint": "Bakó",
+  "Rachel Mccrae": "McCrae",
+  "Kristina Anna Jensen": "Kristina Anna Jensen"
+ },
+ "fonte_handles": "archivio giocatori locale: handle_instagram_rta_arlberg_2026.json (solo taggabile true; aggiornato da Database giocatori)"
+}

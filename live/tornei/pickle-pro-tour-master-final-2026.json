@@ -1,0 +1,70 @@
+{
+ "attivo": false,
+ "adapter": "pickleprotour",
+ "base_url": "https://pickleprotour.com/torneo.aspx?id=2342",
+ "tournament": "Pickle Pro Tour 2026 - Madrid Master Final",
+ "slug": "pickle-pro-tour-master-final-2026",
+ "date": "2026-12-12/2026-12-13",
+ "events": [
+  "ABSOLUTA PRO Single MASCULINO",
+  "ABSOLUTA PRO Single FEMENINO",
+  "ABSOLUTA PRO Double MASCULINO",
+  "ABSOLUTA PRO Double FEMENINO",
+  "ABSOLUTA PRO Double MIXTO"
+ ],
+ "match_stories": [
+  "finale"
+ ],
+ "phase_stories": [
+  "quarti",
+  "semifinali"
+ ],
+ "notte": {
+  "sfondo": "#0B0C4C",
+  "logo": "live/tornei/assets/pickle-pro-tour/logo_pickle_pro_tour.png",
+  "logo_larghezza": 360,
+  "logo_css": "filter: brightness(0) invert(1);",
+  "sottotitolo": "Pickle Pro Tour · Master Final · Madrid",
+  "disclaimer": "Event logo and trademarks belong to their owners. Editorial use only.",
+  "categorie": {
+   "ABSOLUTA PRO Single MASCULINO": "Men's Singles",
+   "ABSOLUTA PRO Single FEMENINO": "Women's Singles",
+   "ABSOLUTA PRO Double MASCULINO": "Men's Doubles",
+   "ABSOLUTA PRO Double FEMENINO": "Women's Doubles",
+   "ABSOLUTA PRO Double MIXTO": "Mixed Doubles",
+   "+50 PRO Single MASCULINO": "Men's Singles 50+",
+   "+50 PRO Single FEMENINO": "Women's Singles 50+",
+   "+50 PRO Double MASCULINO": "Men's Doubles 50+",
+   "+50 PRO Double FEMENINO": "Women's Doubles 50+",
+   "+50 PRO Double MIXTO": "Mixed Doubles 50+"
+  }
+ },
+ "fonti_identita": {
+  "logo": "https://pickleprotour.com/img/LOGOTIPO-PICKLEPROTOUR.png (logo ufficiale, reso bianco con filtro CSS)",
+  "colori": "pickleprotour.com/css/styles.css: --color-navy #0b0c4c, --color-blue #236af8"
+ },
+ "fonti_dati": "pickleprotour.com: torneo.aspx?id=2342 (date 12-13/12/2026), torneo_panel.ashx?panel=cuadros&id=2342, torneoCuadro.aspx?id=22451-22460; articolo PickleballSpot 18502",
+ "cognomi": {
+  "Jorge Rodriguez": "Rodríguez",
+  "Candela Perez": "Pérez",
+  "Silvia Gutierrez": "Gutiérrez",
+  "IMMA TOMAS": "Tomas",
+  "Rafael Pazos Garcia": "Pazos",
+  "Carlos Alberto Perez": "Pérez"
+ },
+ "handles": {
+  "Bálint Gergo Bakó": "@bakobalint_pb",
+  "Héctor Sánchez": "@hectorsanchez.pb",
+  "Álvaro Dóyega": "@adoyega93",
+  "Alberto Horcajuelo": "@albertohorcajuelo",
+  "Paula Levitskiy": "@paulita_pickleball",
+  "Paula Clemente": "@pauclemente01",
+  "Pep Canyadell": "@pepcanyadell",
+  "David Illescas": "@david.illescas.cases",
+  "Jesus García": "@jesusgarciagarre",
+  "Alicia Roca": "@alirock__",
+  "Giovanna Mandon": "@giovannamandon",
+  "Antonella Sonda": "@antosonda"
+ },
+ "fonte_handles": "archivio giocatori locale: handle_instagram_pickle-pro-tour-master-final-2026.json; solo taggabile true E certezza alta; chiave = nome_tabellone (regola regia 11/12)"
+}
