@@ -99,16 +99,16 @@ def page(cfg: dict, chip: str, title: str, foot: str, cards: list[str]) -> str:
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Figtree:wght@500;700&display=swap" rel="stylesheet">
 <style>body{{margin:0}}</style></head><body>
 <div style="width: 1080px; height: 1920px; position: relative; overflow: hidden; background: {n.get('sfondo', '#000000')}; color: #FFFFFF">
-  <img src="{foto}" alt="" style="position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; object-position: {n.get('foto_posizione', 'center')}; opacity: 0.35">
-  <img src="{logo}" alt="" style="position: absolute; left: 96px; top: 270px; width: {n.get('logo_larghezza', 300)}px; {n.get('logo_css', '')}">
-  <div style="position: absolute; left: 96px; top: 560px; height: 56px; padding: 0 28px; display: flex; align-items: center; background: #FFFF00; color: #000000; border-radius: 28px; font-family: 'Figtree', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 1px; text-transform: uppercase">{html.escape(chip)}</div>
-  <div class="tt" style="position: absolute; left: 92px; top: 640px; width: 900px; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 128px; line-height: 1; letter-spacing: -2px; white-space: nowrap">{html.escape(title)}</div>
-  <div style="position: absolute; left: 96px; top: 806px; font-family: 'Figtree', sans-serif; font-weight: 500; font-size: 40px; line-height: 1.3; color: #D9D9D9">{html.escape(n['sottotitolo'])}</div>
-  <div style="position: absolute; left: 96px; top: 900px; width: 888px; display: flex; flex-direction: column; gap: 40px">{''.join(cards)}</div>
-  <div style="position: absolute; left: 96px; top: 1502px; width: 888px; height: 2px; background: #262626"></div>
+  <img src="{foto}" alt="" style="position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; object-position: {n.get('foto_posizione', 'center')}; opacity: {n.get('foto_opacita', 0.35)}; transform: scale({n.get('foto_zoom', 1)}); transform-origin: {n.get('foto_origine_zoom', 'center bottom')}">
+  <img src="{logo}" alt="" style="position: absolute; left: 96px; top: 254px; width: {n.get('logo_larghezza', 300)}px; {n.get('logo_css', '')}">
+  <div style="position: absolute; left: 96px; top: 544px; height: 56px; padding: 0 28px; display: flex; align-items: center; background: #FFFF00; color: #000000; border-radius: 28px; font-family: 'Figtree', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 1px; text-transform: uppercase">{html.escape(chip)}</div>
+  <div class="tt" style="position: absolute; left: 92px; top: 624px; width: 900px; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 128px; line-height: 1; letter-spacing: -2px; white-space: nowrap">{html.escape(title)}</div>
+  <div style="position: absolute; left: 96px; top: 790px; font-family: 'Figtree', sans-serif; font-weight: 500; font-size: 40px; line-height: 1.3; color: #D9D9D9">{html.escape(n['sottotitolo'])}</div>
+  <div style="position: absolute; left: 96px; top: 884px; width: 888px; display: flex; flex-direction: column; gap: 40px">{''.join(cards)}</div>
+  <div style="position: absolute; left: 96px; top: 1482px; width: 888px; height: 2px; background: #262626"></div>
   <div style="position: absolute; left: 96px; top: 1525px; width: 888px; font-family: 'Figtree', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 3px; text-transform: uppercase; line-height: 1; white-space: nowrap"><span class="ft">{html.escape(foot)}</span></div>
-  <div style="position: absolute; left: 96px; top: 1683px; width: 888px; font-family: 'Figtree', sans-serif; font-weight: 500; font-size: 26px; line-height: 1; color: #FFFFFF; white-space: nowrap">{html.escape(n['disclaimer'])}</div>
-  <img class="lsc" src="{livescore}" style="position: absolute; left: 85px; top: 1575px; width: 580px">
+  <div style="position: absolute; left: 96px; top: 1707px; width: 888px; font-family: 'Figtree', sans-serif; font-weight: 500; font-size: 26px; line-height: 1; color: #FFFFFF; white-space: nowrap">{html.escape(n['disclaimer'])}</div>
+  <img class="lsc" src="{livescore}" style="position: absolute; left: 85px; top: 1587px; width: 580px">
 </div>
 <script>
 // caso limite dei nomi: si scende fino a 40 px su una riga; se non basta, a capo dopo " / "
@@ -122,6 +122,8 @@ document.fonts.ready.then(() => {{
     if (el.innerHTML.includes(' / ')) {{ el.innerHTML = el.innerHTML.replace(' / ', ' /<br>'); el.style.whiteSpace = 'normal'; fit(el, 44, 34); }}
   }});
   document.querySelectorAll('.tt').forEach(el => fit(el, 128, 96));
+  // spazi del blocco in basso a passo regolare di 44 px (linea, piede, logo, disclaimer), Andrea 11/12/2026
+  // «add more vertical space within the bottom elements»; blocco contenuti alzato di 16 px.
   // piede su UNA riga sopra il logo LiveScore (580 px, in basso a sinistra, sopra il disclaimer):
   // correzione di Andrea 11/12/2026 «place the logo on bottom left (above the discalimer) and use one row only text
   // for details text», sostituisce le due righe. Se il piede supera 888 px si stringe la spaziatura, mai il corpo (34 px).

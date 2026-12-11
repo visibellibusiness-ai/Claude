@@ -1,5 +1,5 @@
 {
- "attivo": false,
+ "attivo": true,
  "adapter": "pickleprotour",
  "base_url": "https://pickleprotour.com/torneo.aspx?id=2342",
  "tournament": "Pickle Pro Tour 2026 - Madrid Master Final",
@@ -25,7 +25,7 @@
   "logo_larghezza": 360,
   "logo_css": "filter: brightness(0) invert(1);",
   "sottotitolo": "Pickle Pro Tour · Master Final · Madrid",
-  "disclaimer": "Event logo and trademarks belong to their owners. Editorial use only.",
+  "disclaimer": "Photo: Pickle Pro Tour. Logos © their owners. Editorial use only.",
   "categorie": {
    "ABSOLUTA PRO Single MASCULINO": "Men's Singles",
    "ABSOLUTA PRO Single FEMENINO": "Women's Singles",
@@ -37,7 +37,12 @@
    "+50 PRO Double MASCULINO": "Men's Doubles 50+",
    "+50 PRO Double FEMENINO": "Women's Doubles 50+",
    "+50 PRO Double MIXTO": "Mixed Doubles 50+"
-  }
+  },
+  "foto": "live/tornei/assets/pickle-pro-tour/foto_madrid_open_2026.jpg",
+  "foto_posizione": "center",
+  "foto_opacita": 0.3,
+  "foto_zoom": 1.18,
+  "foto_origine_zoom": "center bottom"
  },
  "fonti_identita": {
   "logo": "https://pickleprotour.com/img/LOGOTIPO-PICKLEPROTOUR.png (logo ufficiale, reso bianco con filtro CSS)",
