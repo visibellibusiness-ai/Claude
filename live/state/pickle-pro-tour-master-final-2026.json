@@ -1,22 +1,5 @@
 {
- "queue": [
-  {
-   "tipo": "story",
-   "file": "posts/live/pickle-pro-tour-master-final-2026/women-s-singles-quarti-1.png"
-  },
-  {
-   "tipo": "story",
-   "file": "posts/live/pickle-pro-tour-master-final-2026/women-s-singles-quarti-2.png"
-  },
-  {
-   "tipo": "story",
-   "file": "posts/live/pickle-pro-tour-master-final-2026/men-s-singles-quarti-1.png"
-  },
-  {
-   "tipo": "story",
-   "file": "posts/live/pickle-pro-tour-master-final-2026/men-s-singles-quarti-2.png"
-  }
- ],
+ "queue": [],
  "published_phases": [
   "men-s-singles-quarti-1",
   "men-s-singles-quarti-2",
