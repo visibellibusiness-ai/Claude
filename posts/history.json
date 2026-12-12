@@ -2615,5 +2615,23 @@
       "follow_line": "Your body, explained in seconds"
     },
     "media_id": "18080513864752481"
+  },
+  {
+    "date": "20261212-0859",
+    "series": "facts",
+    "topic": "Bruise color changes: hemoglobin to biliverdin to bilirubin, fading time, color can't date a bruise",
+    "format": "reel",
+    "trial": false,
+    "music": "mystery",
+    "category": "human body",
+    "hook": "Bruises turn green as they heal",
+    "slides": 4,
+    "variant": "direct",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 1
+    },
+    "media_id": "18144674554625618"
   }
 ]
