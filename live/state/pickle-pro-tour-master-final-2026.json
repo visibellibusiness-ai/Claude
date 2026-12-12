@@ -1,0 +1,16 @@
+{
+ "queue": [
+  {
+   "tipo": "story",
+   "file": "posts/live/pickle-pro-tour-master-final-2026/women-s-singles-quarti-1.png"
+  },
+  {
+   "tipo": "story",
+   "file": "posts/live/pickle-pro-tour-master-final-2026/women-s-singles-quarti-2.png"
+  }
+ ],
+ "published_phases": [
+  "women-s-singles-quarti-1",
+  "women-s-singles-quarti-2"
+ ]
+}
