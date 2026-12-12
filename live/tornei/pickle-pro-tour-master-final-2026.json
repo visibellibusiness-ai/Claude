@@ -15,9 +15,7 @@
  "match_stories": [
   "finale"
  ],
- "phase_stories": [
-  "quarti",
-  "semifinali"
+ "phase_stories": ["quarti","semifinali"
  ],
  "notte": {
   "sfondo": "#0B0C4C",

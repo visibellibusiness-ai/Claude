@@ -146,7 +146,11 @@ def stories(cfg: dict, snap) -> dict[str, str]:
             rows = [m for m in ms if m.phase == phase and m.finished and not m.tbd]
             chunks = [rows[i:i + 2] for i in range(0, len(rows), 2)]
             for i, ch in enumerate(chunks, 1):
-                foot = f"{PHASE_FOOT.get(phase, phase)} · Live results" + (f" · {i} of {len(chunks)}" if len(chunks) > 1 else "")
+                # conta le partite, non le Story: "1-2 of 4" (Andrea, 12/12/2026)
+                da = 2 * (i - 1) + 1
+                a = da + len(ch) - 1
+                quali = f"{da}-{a}" if a > da else f"{da}"
+                foot = f"{PHASE_FOOT.get(phase, phase)} · Live results" + (f" · {quali} of {len(rows)}" if len(chunks) > 1 else "")
                 out[f"{ev}-{phase.replace(' ', '_')}-{i}"] = page(
                     cfg, chip, PHASE_TITLE.get(phase, phase), foot, [card(m, known, overrides) for m in ch])
         for phase in cfg.get("match_stories", []):
