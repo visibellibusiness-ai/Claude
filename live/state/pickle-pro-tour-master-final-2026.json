@@ -1,8 +1,14 @@
 {
- "queue": [],
+ "queue": [
+  {
+   "tipo": "story",
+   "file": "posts/live/pickle-pro-tour-master-final-2026/men-s-singles-semifinali-1.png"
+  }
+ ],
  "published_phases": [
   "men-s-singles-quarti-1",
   "men-s-singles-quarti-2",
+  "men-s-singles-semifinali-1",
   "women-s-singles-quarti-1",
   "women-s-singles-quarti-2",
   "women-s-singles-semifinali-1"
