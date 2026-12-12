@@ -1,14 +1,5 @@
 {
- "queue": [
-  {
-   "tipo": "story",
-   "file": "posts/live/pickle-pro-tour-master-final-2026/women-s-doubles-quarti-1.png"
-  },
-  {
-   "tipo": "story",
-   "file": "posts/live/pickle-pro-tour-master-final-2026/women-s-doubles-quarti-2.png"
-  }
- ],
+ "queue": [],
  "published_phases": [
   "men-s-doubles-quarti-1",
   "men-s-doubles-quarti-2",
