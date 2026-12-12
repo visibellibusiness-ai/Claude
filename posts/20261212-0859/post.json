@@ -1,0 +1,105 @@
+{
+  "reasoning": "Body topics remain the core, since they are the only ones reaching about 100 people. Bruise colors are new, universal and visual. The mandatory direct-open experiment requires the hook to double as slide 1's title, so it is kept to 31 characters to fit the title box and states a complete, surprising fact with no question. The structure follows an answer-style story: the hook names the green phase, then the slides show the color timeline and end on a counterintuitive twist (color cannot date a bruise). Documentary music matches the best-watched answer Reels. Palette 1 rotates from the last post (palette 0). Every claim is backed by Mayo Clinic or Cleveland Clinic and peer-reviewed reviews. No tags, because no single institution is the source of the main fact.",
+  "format": "reel",
+  "music": "mystery",
+  "trial": false,
+  "category": "human body",
+  "topic": "Bruise color changes: hemoglobin to biliverdin to bilirubin, fading time, color can't date a bruise",
+  "hook": "Bruises turn green as they heal",
+  "slides": [
+    {
+      "title": "Bruises turn green as they heal",
+      "body": "That green is biliverdin, made when your body breaks down the trapped blood under your skin.",
+      "highlight": "",
+      "image_query": "bruise healing skin",
+      "image_prompt": "Close-up of a soft watercolor stain fading from deep purple to green to pale yellow on cream paper, gentle light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261212-0859/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "It starts purple-blue",
+      "body": "Blood leaks from tiny broken vessels. As its hemoglobin loses oxygen, the patch looks red, then purple-blue.",
+      "highlight": "",
+      "image_query": "red blood cells",
+      "image_prompt": "Microscopic view of red blood cells drifting out of a torn capillary into soft tissue, deep red and violet tones",
+      "image": "/home/runner/work/Claude/Claude/posts/20261212-0859/img_02.jpg",
+      "credit": "Arek Socha (CC0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Then yellow, then gone",
+      "body": "Biliverdin becomes yellow bilirubin, which your body clears away. Most bruises fade in about two weeks.",
+      "highlight": "2 wks",
+      "image_query": "",
+      "image_prompt": "Row of five glass vials holding liquids that shift from purple to blue to green to yellow to clear, on a white lab bench",
+      "image": "/home/runner/work/Claude/Claude/posts/20261212-0859/img_03.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Color can't date it",
+      "body": "Studies show even doctors can't reliably tell a bruise's age from its color. Every bruise heals at its own speed.",
+      "highlight": "",
+      "image_query": "",
+      "image_prompt": "Hourglass with sand fading through purple, green and yellow shades, standing beside a magnifying glass on a wooden desk",
+      "image": "/home/runner/work/Claude/Claude/posts/20261212-0859/img_04.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for a new body fact daily",
+  "caption": "That green tint on an old bruise isn't a sign that something is wrong. It's biliverdin, a pigment your body makes as it breaks down the blood trapped under your skin, before turning it into yellow bilirubin and clearing it.\n\nThe twist: research shows you can't reliably tell how old a bruise is from its color, even if you're a doctor.\n\nWhat's the strangest color a bruise of yours has turned? Send this to the friend who always bruises without knowing why.\n\n📷 Xenochria (CC BY-SA 4.0) via wikimedia · Arek Socha (CC0) via wikimedia",
+  "hashtags": [
+    "bruises",
+    "humanbody",
+    "healthfacts",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Mayo Clinic: Bruise first aid and easy bruising (mayoclinic.org)",
+    "Cleveland Clinic: Bruises (Contusions), causes and color stages (my.clevelandclinic.org)",
+    "Maguire S et al. Can you age bruises accurately in children? A systematic review. Archives of Disease in Childhood, 2005",
+    "Langlois NEI. The science behind the quest to determine the age of bruises: a review. Forensic Science, Medicine and Pathology, 2007"
+  ],
+  "image_query": "bruise on arm",
+  "image_prompt": "Abstract watercolor bloom on cream paper shifting from deep purple at the center to green and soft yellow at the edges",
+  "design": {
+    "palette": 1,
+    "cover_label": "Your body",
+    "swipe_text": "Watch this",
+    "follow_line": "Weird body facts, every single day"
+  },
+  "variant": "direct",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261212-0859/img_cover.jpg",
+  "cover_credit": "Xenochria (CC BY-SA 4.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": true,
+  "cover_ai_generated": false,
+  "caption_plain": "That green tint on an old bruise isn't a sign that something is wrong. It's biliverdin, a pigment your body makes as it breaks down the blood trapped under your skin, before turning it into yellow bilirubin and clearing it.\n\nThe twist: research shows you can't reliably tell how old a bruise is from its color, even if you're a doctor.\n\nWhat's the strangest color a bruise of yours has turned? Send this to the friend who always bruises without knowing why.",
+  "design_used": {
+    "style": "mystery",
+    "palette": 1
+  },
+  "reel_fx": {
+    "motion": "pan_r",
+    "entrances": [
+      "blur",
+      "right",
+      "scale",
+      "rise",
+      "right"
+    ],
+    "cuts": [
+      "cut",
+      "punch",
+      "flash",
+      "glitch",
+      "dip"
+    ]
+  },
+  "music_used": "mystery"
+}

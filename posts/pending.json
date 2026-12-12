@@ -1,0 +1,35 @@
+{
+  "date": "20261212-0859",
+  "series": "facts",
+  "format": "reel",
+  "trial": false,
+  "music": "mystery",
+  "theme_index": 90,
+  "topic": "Bruise color changes: hemoglobin to biliverdin to bilirubin, fading time, color can't date a bruise",
+  "category": "human body",
+  "hook": "Bruises turn green as they heal",
+  "slides": 4,
+  "variant": "direct",
+  "tags": [],
+  "tag_reason": "",
+  "design": {
+    "style": "mystery",
+    "palette": 1
+  },
+  "images": [
+    "posts/20261212-0859/cover.jpg"
+  ],
+  "story": "posts/20261212-0859/story.jpg",
+  "ai": true,
+  "story_ai": false,
+  "caption": "That green tint on an old bruise isn't a sign that something is wrong. It's biliverdin, a pigment your body makes as it breaks down the blood trapped under your skin, before turning it into yellow bilirubin and clearing it.\n\nThe twist: research shows you can't reliably tell how old a bruise is from its color, even if you're a doctor.\n\nWhat's the strangest color a bruise of yours has turned? Send this to the friend who always bruises without knowing why.\n\n📷 Xenochria (CC BY-SA 4.0) via wikimedia · Arek Socha (CC0) via wikimedia\n\n#bruises #humanbody #healthfacts #sciencefacts #didyouknow",
+  "carousel_caption": "That green tint on an old bruise isn't a sign that something is wrong. It's biliverdin, a pigment your body makes as it breaks down the blood trapped under your skin, before turning it into yellow bilirubin and clearing it.\n\nThe twist: research shows you can't reliably tell how old a bruise is from its color, even if you're a doctor.\n\nWhat's the strangest color a bruise of yours has turned? Send this to the friend who always bruises without knowing why.\n\nCover: Bruises turn green as they heal\n📷 Xenochria (CC BY-SA 4.0) via wikimedia\n\n1/4 Bruises turn green as they heal\nThat green is biliverdin, made when your body breaks down the trapped blood under your skin.\n🎨 AI-generated image\n\n2/4 It starts purple-blue\nBlood leaks from tiny broken vessels. As its hemoglobin loses oxygen, the patch looks red, then purple-blue.\n📷 Arek Socha (CC0) via wikimedia\n\n3/4 Then yellow, then gone (2 wks)\nBiliverdin becomes yellow bilirubin, which your body clears away. Most bruises fade in about two weeks.\n🎨 AI-generated image\n\n4/4 Color can't date it\nStudies show even doctors can't reliably tell a bruise's age from its color. Every bruise heals at its own speed.\n🎨 AI-generated image\n\n#bruises #humanbody #healthfacts #sciencefacts #didyouknow",
+  "slide_captions": [
+    "Bruises turn green as they heal\n📷 Xenochria (CC BY-SA 4.0) via wikimedia",
+    "1/4 Bruises turn green as they heal\nThat green is biliverdin, made when your body breaks down the trapped blood under your skin.\n🎨 AI-generated image",
+    "2/4 It starts purple-blue\nBlood leaks from tiny broken vessels. As its hemoglobin loses oxygen, the patch looks red, then purple-blue.\n📷 Arek Socha (CC0) via wikimedia",
+    "3/4 Then yellow, then gone (2 wks)\nBiliverdin becomes yellow bilirubin, which your body clears away. Most bruises fade in about two weeks.\n🎨 AI-generated image",
+    "4/4 Color can't date it\nStudies show even doctors can't reliably tell a bruise's age from its color. Every bruise heals at its own speed.\n🎨 AI-generated image",
+    "Follow for a new body fact daily"
+  ]
+}
