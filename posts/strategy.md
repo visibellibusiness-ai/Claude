@@ -1,71 +1,67 @@
-# Strategy: "You Did Not Know" (v6, 6 Dec 2026)
+# Strategy: "You Did Not Know" (v7, 13 Dec 2026)
 
 ## Data status
-- **Followers:** 1. The count dipped to 0 on 28–29 Nov. Non-followers make up about 100% of daily reach, so there is no follower growth yet.
-- **Not judged:** tongue (answer), dizzy (flash) and ears (direct) have no data. Eyelid (flash) is about 49h old and is included.
-- **27 Nov account data is unreliable:** reach shows 277 but non-follower reach shows 284.
+- **Followers:** 1, flat since 29 Nov. Follows from posts: 0. Non-followers make up about 100% of reach, so there is still no growth.
+- **Not judged (no data):** skeleton, spicy, bruises.
+- **Under 10 reach, no conclusion possible:** hairs (4), nails (2), ears pop (5), nose (8).
 
 ## What is working
-- **Reach ceiling holds:** the best Reels reached 97–106, and none has exceeded 109. *Hypothesis:* each post gets a test pool of about 100 accounts, and none has broken out.
+- **Reach ceiling holds.** Top Reels reach 94–106, and none has exceeded 109. Reach is bimodal: Reels land near 100 or under 40. *Hypothesis:* each Reel gets a test pool of about 100 accounts.
 - **Skip rate (Reels with reach ≥10):**
 
 | Variant | n | Skip median (range) | Watch median |
 |---|---|---|---|
-| Answer | 6 | 65.2 (52.4–73) | 4631 |
-| Short | 6 | 68.4 (48.8–83) | 3636 |
-| Direct | 7 | 77.1 (33.3–94.4) | 3395 |
-| Flash | 5 | 79.8 (64.1–89.3) | 2845* |
+| Answer | 7 | 66.7 (52.4–73) | 3984 |
+| Short | 8 | 70.7 (48.8–83) | 3636 |
+| Flash | 11 | 71.4 (61.2–89.3) | 4050* |
+| Direct | 8 | 77.4 (33.3–94.4) | 3074 |
 
 \*Flash runs 13s, so its watch time is not comparable.
 
-- **Answer leads for the third review running.** Its two newest Reels skipped 52.4 and 63.6 and had the highest watch times (5278 and 7104).
-- **Flash is behind on skip rate:**
-  - Same-period comparison (27 Nov–3 Dec, n=5 each): flash 79.8 vs slide Reels 64.9.
-  - Flash's first two skipped about 64. The last three skipped 79.8–89.3.
-  - Flash has not improved skip rate.
+- **Answer still leads,** but its newest Reel (tongue) skipped 72.2.
+- **Flash has caught up:**
+  - Last 4 flash Reels: median 66.1 (61.2, 65.4, 66.7, 81.3).
+  - Same period from 4 Dec: flash 69.1 (n=6) vs slide Reels 75.0 (n=4).
+  - Flash is no longer behind. Do not retire it.
+- **First shares since 1 Nov, all on flash:** ear ring 14.3% (reach 21), floaters 1.3%, carsick 0.9%. Counts are tiny, so treat this as a signal only.
 
 ## What is not
-- **Engagement:**
-  - Shares: 0% since 1 Nov.
-  - Saves: only fingers and pupils, at 1.0% each.
-  - Likes: 0–2%.
-- **Follow line:**
-  - The 5 flash Reels carrying it reached about 460 accounts and produced 0 follows.
-  - It appears only on flash, so the result is confounded with format and supports no conclusion.
-- **Execution gaps repeated:**
-  - Direct was posted 3 times during the pause.
-  - No 5-slide control and no carousel.
-  - No non-body topic since 22 Nov.
-  - Posting times drifted between 04:33 and 23:22.
-- **Too small to judge:** ears, nose and stomach reached under 10.
+- **Saves and likes:** saves at 0–1.3%, likes at 0–3.3%.
+- **Follow line:** flash Reels carrying it reached about 820 accounts with 0 follows. It is still confounded with format.
+- **Carousels:** 2 of 2 reached 0. *Hypothesis:* feed posts get almost no non-follower distribution while the page has 1 follower.
+- **v6 plan not executed:**
+  - Both experiments were skipped: flash hooks stayed questions, and no answer Reel carried a follow line.
+  - Direct was posted twice.
+  - No 5-slide control was posted.
+  - Only 1 non-body Reel, posted as short.
+  - Posting times drifted between 02:57 and 12:21.
 
 ## Direction
 - **Formats:**
-  - Reels only, plus 1 body carousel this week.
+  - Reels only. Pause carousels.
   - Use trial reels if available, and log them.
-- **Split per 6 Reels:** 3 answer, 1 short, 1 flash, 1 5-slide control. Drop direct.
-- **Cadence:** 2 a day at fixed slots (about 00:15 and 18:30). No gaps and no drift.
+- **Split per 6 Reels:** 3 flash (alternating), 2 answer, 1 slot alternating between short and the 5-slide control.
+  - Direct stays retired (worst median, 77.4).
+- **Cadence:** 2 a day at fixed slots, about 00:15 and 18:30.
 - **Topics:**
-  - Keep body and brain as the core.
-  - Make 1 in 4 Reels animals, space or oceans, always as answer variant.
-  - Earlier non-body Reels used mixed variants, so topic was confounded with variant.
+  - Body and brain remain the core.
+  - Make 1 in 4 Reels animals, space or oceans, always as answer.
 - **Hooks:**
-  - State the surprising fact with a number or a contradiction, e.g. "likely below 37°C" or "pupils grow when you think hard".
+  - Use a number or a contradiction, e.g. "likely below 37°C".
   - No lists.
-  - All flash hooks were "Why…?" questions. That is a possible weakness, not yet tested.
-- **Colors and music:** no pattern found, so keep rotating. flash_piano_marimba has only 1 Reel, which is too few to judge.
-- **Captions:**
-  - Keep the structure: fact, detail, save/share prompt, source.
-  - Add the follow line per the experiment below.
+- **Music and colors:** no pattern found, so keep rotating.
+  - flash_piano_marimba: median skip 71.4 (n=7).
+  - Other flash music: 72.1 (n=4).
+- **Captions:** keep the structure: fact, detail, save/share prompt, source.
 
 ## Experiments (judge at 48h+, reach ≥10 only)
-1. **Flash hook:**
-   - The next 3 flash Reels open with a stated fact instead of a question.
-   - Compare their skip rate with the 5 question-flash Reels (median 79.8) and with answer Reels posted in the same period.
-   - If their median skip stays above 75, retire flash.
-2. **Follow line:**
-   - Alternate follow line on/off across answer Reels and log it.
-   - Compare follows/reach and profile visits/reach for Reels with and without it.
+1. **Stated-fact flash hook (mandatory, carried over):**
+   - The next 3 flash Reels open with a statement, not "Why/What…?".
+   - Compare with question-flash (median 71.4, n=11) and with slide Reels from the same period.
+   - Keep whichever hook form has the lower median.
+2. **Follow line on answer Reels (carried over):**
+   - Alternate on/off across answer Reels and log it.
+   - Compare follows/reach and profile visits/reach.
 
 ## Next review
 When 3 stated-fact flash Reels reach ≥10, or followers reach 5.

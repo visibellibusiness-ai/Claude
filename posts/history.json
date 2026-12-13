@@ -2576,7 +2576,19 @@
       "swipe_text": "Watch",
       "follow_line": "Daily facts about your own body"
     },
-    "media_id": "18124343725951961"
+    "media_id": "18124343725951961",
+    "metrics": {
+      "reach": 106,
+      "views": 115,
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "saved": 0,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 3265,
+      "ig_reels_video_view_total_time": 346100,
+      "reels_skip_rate": 66.7
+    }
   },
   {
     "date": "20261211-0843",

@@ -1,21 +1,20 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 12/12/2026 alle 08:58 UTC. Follower: 1.
+Aggiornato il 13/12/2026 alle 07:06 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 419, di cui da non follower 418 (100%).
+- Visualizzazioni: 401, di cui da non follower 400 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 12/12/2026 | 1 | 1 | 1 | 1 | 0 | 0 |
+| 12/12/2026 | 6 | 6 | 6 | 6 | 0 | 0 |
 | 11/12/2026 | 12 | 11 | 16 | 15 | 1 | 0 |
 | 10/12/2026 | 105 | 105 | 114 | 114 | 3 | 0 |
 | 09/12/2026 | 60 | 60 | 66 | 66 | 0 | 0 |
 | 08/12/2026 | 134 | 134 | 165 | 165 | 3 | 1 |
 | 07/12/2026 | 24 | 24 | 34 | 34 | 0 | 0 |
-| 06/12/2026 | 18 | 18 | 23 | 23 | 6 | 0 |
 
 La copertura di giorni diversi non si somma: lo stesso account può essere contato più volte.
 
@@ -23,6 +22,7 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 10/12/2026 11:36 | reel | Why do you get carsick? | 106 | 115 | 0,0% | 0,9% | 1,9% | n/d |  |
 | 10/12/2026 07:09 | carousel | Lactic acid isn't why your muscles ache | 0 | 0 | n/d | n/d | n/d | n/d | copertura sotto 10 |
 | 09/12/2026 07:58 | reel | Sugar doesn't make you hyper | 36 | 36 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 09/12/2026 02:57 | reel | What are floaters in your eyes? | 76 | 89 | 1,3% | 1,3% | 0,0% | n/d |  |
@@ -43,8 +43,6 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 | 01/12/2026 07:57 | reel | Your normal temperature is likely below  | 106 | 113 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 30/11/2026 04:33 | reel | Why does your foot fall asleep? | 56 | 64 | 0,0% | 0,0% | 0,0% | n/d |  |
 | 29/11/2026 23:22 | reel | You can't breathe and swallow at once | 56 | 64 | 0,0% | 0,0% | 0,0% | n/d |  |
-| 29/11/2026 03:58 | reel | Why your knuckles pop when you crack the | 100 | 105 | 0,0% | 0,0% | 2,0% | n/d |  |
-| 28/11/2026 22:59 | reel | You are paralyzed every night | 61 | 64 | 0,0% | 0,0% | 1,6% | n/d |  |
 
 ### Reel
 
@@ -52,8 +50,6 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 
 | Data | Titolo | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|
-| 28/11/2026 22:59 | You are paralyzed every night | 3.395 | 71.7 |
-| 29/11/2026 03:58 | Why your knuckles pop when you crack the | 2.845 | 79.8 |
 | 29/11/2026 23:22 | You can't breathe and swallow at once | 5.817 | 64.9 |
 | 30/11/2026 04:33 | Why does your foot fall asleep? | 2.750 | 89.3 |
 | 01/12/2026 07:57 | Your normal temperature is likely below  | 7.104 | 63.6 |
@@ -73,13 +69,14 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 08/12/2026 08:36 | Your fingernails grow twice as fast as t | 25.813 | 0 |
 | 09/12/2026 02:57 | What are floaters in your eyes? | 4.050 | 65.4 |
 | 09/12/2026 07:58 | Sugar doesn't make you hyper | 4.234 | 71.4 |
+| 10/12/2026 11:36 | Why do you get carsick? | 3.265 | 66.7 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 21 | 1014 | 0,1% | 0,4% |
+| reel | 20 | 959 | 0,1% | 0,5% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -88,8 +85,8 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
 | answer | 3 | 46.666666666666664 | 4342.666666666667 | 70.26666666666667 |
-| direct | 4 | 42.0 | 8392.5 | 57.8 |
-| flash | 10 | 51.7 | 4102.9 | 72.09 |
+| direct | 3 | 35.666666666666664 | 10058.333333333334 | 53.166666666666664 |
+| flash | 10 | 52.3 | 4144.9 | 70.78 |
 | short | 4 | 47.25 | 7116.25 | 67.17500000000001 |
 
 Un tasso con una copertura sotto 10 account non permette conclusioni: è una soglia di prudenza nostra, non un numero di Instagram.

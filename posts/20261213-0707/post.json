@@ -1,0 +1,91 @@
+{
+  "reasoning": "This post follows the mandatory flash answer experiment, so it is a 13-second question/answer/detail loop and is not a trial. Flash has caught up with the answer Reels: the last 4 flash Reels have a median skip rate of 66.1, and they brought the only shares since 1 Nov. Gray hair is a body topic nearly every viewer aged 18-45 has wondered about, so it keeps the viewer in the sentence. It has not been covered yet. The core facts are well documented by the AAD, Cleveland Clinic and MedlinePlus: melanocytes in the follicles decline with age, and genes mostly set the timing. The plucking tip is a practical myth-buster that may drive shares. I avoided the stress-graying claim because it rests mainly on a single mouse study. Palette 2 continues the rotation after 0 and 1, and the music is lofi.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "human body",
+  "topic": "Why hair turns gray: melanocytes decline, gray as mix of white and colored hairs, genetic timing, plucking myth",
+  "hook": "Why does your hair turn gray?",
+  "slides": [
+    {
+      "title": "Color comes from melanin",
+      "body": "Pigment cells called melanocytes sit in each hair follicle and add melanin to your hair as it grows.",
+      "highlight": "",
+      "image_query": "gray hair closeup",
+      "image_prompt": "Macro view of a single hair strand fading from dark brown at one end to silver white at the other, on a soft neutral background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261213-0707/img_01.jpg",
+      "credit": "Nithi Anand from Paris, France (CC BY 2.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Fewer pigment cells",
+      "body": "With age, follicles make less pigment. New hairs grow in lighter, then white. Mixed with dark ones, they look gray.",
+      "highlight": "",
+      "image_query": "salt and pepper hair",
+      "image_prompt": "Bundle of dark and silver hair strands interwoven like threads on a wooden table, soft daylight, macro detail",
+      "image": "/home/runner/work/Claude/Claude/posts/20261213-0707/img_02.jpg",
+      "credit": "Philippe Alès (CC BY-SA 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Genes set the timing",
+      "body": "Your genes mostly decide when graying starts. Plucking a gray hair won't make more grays grow back.",
+      "highlight": "Genes",
+      "image_query": "comb with gray hair",
+      "image_prompt": "An old wooden comb resting on a marble surface with a few silver hairs caught in its teeth, gentle morning light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261213-0707/img_03.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Follow for a new body fact every day",
+  "caption": "Every hair on your head gets its color from tiny pigment cells in its follicle. With age, those cells slowly stop working, and new hairs grow in white. Mixed with your darker hairs, they read as gray.\n\nWhen it starts is mostly down to your genes. And no, plucking a gray hair won't make more grow back in its place.\n\nSend this to someone who just found their first gray hair. When did you spot yours?\n\n📷 Nithi Anand from Paris, France (CC BY 2.0) via wikimedia · Philippe Alès (CC BY-SA 4.0) via wikimedia",
+  "hashtags": [
+    "grayhair",
+    "hairfacts",
+    "humanbody",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "American Academy of Dermatology: Can gray hair be reversed? / Hair loss and graying facts (aad.org)",
+    "Cleveland Clinic: Gray Hair, causes and prevention (my.clevelandclinic.org)",
+    "MedlinePlus (NIH): Hair - premature graying",
+    "Tobin DJ, Paus R. Graying: gerontobiology of the hair follicle pigmentary unit. Experimental Gerontology, 2001"
+  ],
+  "image_query": "gray hair closeup",
+  "image_prompt": "Single silver hair strand lying across a pile of dark brown hair strands, macro shot, soft warm light, shallow depth of field",
+  "design": {
+    "palette": 2,
+    "cover_label": "Body fact",
+    "swipe_text": "Watch till end",
+    "follow_line": "Daily facts about your own body"
+  },
+  "flash": {
+    "question": "Why does your hair turn gray?",
+    "answer": "Aging follicles stop making pigment, so new hairs grow in colorless.",
+    "detail": "Plucking a gray hair won't make more grays grow back."
+  },
+  "variant": "flash",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261213-0707/img_cover.jpg",
+  "cover_credit": "Nithi Anand from Paris, France (CC BY 2.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": false,
+  "cover_ai_generated": false,
+  "caption_plain": "Every hair on your head gets its color from tiny pigment cells in its follicle. With age, those cells slowly stop working, and new hairs grow in white. Mixed with your darker hairs, they read as gray.\n\nWhen it starts is mostly down to your genes. And no, plucking a gray hair won't make more grow back in its place.\n\nSend this to someone who just found their first gray hair. When did you spot yours?",
+  "music_used": "flash_piano_marimba",
+  "reel_fx": {
+    "format": "flash",
+    "seconds": 13.29,
+    "question_size": 110,
+    "style": "B",
+    "contrast": 6.25,
+    "lines": [
+      2,
+      4,
+      4
+    ]
+  }
+}
