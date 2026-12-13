@@ -2677,5 +2677,22 @@
       "follow_line": "Daily facts about your own body"
     },
     "media_id": "18184714135451897"
+  },
+  {
+    "date": "20261213-1018",
+    "series": "facts",
+    "topic": "Cell renewal myth: gut lining, fat cells, heart, cortex neurons, eye lens",
+    "format": "carousel",
+    "trial": false,
+    "music": null,
+    "category": "human body",
+    "hook": "You're not a new person every 7 years",
+    "slides": 5,
+    "variant": null,
+    "tags": [],
+    "design": {
+      "style": "template"
+    },
+    "media_id": "17919937662511736"
   }
 ]
