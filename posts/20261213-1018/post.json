@@ -1,0 +1,98 @@
+{
+  "reasoning": "This post follows the mandatory carousel experiment. It is about the viewer's own body, uses a contradiction hook and has 5 card slides. The 7-year renewal myth is widely believed, so busting it invites saves and shares. Each card names a body part with a different, well-sourced renewal rate. The rates come from radiocarbon and turnover studies: gut lining in days, fat cells at 10% a year, heart at 1% a year, cortex neurons and lens core essentially never. It does not repeat the bone remodeling or red blood cell posts. The caption question asks which fact surprised them, a topic-recall question, and ends with a share nudge. There are no tags: the facts come from several journals, not one institution.",
+  "format": "carousel",
+  "music": "documentary",
+  "trial": false,
+  "category": "human body",
+  "topic": "Cell renewal myth: gut lining, fat cells, heart, cortex neurons, eye lens",
+  "hook": "You're not a new person every 7 years",
+  "slides": [
+    {
+      "title": "Your gut lining",
+      "body": "The cells lining your small intestine are replaced every 3 to 5 days, worn down by food and acid.",
+      "highlight": "5 days",
+      "image_query": "intestinal villi microscope",
+      "image_prompt": "Close-up of soft pink finger-like intestinal villi glowing under a microscope, fresh cells at the tips, scientific illustration style",
+      "image": "/home/runner/work/Claude/Claude/posts/20261213-1018/img_01.jpg",
+      "credit": "Jamil Baza (CC BY 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Your fat cells",
+      "body": "About 10% of your fat cells are replaced every year, yet their total number stays fairly stable in adults.",
+      "highlight": "10%",
+      "image_query": "fat cells microscope",
+      "image_prompt": "Rounded golden fat cells packed like bubbles under a microscope, a few new small cells appearing among them, soft lighting",
+      "image": "/home/runner/work/Claude/Claude/posts/20261213-1018/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Your heart muscle",
+      "body": "Your heart muscle cells renew at about 1% a year at age 25, and even less as you get older.",
+      "highlight": "1%",
+      "image_query": "human heart anatomical model",
+      "image_prompt": "Anatomical human heart model on a dark table, a slow hourglass beside it, warm dramatic light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261213-1018/img_03.jpg",
+      "credit": "Dguendel (CC BY 4.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Your brain's cortex",
+      "body": "Most neurons in your cerebral cortex are as old as you. Radiocarbon dating found almost no new ones.",
+      "highlight": "",
+      "image_query": "neurons microscope",
+      "image_prompt": "Glowing network of brain neurons with long branching connections in deep blue space, a vintage pocket watch floating among them",
+      "image": "/home/runner/work/Claude/Claude/posts/20261213-1018/img_04.jpg",
+      "credit": "ZEISS Microscopy from Germany (CC BY 2.0) via wikimedia",
+      "generated": false
+    },
+    {
+      "title": "Your eye lens core",
+      "body": "Cells in the core of your eye lens formed before you were born and stay with you for life.",
+      "highlight": "",
+      "image_query": "eye lens anatomy",
+      "image_prompt": "Transparent crystal lens resting on velvet, layered like an onion with a glowing ancient core, soft macro light",
+      "image": "/home/runner/work/Claude/Claude/posts/20261213-1018/img_05.jpg",
+      "credit": null,
+      "generated": true
+    }
+  ],
+  "cta": "Save this and follow for more",
+  "caption": "The idea that your body fully replaces itself every 7 years is a myth. Some cells, like your gut lining, are renewed within days. Others, like most neurons in your brain's cortex, have been with you since before you were born.\n\nScientists measured this using carbon-14 left in the air by Cold War nuclear tests. It acts as a timestamp inside your cells.\n\nWhich one surprised you most? Send this to someone who still believes the 7-year myth.\n\n📷 Korinna (CC BY 4.0) via wikimedia · Jamil Baza (CC BY 4.0) via wikimedia · Dguendel (CC BY 4.0) via wikimedia · ZEISS Microscopy from Germany (CC BY 2.0) via wikimedia",
+  "hashtags": [
+    "cellrenewal",
+    "humanbody",
+    "biologyfacts",
+    "sciencefacts",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Sender R, Milo R. The distribution of cellular turnover in the human body. Nature Medicine, 2021",
+    "Spalding KL et al. Dynamics of fat cell turnover in humans. Nature, 2008",
+    "Bergmann O et al. Evidence for cardiomyocyte renewal in humans. Science, 2009",
+    "Bhardwaj RD et al. Neocortical neurogenesis in humans is restricted to development. PNAS, 2006",
+    "Lynnerup N et al. Radiocarbon dating of the human eye lens crystallines reveal proteins without carbon turnover throughout life. PLoS One, 2008",
+    "Darwich AS et al. Meta-analysis of the turnover of intestinal epithelia in preclinical animal species and humans. Drug Metabolism and Disposition, 2014"
+  ],
+  "image_query": "cells under microscope",
+  "image_prompt": "Mosaic of glowing human cells under a microscope, some freshly bright and new, others old and amber, an hourglass silhouette in the background",
+  "design": {
+    "palette": 3,
+    "cover_label": "Body myth busted",
+    "swipe_text": "Swipe to see",
+    "follow_line": "Facts about your body, every day"
+  },
+  "variant": "carousel",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261213-1018/img_cover.jpg",
+  "cover_credit": "Korinna (CC BY 4.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": true,
+  "cover_ai_generated": false,
+  "caption_plain": "The idea that your body fully replaces itself every 7 years is a myth. Some cells, like your gut lining, are renewed within days. Others, like most neurons in your brain's cortex, have been with you since before you were born.\n\nScientists measured this using carbon-14 left in the air by Cold War nuclear tests. It acts as a timestamp inside your cells.\n\nWhich one surprised you most? Send this to someone who still believes the 7-year myth.",
+  "design_used": {
+    "style": "template"
+  }
+}

@@ -1,15 +1,16 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 13/12/2026 alle 07:06 UTC. Follower: 1.
+Aggiornato il 13/12/2026 alle 10:18 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 401, di cui da non follower 400 (100%).
+- Visualizzazioni: 420, di cui da non follower 419 (100%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
-| 12/12/2026 | 6 | 6 | 6 | 6 | 0 | 0 |
+| 13/12/2026 | 11 | 11 | 12 | 12 | 0 | 0 |
+| 12/12/2026 | 12 | 12 | 13 | 13 | 0 | 0 |
 | 11/12/2026 | 12 | 11 | 16 | 15 | 1 | 0 |
 | 10/12/2026 | 105 | 105 | 114 | 114 | 3 | 0 |
 | 09/12/2026 | 60 | 60 | 66 | 66 | 0 | 0 |
@@ -22,6 +23,7 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 11/12/2026 08:43 | reel | Your skeleton is replaced about every 10 | 1 | 2 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 10/12/2026 11:36 | reel | Why do you get carsick? | 106 | 115 | 0,0% | 0,9% | 1,9% | n/d |  |
 | 10/12/2026 07:09 | carousel | Lactic acid isn't why your muscles ache | 0 | 0 | n/d | n/d | n/d | n/d | copertura sotto 10 |
 | 09/12/2026 07:58 | reel | Sugar doesn't make you hyper | 36 | 36 | 0,0% | 0,0% | 0,0% | n/d |  |
@@ -70,13 +72,14 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 09/12/2026 02:57 | What are floaters in your eyes? | 4.050 | 65.4 |
 | 09/12/2026 07:58 | Sugar doesn't make you hyper | 4.234 | 71.4 |
 | 10/12/2026 11:36 | Why do you get carsick? | 3.265 | 66.7 |
+| 11/12/2026 08:43 | Your skeleton is replaced about every 10 | 4.684 | 50 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 20 | 959 | 0,1% | 0,5% |
+| reel | 21 | 960 | 0,1% | 0,5% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -84,7 +87,7 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
-| answer | 3 | 46.666666666666664 | 4342.666666666667 | 70.26666666666667 |
+| answer | 4 | 35.25 | 4428.0 | 65.2 |
 | direct | 3 | 35.666666666666664 | 10058.333333333334 | 53.166666666666664 |
 | flash | 10 | 52.3 | 4144.9 | 70.78 |
 | short | 4 | 47.25 | 7116.25 | 67.17500000000001 |
