@@ -1,6 +1,12 @@
 {
- "queue": [],
+ "queue": [
+  {
+   "tipo": "story",
+   "file": "posts/live/pickle-pro-tour-master-final-2026/men-s-doubles-finale-1.png"
+  }
+ ],
  "published_phases": [
+  "men-s-doubles-finale-1",
   "men-s-doubles-quarti-1",
   "men-s-doubles-quarti-2",
   "men-s-doubles-semifinali-1",
