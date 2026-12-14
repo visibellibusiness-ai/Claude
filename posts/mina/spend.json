@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 4.9547,
+    "total": 5.4094,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -66,6 +66,36 @@
         "at": "2026-12-14 16:55",
         "what": "prova a mano video volto fermo",
         "cost": 0.3
+      },
+      {
+        "at": "2026-12-14 16:57",
+        "what": "foto slide1.jpg tentativo 1",
+        "cost": 0.0694
+      },
+      {
+        "at": "2026-12-14 16:57",
+        "what": "foto slide1.jpg tentativo 2",
+        "cost": 0.0812
+      },
+      {
+        "at": "2026-12-14 16:58",
+        "what": "foto slide1.jpg tentativo 3",
+        "cost": 0.0688
+      },
+      {
+        "at": "2026-12-14 16:58",
+        "what": "foto slide2.jpg tentativo 1",
+        "cost": 0.0764
+      },
+      {
+        "at": "2026-12-14 16:59",
+        "what": "foto slide2.jpg tentativo 2",
+        "cost": 0.0821
+      },
+      {
+        "at": "2026-12-14 17:00",
+        "what": "foto slide2.jpg tentativo 3",
+        "cost": 0.0768
       }
     ]
   }

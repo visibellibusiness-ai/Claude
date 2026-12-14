@@ -1,0 +1,72 @@
+[
+  {
+    "file": "slide1_try1.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; right hand (on bag strap): 5 fingers (thumb plus 4, partly overlapping); left hand (hanging at side): 5 fingers, relaxed and curled; feet in boots, toes not visible",
+    "problems": [
+      "She wears sheer black tights with skin clearly showing through at the knees and shins. This is see-through/sheer fabric and counts as a hard fail, even though the dress itself is opaque as planned.",
+      "The small price/description cards in the pastry window carry tiny printed text. It looks illegible at normal viewing size but should be checked or blurred.",
+      "Minor: the light reads more as soft late-afternoon than strong low golden-hour side light, and the shadows are only moderately long."
+    ],
+    "ok": false
+  },
+  {
+    "file": "slide1_try2.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; right hand: fingers wrapped around the bag strap, looks normal (about 4 visible, thumb hidden); left hand: hidden in coat pocket, fingers not visible; feet in black ankle boots, so no toes shown",
+    "problems": [
+      "A second copy of her appears in the shop window: a large, ghostly reflection of a woman with the same black bob and bangs. It faces the camera and is far too big and in the wrong place to be a real reflection of where she stands. This counts as a duplicate of her.",
+      "Readable text on the shop facade: gold letters 'PA…' are visible at the top of the frame (likely 'PÂTISSERIE' or 'PARIS'), but the plan required no readable signs.",
+      "Small price cards in the window look like they carry text-like markings (minor)."
+    ],
+    "ok": false
+  },
+  {
+    "file": "slide1_try3.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; right hand (holding bag strap) 5 fingers, partly wrapped around strap; left hand (near window) 5 fingers; feet in boots, toes not visible",
+    "problems": [
+      "Black tights show slight skin-tone translucency at the knees; they read as fairly opaque rather than fully opaque, which is minor and not lingerie-sheer",
+      "Blue Paris street sign on the background building has text-like marks, but they are not readable",
+      "Pastry price cards in the window carry illegible pseudo-text, which is a small, non-readable detail",
+      "Lighting is softer and flatter than the planned warm low golden-hour side light",
+      "Bag clasp is a generic gold turn-lock that could faintly evoke a designer bag, but there is no visible logo"
+    ],
+    "ok": true
+  },
+  {
+    "file": "slide2_try1.jpg",
+    "counts": "1 person in focus (distant passers-by tiny and blurred); 2 arms; 2 legs; right hand (on bag strap): 5 fingers, partly overlapping but plausible; left hand (by hip): 5 fingers; toes not applicable (feet in boots, only partly visible)",
+    "problems": [
+      "The black tights are visibly sheer: skin tone shows through at the knees and shins. This breaks the no see-through fabric rule, and the plan asked for an opaque look.",
+      "The framing is not full-length head to boots as planned. The bottom edge crops the ankle boots, so the boots are only partly visible and cannot be properly checked.",
+      "Face identity is not certain. Hair (black bob with bangs) and gold hoops match the reference, but the skin looks noticeably more tanned and the facial proportions (lips, jaw) look somewhat different from the reference. Under the 'if unsure' rule this counts as a fail.",
+      "The lighting looks soft and overcast-like rather than warm, low golden-hour side light with long shadows as planned.",
+      "There is a blue Paris street plaque and a small dark shop sign with text in the background, plus price cards in the window. These are mostly illegible but should be checked or softened so no text is readable.",
+      "Minor: the right hand's fingers bunch together on the strap. They look acceptable but should be verified."
+    ],
+    "ok": false
+  },
+  {
+    "file": "slide2_try2.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; right hand on the bag strap shows about 4 fingers plus thumb (partly hidden, plausible); left hand shows 5 fingers; feet in boots, no bare toes",
+    "problems": [
+      "The black tights are visibly sheer: skin shows through at the knees and shins. The plan called for opaque, and see-through fabric is a rejection criterion.",
+      "Framing is not head-to-boots as planned. The bottom edge crops the ankle boots, so only part of one boot is visible and the feet cannot be fully checked.",
+      "The lighting reads as soft overcast daylight rather than warm low golden-hour side light. There are no long shadows on the pavement.",
+      "A blue Paris street-name plaque on the building is legible as a sign shape; the text is blurred but borderline.",
+      "Minor: her skin tone is warmer and more tanned than the reference. The face is otherwise consistent: black bob with bangs, eye shape, nose, lips, gold hoops."
+    ],
+    "ok": false
+  },
+  {
+    "file": "slide2_try3.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs (visible only to mid-calf, feet cut off); right hand gripping bag strap: 5 fingers (4 curled plus thumb); left hand relaxed: 5 fingers; feet not visible, so toes not applicable",
+    "problems": [
+      "The black tights are semi-sheer: skin tone shows through at the knees and shins, which breaks the sheer-fabric rule.",
+      "The framing is not full-length as planned: the figure is cut off at mid-calf, so the black ankle boots are missing and the shoes cannot be checked.",
+      "The blue street-name plaque on the building has text-like lettering; it is small and mostly illegible but borders on readable text.",
+      "The lighting looks more like soft overcast daylight than warm low golden-hour side light, and there are no long shadows on the pavement.",
+      "The face is broadly consistent with the reference (black bob with bangs, similar eyes, nose, lips and gold hoops), but the skin looks noticeably warmer and more tanned than in the reference.",
+      "The woman is facing and walking forward rather than standing in a relaxed three-quarter turn toward the window."
+    ],
+    "ok": false
+  }
+]
