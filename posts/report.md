@@ -1,14 +1,15 @@
 # Rapporto statistiche @you.didnot.know
 
-Aggiornato il 14/12/2026 alle 07:13 UTC. Follower: 1.
+Aggiornato il 14/12/2026 alle 11:00 UTC. Follower: 1.
 Solo numeri letti dall'API di Instagram. I dati possono arrivare con fino a 48 ore di ritardo e alcune metriche sono ancora "in sviluppo" per Instagram.
 
 ## Account, ultimi 7 giorni
 
-- Visualizzazioni: 390, di cui da non follower 388 (99%).
+- Visualizzazioni: 391, di cui da non follower 389 (99%).
 
 | Giorno | Copertura | Non follower | Visualizzazioni | Non follower | Interazioni | Salvataggi |
 |---|---|---|---|---|---|---|
+| 14/12/2026 | 1 | 1 | 1 | 1 | 0 | 0 |
 | 13/12/2026 | 16 | 15 | 16 | 15 | 0 | 0 |
 | 12/12/2026 | 12 | 12 | 13 | 13 | 0 | 0 |
 | 11/12/2026 | 12 | 11 | 16 | 15 | 1 | 0 |
@@ -22,6 +23,7 @@ La copertura di giorni diversi non si somma: lo stesso account può essere conta
 
 | Data | Tipo | Titolo | Copertura | Visual. | Salvat./cop. | Condiv./cop. | Like/cop. | Visite profilo/cop. | Note |
 |---|---|---|---|---|---|---|---|---|---|
+| 12/12/2026 08:59 | reel | Bruises turn green as they heal | 4 | 5 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 11/12/2026 12:21 | reel | Why does spicy food feel hot? | 13 | 15 | 0,0% | 0,0% | 7,7% | n/d |  |
 | 11/12/2026 08:43 | reel | Your skeleton is replaced about every 10 | 1 | 2 | 0,0% | 0,0% | 0,0% | n/d | copertura sotto 10 |
 | 10/12/2026 11:36 | reel | Why do you get carsick? | 106 | 115 | 0,0% | 0,9% | 1,9% | n/d |  |
@@ -70,13 +72,14 @@ Tempo medio di visione e tasso di salto sono mostrati come li dà l'API: le unit
 | 10/12/2026 11:36 | Why do you get carsick? | 3.265 | 66.7 |
 | 11/12/2026 08:43 | Your skeleton is replaced about every 10 | 4.684 | 50 |
 | 11/12/2026 12:21 | Why does spicy food feel hot? | 1.852 | 73.3 |
+| 12/12/2026 08:59 | Bruises turn green as they heal | 1.469 | 100 |
 
 ### Per formato
 
 | Formato | Post | Copertura totale | Salvat./cop. | Condiv./cop. |
 |---|---|---|---|---|
 | carousel | 1 | 0 | n/d | n/d |
-| reel | 20 | 861 | 0,1% | 0,6% |
+| reel | 21 | 865 | 0,1% | 0,6% |
 
 ### Esperimento Reel: tre versioni a confronto
 
@@ -85,7 +88,7 @@ short = 3 schede brevi, answer = gancio con il dato forte, direct = niente coper
 | Versione | Reel | Copertura media | Tempo medio di visione | Tasso di salto |
 |---|---|---|---|---|
 | answer | 4 | 35.25 | 4428.0 | 65.2 |
-| direct | 3 | 35.666666666666664 | 10058.333333333334 | 53.166666666666664 |
+| direct | 4 | 27.75 | 7911.0 | 64.875 |
 | flash | 10 | 48.0 | 4055.1 | 69.17999999999999 |
 | short | 3 | 44.333333333333336 | 7549.333333333333 | 67.93333333333334 |
 

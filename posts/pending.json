@@ -1,0 +1,36 @@
+{
+  "date": "20261214-1101",
+  "series": "facts",
+  "format": "reel",
+  "trial": false,
+  "music": "flash_piano_marimba",
+  "theme_index": 94,
+  "topic": "Dark circles under eyes: thin skin, vessels, pigment, shadows",
+  "category": "human body",
+  "hook": "Why do you get dark circles?",
+  "slides": 3,
+  "variant": "flash",
+  "tags": [],
+  "tag_reason": "",
+  "design": {
+    "palette": 4,
+    "cover_label": "Body fact",
+    "swipe_text": "Watch this",
+    "follow_line": "Your body, explained in seconds"
+  },
+  "images": [
+    "posts/20261214-1101/cover.jpg"
+  ],
+  "story": "posts/20261214-1101/story.jpg",
+  "ai": true,
+  "story_ai": true,
+  "caption": "Dark circles aren't always about sleep. The skin under your eyes is some of the thinnest on your body. That lets blood vessels and pigment show through.\n\nWith age, fat and collagen thin out, and the hollows that form can cast shadows. Genes, allergies and rubbing your eyes can make circles darker too. A cold compress can help for a while.\n\nSend this to the friend who always says they look tired. Do yours come from genes or from late nights?\n\nSources: Mayo Clinic, Cleveland Clinic\n\n#darkcircles #undereye #humanbody #skinfacts #didyouknow",
+  "carousel_caption": "Dark circles aren't always about sleep. The skin under your eyes is some of the thinnest on your body. That lets blood vessels and pigment show through.\n\nWith age, fat and collagen thin out, and the hollows that form can cast shadows. Genes, allergies and rubbing your eyes can make circles darker too. A cold compress can help for a while.\n\nSend this to the friend who always says they look tired. Do yours come from genes or from late nights?\n\nSources: Mayo Clinic, Cleveland Clinic\n\nCover: Why do you get dark circles?\n🎨 AI-generated image\n\n1/3 Thin skin shows through (Thin)\nThe skin under your eyes is very thin, so blood vessels and pigment beneath it can show as dark or bluish.\n🎨 AI-generated image\n\n2/3 Age adds shadows\nAs you age, you lose fat and collagen under your eyes. The hollows that form can cast dark shadows.\n🎨 AI-generated image\n\n3/3 What makes them darker\nGenes, allergies, rubbing your eyes and tiredness can all darken circles. A cold compress can lighten them for a while.\n🎨 AI-generated image\n\n#darkcircles #undereye #humanbody #skinfacts #didyouknow",
+  "slide_captions": [
+    "Why do you get dark circles?\n🎨 AI-generated image",
+    "1/3 Thin skin shows through (Thin)\nThe skin under your eyes is very thin, so blood vessels and pigment beneath it can show as dark or bluish.\n🎨 AI-generated image",
+    "2/3 Age adds shadows\nAs you age, you lose fat and collagen under your eyes. The hollows that form can cast dark shadows.\n🎨 AI-generated image",
+    "3/3 What makes them darker\nGenes, allergies, rubbing your eyes and tiredness can all darken circles. A cold compress can lighten them for a while.\n🎨 AI-generated image",
+    "Follow for a new body fact daily"
+  ]
+}
