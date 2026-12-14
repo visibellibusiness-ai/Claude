@@ -1,6 +1,6 @@
 """Mina, la persona AI di @you.didnot.know (decisione di Andrea del 14/12/2026, prova di un mese).
 
-Un post: idea (Claude) -> foto (FLUX 2 Pro edit con le due foto di riferimento) -> controllo
+Un post: idea (Claude) -> foto (Nano Banana 3 edit con le due foto di riferimento; FLUX scartato il 14/12/2026 perché la invecchiava) -> controllo
 (Claude guarda la foto intera e due metà a piena risoluzione) -> per i Reel, clip MiniMax H3 e
 controllo dei fotogrammi -> posts/pending_mina.json. La pubblicazione è un passo separato: nelle
 prime due settimane parte solo dopo l'ok di Andrea (config MINA_AUTO_FROM).
@@ -31,8 +31,8 @@ PENDING = ROOT / "posts" / "pending_mina.json"
 HISTORY = ROOT / "posts" / "history.json"
 REF = [MINA / "ref" / "face.jpg", MINA / "ref" / "figure.jpg"]
 
-REEL_SIZE = (1080, 1920)
-CAROUSEL_SIZE = (1080, 1350)
+REEL_ASPECT = "9:16"
+CAROUSEL_ASPECT = "4:5"
 CAROUSEL_SLIDES = 4
 REEL_SECONDS = 5
 MAX_TRIES = 3  # prima foto più due rifacimenti, poi il post salta
@@ -98,7 +98,7 @@ def _b64(im: Image.Image, side: int = 1400) -> dict:
 
 def estimate(fmt: str) -> float:
     """Costo previsto del post con un rifacimento medio, per decidere se partire."""
-    one = fal.FLUX_PRICE_PER_MP * 4  # due o tre riferimenti più l'uscita: 3-4 megapixel (vedi fal.flux_edit)
+    one = fal.NANO_EST
     if fmt == "reel":
         return one * 2 + fal.VIDEO_PRICE_PER_S * REEL_SECONDS
     return one * CAROUSEL_SLIDES * 1.5
@@ -130,7 +130,8 @@ def plan(fmt: str) -> dict:
         f"Plan {task}\n\n"
         "Fields:\n"
         "- topic: 4 to 8 words that name this post (for the history).\n"
-        "- scene: one paragraph for the image model describing the first picture: place, her pose, outfit, "
+        "- scene: one paragraph for the image model describing the first picture: place, her pose (standing or "
+        "walking only: never sitting, never crossed legs), outfit, "
         "light (prefer golden hour or soft daylight), camera height and lens, framing that shows her whole "
         "figure or at least to the knees. Do not describe her face or body beyond the outfit: the reference "
         "photos fix them.\n"
@@ -183,12 +184,12 @@ def check_image(path: Path, plan_: dict) -> dict:
     return _claude(content, CHECK_SCHEMA, "medium")
 
 
-def make_photo(scene: str, size: tuple[int, int], out: Path, plan_: dict, extra_refs: list[Path] | None = None,
+def make_photo(scene: str, aspect: str, out: Path, plan_: dict, extra_refs: list[Path] | None = None,
                log: list | None = None) -> Path:
     for attempt in range(1, MAX_TRIES + 1):
         target = out.with_name(f"{out.stem}_try{attempt}{out.suffix}")
         try:
-            fal.flux_edit(_image_prompt(scene), REF + (extra_refs or []), size[0], size[1], target,
+            fal.nano_edit(_image_prompt(scene), REF + (extra_refs or []), aspect, target,
                           f"foto {out.name} tentativo {attempt}")
         except fal.BudgetExceeded:
             raise
@@ -259,7 +260,7 @@ def create(fmt: str = "auto", dry: bool = False) -> None:
     checks: list = []
     try:
         if fmt == "reel":
-            first = make_photo(p["scene"], REEL_SIZE, out_dir / "cover.jpg", p, log=checks)
+            first = make_photo(p["scene"], REEL_ASPECT, out_dir / "cover.jpg", p, log=checks)
             video = out_dir / "reel.mp4"
             for attempt in (1, 2):
                 motion = (f"{p['motion']} She remains exactly the same woman from the first to the last frame: same face, "
@@ -279,7 +280,7 @@ def create(fmt: str = "auto", dry: bool = False) -> None:
             for i, framing in enumerate(p["framings"][:CAROUSEL_SLIDES]):
                 scene = p["scene"] if i == 0 else f"{p['scene']} This picture: {framing}. Same outfit, place and light as the third reference image."
                 extra = [images[0]] if images else None
-                images.append(make_photo(scene, CAROUSEL_SIZE, out_dir / f"slide{i + 1}.jpg", p, extra, checks))
+                images.append(make_photo(scene, CAROUSEL_ASPECT, out_dir / f"slide{i + 1}.jpg", p, extra, checks))
     finally:
         (out_dir / "checks.json").write_text(json.dumps(checks, ensure_ascii=False, indent=2))
     tags = " ".join("#" + t.lstrip("#").replace(" ", "") for t in p["hashtags"][: config.MAX_HASHTAGS])

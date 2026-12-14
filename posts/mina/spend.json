@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 3.78,
+    "total": 3.848,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -31,6 +31,11 @@
         "at": "2026-12-14 16:43",
         "what": "foto cover.jpg tentativo 3",
         "cost": 0.12
+      },
+      {
+        "at": "2026-12-14 17:05",
+        "what": "prova a mano Nano Banana 3 (costo letto nella risposta)",
+        "cost": 0.068
       }
     ]
   }

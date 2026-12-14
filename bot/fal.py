@@ -23,6 +23,9 @@ SPEND = ROOT / "posts" / "mina" / "spend.json"
 MONTHLY_CAP = 9.50  # dollari: margine sotto i 10 $ perché alcuni costi sono stime di listino
 
 FLUX = "fal-ai/flux-2-pro/edit"
+NANO = "google/nano-banana-3/edit"
+# Prova del 14/12/2026: costo letto nella risposta 0,068 $ per un'immagine 2K; si tiene 0,08 per il controllo
+NANO_EST = 0.08
 VIDEO = "minimax/h3/image-to-video"
 FLUX_PRICE_PER_MP = 0.03
 # L'API prezzi di fal dà 0,05 $ al secondo senza dire la risoluzione; la pagina del modello vista
@@ -122,17 +125,48 @@ def flux_edit(prompt: str, refs: list[Path], width: int, height: int, out: Path,
     return out
 
 
+def _usage(r: dict) -> float | None:
+    """Costo vero della chiamata, se fal lo scrive nella risposta (campo usage.cost)."""
+    try:
+        c = float((r.get("usage") or {}).get("cost"))
+        return c if c > 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
+def nano_edit(prompt: str, refs: list[Path], aspect: str, out: Path, what: str) -> Path:
+    """Una foto con Nano Banana 3 edit, 2K. Nella prova del 14/12/2026 tiene il volto di Mina molto
+    meglio di FLUX e costa circa la metà. Si registra il costo vero letto nella risposta."""
+    _guard(NANO_EST, what)
+    uris = [data_uri(p, 1024)[0] for p in refs]
+    real = None
+    try:
+        r = _run(NANO, {"prompt": prompt, "image_urls": uris, "num_images": 1, "aspect_ratio": aspect,
+                        "resolution": "2K", "output_format": "jpeg"})
+        real = _usage(r)
+    finally:
+        _record(real if real is not None else NANO_EST, what)
+    imgs = r.get("images") or []
+    if not imgs:
+        raise ValueError(f"Nessuna immagine da {NANO}")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(requests.get(imgs[0]["url"], timeout=120).content)
+    return out
+
+
 def video(prompt: str, image: Path, seconds: int, out: Path, what: str) -> Path:
     """Clip MiniMax H3 768P dalla foto approvata. La stessa foto è anche l'ultimo fotogramma: tiene
     fermo il volto (prova del 14/12/2026: senza, a fine clip era diventata un'altra donna)."""
     cost = VIDEO_PRICE_PER_S * seconds
     _guard(cost, what)
     uri, _ = data_uri(image, 1920)
+    real = None
     try:
         r = _run(VIDEO, {"prompt": prompt, "image_url": uri, "end_image_url": uri, "duration": seconds, "resolution": "768P",
                          "enable_safety_checker": True, "prompt_expansion_mode": "fast"}, max_wait=900)
+        real = _usage(r)
     finally:
-        _record(cost, what)
+        _record(real if real is not None else cost, what)
     url = (r.get("video") or {}).get("url")
     if not url:
         raise ValueError(f"Nessun video da {VIDEO}")
