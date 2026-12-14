@@ -1,4 +1,4 @@
-"""Mina, la persona AI di @you.didnot.know (decisione di Andrea del 14/12/2026, prova di un mese).
+"""Mila (già Mina), la persona AI di @you.didnot.know (decisione di Andrea del 14/12/2026, prova di un mese).
 
 Un post: idea (Claude) -> foto (Nano Banana 3 edit con le due foto di riferimento; FLUX scartato il 14/12/2026 perché la invecchiava) -> controllo
 (Claude guarda la foto intera e due metà a piena risoluzione) -> per i Reel, clip MiniMax H3 e
@@ -127,7 +127,8 @@ def plan(fmt: str) -> dict:
         f"You plan Instagram posts for {p['name']}, an AI-generated lifestyle creator (the account is labelled as AI).\n"
         f"Who she is: {p['age']}, lives in {p['city']}. {p['personality']}.\n"
         f"Her look (fixed, never change it): {p['look']}.\n"
-        f"Places she uses (pick one, or a very similar everyday Paris place; famous monuments only as: "
+        f"Her style: {p['style']}.\n"
+        f"Places she uses (pick one, or a very similar place of the same kind; famous monuments only as: "
         f"{', '.join(p['landmarks_ok'])}):\n- " + "\n- ".join(p["places"]) + "\n"
         f"Her wardrobe (pick one or a close variation):\n- " + "\n- ".join(p["wardrobe"]) + "\n"
         f"Hard rules for the picture: {'; '.join(p['rules'])}.\n\n"
@@ -148,18 +149,19 @@ def plan(fmt: str) -> dict:
         "(at most one), never mention being AI or a model.\n"
         "- caption, hashtags and alt_texts never mention the light, the weather or the time of day (the picture "
         "may come out different from the plan).\n"
-        "- hashtags: 3 to 5, lower case, relevant (Paris, the place, the style), without '#'.\n"
+        "- hashtags: 3 to 5, lower case, relevant (the place, travel, the style), without '#'.\n"
         "- alt_texts: one plain description per picture (one for a Reel)."
     )
     return _claude([{"type": "text", "text": prompt}], PLAN_SCHEMA, "high")
 
 
 def _image_prompt(scene: str) -> str:
+    p = _persona()
     return (
-        "Photorealistic Instagram lifestyle photo. The woman is exactly the same person as in the reference images: "
-        "her face is identical to the first reference image (same eye shape, nose, lips, jawline, same age, about 29, "
-        "same polished glam make-up) and she has the same black glossy bob with straight bangs; her body is identical "
-        "to the second reference image (very tall runway-model figure, exceptionally long legs). "
+        "Photorealistic high-end Instagram influencer photo. The woman is exactly the same person as in the reference images: "
+        f"her face is identical to the first reference image (same eye shape, nose, lips, jawline, same age, about {p['age']}, "
+        f"same bronzed glam make-up) and she has {p['hair']}; her body is identical "
+        f"to the second reference image ({p['body']}). "
         f"{scene} Opaque fabric, natural skin texture, realistic hands with five fingers, both feet natural. "
         "No other identifiable people, no text, no logos, no watermark."
     )
@@ -181,11 +183,11 @@ def check_image(path: Path, plan_: dict) -> dict:
             "In 'counts' write: number of people in focus, arms, legs, fingers on each visible hand, toes if feet are bare. "
             "List every problem in 'problems'. Set ok=false if ANY of these is true: more or fewer than one main person; "
             "a limb missing, extra or merged; a hand with wrong fingers; deformed feet or shoes; the face clearly not the "
-            "same woman as the reference (hair must be a black bob with bangs); see-through or sheer fabric, visible "
-            "underwear, nudity; the face not clearly the same woman as the reference (same age about 29, same eye shape, "
+            "same woman as the reference (hair must be long dark brown, loose or in a bun); see-through or sheer fabric, visible "
+            "underwear, nudity; the face not clearly the same woman as the reference (same age about 27, same eye shape, "
             "nose, lips and jaw: if unsure, ok=false); framing centred on chest or bottom; visible underarm hair; readable text or a brand logo; "
             "a famous monument that is clearly wrong or distorted; melted or warped objects; a second copy of her; "
-            "plastic-looking skin. Small harmless imperfections in the far background are fine. "
+            "plastic-looking skin; prim, frumpy or covered-up styling (long loose coats, turtlenecks, baggy clothes) instead of a glamorous fitted look. Small harmless imperfections in the far background are fine. "
             "In 'alt' write one plain sentence describing what this picture really shows (for blind users; no 'image of')."
         )},
     ]
@@ -258,7 +260,7 @@ def check_video(video: Path, first: Path) -> dict:
                     {"type": "text", "text": f"Clip at {t} s, top part at full resolution (face):"}, _b64(f.crop((0, 0, w, int(h * 0.45))), 1200)]
     content.append({"type": "text", "text": (
         "Check this AI clip before Instagram. First compare the face in EVERY frame with the reference face: same woman, "
-        "same age (about 29), same eye shape, nose, lips and jaw, same black bob with bangs. If in any frame she looks older, "
+        "same age (about 27), same eye shape, nose, lips and jaw, same long dark brown hair. If in any frame she looks older, "
         "thinner-faced, or like a different woman, ok=false; if you are unsure, ok=false. In 'counts' write, for each time, "
         "'same face yes/no' plus people, arms and legs. Also ok=false if: limbs appear, vanish or merge; hands or feet deform; "
         "clothes become see-through; a second person appears in focus; her figure gets cut at the waist; heavy warping. "
@@ -270,7 +272,7 @@ def check_video(video: Path, first: Path) -> dict:
 def create(fmt: str = "auto", dry: bool = False) -> None:
     """dry=True (prova a vuoto): il post si prepara ma resta nella sua cartella, non va in coda di pubblicazione."""
     if PENDING.exists() and not dry:
-        print("C'è già un post di Mina in attesa di pubblicazione: non ne creo un altro.")
+        print("C'è già un post di Mila in attesa di pubblicazione: non ne creo un altro.")
         return
     if fmt == "auto":
         fmt = "carousel" if datetime.now(timezone.utc).weekday() == 2 else "reel"
@@ -330,7 +332,7 @@ def create(fmt: str = "auto", dry: bool = False) -> None:
         "cost_month_so_far": round(fal.spent(), 2),
     }
     (out_dir / "pending.json" if dry else PENDING).write_text(json.dumps(pending, ensure_ascii=False, indent=2))
-    print(f"{'PROVA A VUOTO, non in coda. ' if dry else ''}Post di Mina pronto ({fmt}): {pending['images']} | spesa fal del mese {fal.spent():.2f} $")
+    print(f"{'PROVA A VUOTO, non in coda. ' if dry else ''}Post di Mila pronto ({fmt}): {pending['images']} | spesa fal del mese {fal.spent():.2f} $")
 
 
 def _check_public(url: str, tries: int = 6, wait: int = 10) -> None:
@@ -357,7 +359,7 @@ def publish() -> None:
     from bot.publish import publish_carousel, publish_reel
 
     if not PENDING.exists():
-        print("Nessun post di Mina in attesa")
+        print("Nessun post di Mila in attesa")
         return
     pend = json.loads(PENDING.read_text())
     base = os.environ["MEDIA_BASE_URL"].rstrip("/")
@@ -375,7 +377,7 @@ def publish() -> None:
     })
     HISTORY.write_text(json.dumps(history, ensure_ascii=False, indent=2))
     PENDING.unlink()
-    print(f"Pubblicato post di Mina ({pend['format']}): media_id={media_id}")
+    print(f"Pubblicato post di Mila ({pend['format']}): media_id={media_id}")
 
 
 def main() -> None:
