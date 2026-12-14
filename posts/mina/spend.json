@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 8.4425,
+    "total": 8.5197,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -216,6 +216,11 @@
         "at": "2026-12-14 21:56",
         "what": "Mila: bikini pi\u00f9 realistico, prova 2 (Nano Banana 3 edit, immagine restituita quasi uguale, costo letto nella risposta)",
         "cost": 0.0696
+      },
+      {
+        "at": "2026-12-14 22:29",
+        "what": "Mila: bikini realistico, nuova generazione da volto e figura (Nano Banana 3 edit, immagine quasi uguale al riferimento, costo letto nella risposta)",
+        "cost": 0.0772
       }
     ]
   }
