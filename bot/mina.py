@@ -108,8 +108,12 @@ def estimate(fmt: str) -> float:
 
 def plan(fmt: str) -> dict:
     p = _persona()
-    past = [h for h in _history() if h.get("series") == "mina"][-30:]
-    used = "\n".join(f"- {h.get('topic')}" for h in past) or "(none yet: this is her first post)"
+    # anche i post preparati e non pubblicati (prove, scartati): altrimenti ripete luogo e abito
+    made = []
+    for f in sorted((MINA / "posts").glob("*/plan.json"))[-30:]:
+        q = json.loads(f.read_text())
+        made.append(f"- {q.get('topic')} | place: {q.get('place')} | outfit: {q.get('outfit')}")
+    used = "\n".join(made) or "(none yet: this is her first post)"
     task = (
         "a 5-second vertical Reel: one still first frame where she faces the camera, and one tiny movement: "
         "she slowly breaks into a smile, blinks, or touches her bag strap or hair. She never turns her head away, "
@@ -127,7 +131,7 @@ def plan(fmt: str) -> dict:
         f"{', '.join(p['landmarks_ok'])}):\n- " + "\n- ".join(p["places"]) + "\n"
         f"Her wardrobe (pick one or a close variation):\n- " + "\n- ".join(p["wardrobe"]) + "\n"
         f"Hard rules for the picture: {'; '.join(p['rules'])}.\n\n"
-        f"Recent posts, do not repeat place plus outfit plus idea:\n{used}\n\n"
+        f"Recent posts: use a different place AND a different outfit from the last three, and a new idea:\n{used}\n\n"
         f"Plan {task}\n\n"
         "Fields:\n"
         "- topic: 4 to 8 words that name this post (for the history).\n"
