@@ -1,0 +1,21 @@
+[
+  {
+    "file": "cover_try1.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; right hand 5 fingers (some tucked around the bag), left hand 5 fingers; feet in shoes, so no toes visible",
+    "problems": [
+      "The pumps are mid-height rather than the planned low heels (minor).",
+      "Her right hand grips the bag near its top rather than resting on the strap (minor).",
+      "A dark sign board on a right-hand shopfront is visible but blurred and unreadable (harmless).",
+      "A passer-by in the background is small and blurred, as planned."
+    ],
+    "ok": true,
+    "alt": "A young woman with a black bob and bangs stands in a Paris covered passage with a glass arched roof and wooden shopfronts, wearing a navy and white striped top, a black pencil skirt and black pumps, holding a small black shoulder bag on an ornate mosaic floor."
+  },
+  {
+    "file": "reel.mp4 tentativo 1",
+    "counts": "0.3 s: same face yes, 1 person in focus (distant blurred passer-by in background), 2 arms, 2 legs; 1.3 s: same face yes, 1 person in focus, 2 arms (left hand raised to bag strap), 2 legs; 2.5 s: same face yes, 1 person in focus, 2 arms, 2 legs; 3.7 s: same face yes, 1 person in focus, 2 arms, 2 legs; 4.8 s: same face yes, 1 person in focus, 2 arms, 2 legs",
+    "problems": [],
+    "ok": true,
+    "alt": "A young woman with a black bob and bangs, wearing a navy-and-white striped top, black pencil skirt and black heels, stands smiling in a glass-roofed Paris arcade with a mosaic floor and briefly adjusts her shoulder bag strap."
+  }
+]
