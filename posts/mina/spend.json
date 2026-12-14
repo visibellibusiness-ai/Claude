@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 7.2045,
+    "total": 7.3477,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -176,6 +176,11 @@
         "at": "2026-12-14 20:45",
         "what": "seno pi\u00f9 grande e gambe da modella (Nano Banana 3 edit, costo letto nella risposta)",
         "cost": 0.0666
+      },
+      {
+        "at": "2026-12-14 21:10",
+        "what": "Mila in costume intero: 1 tentativo semplice + 1 ritocco del costume (Nano Banana 3, costo letto nella risposta)",
+        "cost": 0.1432
       }
     ]
   }
