@@ -1,13 +1,12 @@
 name: Pubblica post Instagram
 
 on:
-  schedule:
-    # Rubrica news (12:35 UTC) sospesa il 24/11/2026: ogni giorno dall'11/11 falliva alla
-    # pubblicazione ("We restrict certain activity", Graph API 2207051) e dava 1-5 visualizzazioni.
-    # Resta lanciabile a mano (series: news). Per riattivarla rimettere: - cron: "35 12 * * *"
-    # 17:40 e 23:40 UTC: curiosità (sera in Europa, pomeriggio e sera negli USA)
-    - cron: "40 17 * * *"
-    - cron: "40 23 * * *"
+  # 14/12/2026: post di fatti FERMATI su decisione di Andrea (la pagina diventa la persona AI Mina).
+  # Per riattivarli rimettere:
+  #   schedule:
+  #     - cron: "40 17 * * *"
+  #     - cron: "40 23 * * *"
+  # Rubrica news sospesa dal 24/11/2026 (cron "35 12 * * *"). Resta lanciabile a mano.
   workflow_dispatch:
     inputs:
       series:
