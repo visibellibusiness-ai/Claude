@@ -18,7 +18,9 @@
     "the Tuileries garden with green metal chairs",
     "a rooftop terrace with Paris zinc roofs and chimneys at golden hour"
   ],
-  "landmarks_ok": ["Eiffel Tower in the far background"],
+  "landmarks_ok": [
+    "Eiffel Tower in the far background"
+  ],
   "wardrobe": [
     "a black sweetheart-neckline corset midi dress",
     "a camel wool coat over a black turtleneck dress",
@@ -31,6 +33,7 @@
   ],
   "rules": [
     "opaque fabrics only, never see-through or sheer",
+    "bare legs or opaque trousers only: never tights, stockings or pantyhose (they render see-through)",
     "no nudity, no lingerie, no swimwear",
     "framing never centred on chest or bottom",
     "no other identifiable people, passers-by only far and blurred",

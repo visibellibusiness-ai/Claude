@@ -140,6 +140,8 @@ def plan(fmt: str) -> dict:
         "- caption: English, first person, in her voice, one to three short lines, a small funny or tender "
         "observation about the moment. No questions to the audience, no 'comment below', no emojis spam "
         "(at most one), never mention being AI or a model.\n"
+        "- caption, hashtags and alt_texts never mention the light, the weather or the time of day (the picture "
+        "may come out different from the plan).\n"
         "- hashtags: 3 to 5, lower case, relevant (Paris, the place, the style), without '#'.\n"
         "- alt_texts: one plain description per picture (one for a Reel)."
     )
@@ -196,7 +198,7 @@ def make_photo(scene: str, aspect: str, out: Path, plan_: dict, extra_refs: list
             (log if log is not None else []).append({"file": target.name, "error": str(e)[:300]})
             print(f"::warning::{e}")
             continue
-        verdict = check_image(target, plan_)
+        verdict = check_image(target, {**plan_, "scene": scene})  # ogni slide con la sua inquadratura
         (log if log is not None else []).append({"file": target.name, **verdict})
         print(f"Controllo {target.name}: {'OK' if verdict['ok'] else 'NO'} | {verdict['counts']} | {verdict['problems']}")
         if verdict["ok"]:
