@@ -1,0 +1,55 @@
+[
+  {
+    "file": "slide1_try1.jpg",
+    "counts": "People in focus: 1 (Mina; distant passers-by are small and blurred). Arms: 2. Legs: 2. Fingers: left hand cradling the bouquet shows 4 fingers with the thumb tucked out of view, consistent with 5; right hand touching the peony stem shows 5. Toes: not applicable (feet in closed loafers).",
+    "problems": [
+      "Minor: the light reads as soft late-afternoon daylight rather than a strongly warm golden-hour glow.",
+      "Minor: the small blue street plaque and the awning lettering in the far left background are blurred and unreadable. They are acceptable, but worth a final zoom check before posting."
+    ],
+    "ok": true
+  },
+  {
+    "file": "slide2_try1.jpg",
+    "counts": "People in focus: 1. Arms: 2. Legs: 1 clearly visible below the dress (the second is hidden or ambiguous behind the forward leg mid-stride). Fingers: hand holding the bouquet about 5 (partly tucked); free hand 5. Toes: none visible (loafers worn).",
+    "problems": [
+      "Readable shop lettering in script (looks like a brand or shop name) on the storefront facade behind her; the blue street-name plaques also carry text.",
+      "Framing does not match this shot's brief: the image is full length from head to loafers instead of three-quarter from mid-thigh up.",
+      "Pose does not match this shot's brief: she is walking toward or across the camera, not walking away from the stall while glancing back over her shoulder.",
+      "Only one leg is clearly visible below the dress; the second leg is hidden or ambiguous mid-stride.",
+      "The free hand hangs at her side rather than touching a stem, a minor deviation from the planned scene.",
+      "Minor: some distant passers-by are semi-legible rather than fully blurred."
+    ],
+    "ok": false
+  },
+  {
+    "file": "slide2_try2.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs (lower legs only partly visible, mostly overlapping at the frame edge); left hand holding the bouquet shows 5 fingers (thumb partly tucked), right hand by the bucket shows 5 fingers; feet are in shoes (tan loafer tip only partly visible), so no toes to count",
+    "problems": [
+      "Pose does not match the brief: she is walking past the stall and glancing sideways toward the flowers, not walking away and looking back over her shoulder.",
+      "Framing does not match the brief: it runs from head almost down to the ankles, not three-quarter from mid-thigh up, and the shoes are cut off at the bottom edge.",
+      "Hair reads slightly dark brown rather than jet black in the warm light. It is still a bob with bangs and acceptable.",
+      "A faint script shop sign and a small blue street plaque appear on the background building. Both are tiny and unreadable, so they are acceptable.",
+      "Minor: the bouquet wrapping and stems under the arm look slightly busy, but they are plausible and not warped."
+    ],
+    "ok": true
+  },
+  {
+    "file": "slide3_try1.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; fingers: right hand on bouquet shows 5 (thumb plus 4), left hand reaching for stem shows 5; feet in loafers, toes not visible",
+    "problems": [
+      "Composition does not match this shot's brief: the brief asks for a close stall detail with flowers sharp in front and her hand and coat soft behind, but the image is the full-length head-to-shoes framing of the main scene",
+      "Small blue street-name plaque on the building behind her; not readable at this size, but worth checking",
+      "Skin is slightly smoothed but still looks natural"
+    ],
+    "ok": true
+  },
+  {
+    "file": "slide4_try1.jpg",
+    "counts": "1 person in focus; 2 arms; 0 legs visible (the long trench coat and the frame edge cut her off below the knee, so no shoes are visible); 5 fingers on the upper hand (on the kraft paper) and 5 on the lower hand (gripping the bouquet), both naturally posed; toes not applicable",
+    "problems": [
+      "Minor: faint storefront lettering above the ground floor on the background building is blurred and illegible; not a blocker.",
+      "Minor: the framing runs to mid-shin rather than strictly half-length, so legs and shoes are not shown; acceptable for this candid shot."
+    ],
+    "ok": true
+  }
+]

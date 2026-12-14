@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 5.4094,
+    "total": 5.8109,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -96,6 +96,31 @@
         "at": "2026-12-14 17:00",
         "what": "foto slide2.jpg tentativo 3",
         "cost": 0.0768
+      },
+      {
+        "at": "2026-12-14 17:02",
+        "what": "foto slide1.jpg tentativo 1",
+        "cost": 0.0692
+      },
+      {
+        "at": "2026-12-14 17:02",
+        "what": "foto slide2.jpg tentativo 1",
+        "cost": 0.0914
+      },
+      {
+        "at": "2026-12-14 17:03",
+        "what": "foto slide2.jpg tentativo 2",
+        "cost": 0.0851
+      },
+      {
+        "at": "2026-12-14 17:04",
+        "what": "foto slide3.jpg tentativo 1",
+        "cost": 0.085
+      },
+      {
+        "at": "2026-12-14 17:04",
+        "what": "foto slide4.jpg tentativo 1",
+        "cost": 0.0708
       }
     ]
   }
