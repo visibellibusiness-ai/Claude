@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 6.3853,
+    "total": 6.4539,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -136,6 +136,11 @@
         "at": "2026-12-14 18:10",
         "what": "3 campioni di stile a mano (Nano Banana 3, costo letto nella risposta)",
         "cost": 0.2054
+      },
+      {
+        "at": "2026-12-14 18:25",
+        "what": "campione C2 pi\u00f9 provocante (Nano Banana 3, costo letto nella risposta)",
+        "cost": 0.0686
       }
     ]
   }
