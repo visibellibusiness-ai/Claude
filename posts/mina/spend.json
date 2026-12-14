@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 7.3477,
+    "total": 7.4195,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -181,6 +181,11 @@
         "at": "2026-12-14 21:10",
         "what": "Mila in costume intero: 1 tentativo semplice + 1 ritocco del costume (Nano Banana 3, costo letto nella risposta)",
         "cost": 0.1432
+      },
+      {
+        "at": "2026-12-14 21:25",
+        "what": "Mila in bikini foderato (Nano Banana 3, costo letto nella risposta)",
+        "cost": 0.0718
       }
     ]
   }
