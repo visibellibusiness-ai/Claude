@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 6.6552,
+    "total": 6.7929,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -146,6 +146,11 @@
         "at": "2026-12-14 18:40",
         "what": "3 proposte persona est europea (Nano Banana 3, costo letto nella risposta)",
         "cost": 0.2013
+      },
+      {
+        "at": "2026-12-14 19:00",
+        "what": "persona castana: base e ritratto (Nano Banana 3, costo letto nella risposta)",
+        "cost": 0.1377
       }
     ]
   }
