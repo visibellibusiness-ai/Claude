@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 3.848,
+    "total": 4.6547,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -36,6 +36,31 @@
         "at": "2026-12-14 17:05",
         "what": "prova a mano Nano Banana 3 (costo letto nella risposta)",
         "cost": 0.068
+      },
+      {
+        "at": "2026-12-14 16:46",
+        "what": "foto cover.jpg tentativo 1",
+        "cost": 0.0696
+      },
+      {
+        "at": "2026-12-14 16:47",
+        "what": "foto cover.jpg tentativo 2",
+        "cost": 0.0683
+      },
+      {
+        "at": "2026-12-14 16:47",
+        "what": "foto cover.jpg tentativo 3",
+        "cost": 0.0688
+      },
+      {
+        "at": "2026-12-14 16:50",
+        "what": "video 20261214-1646 tentativo 1",
+        "cost": 0.3
+      },
+      {
+        "at": "2026-12-14 16:52",
+        "what": "video 20261214-1646 tentativo 2",
+        "cost": 0.3
       }
     ]
   }

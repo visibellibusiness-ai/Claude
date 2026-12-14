@@ -1,0 +1,55 @@
+[
+  {
+    "file": "cover_try1.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; right hand (holding bag strap): 5 fingers (4 curled plus thumb); left hand (relaxed at side): 5 fingers; feet in closed shoes, toes not visible",
+    "problems": [
+      "Readable text: the green shopfront fascia on the left shows faint but legible lettering (looks like '...SSERIE' / 'PATISSERIE'), which breaks the 'no readable text' requirement.",
+      "Readable text: the price labels in the pastry case show legible prices (e.g. '5,90') and small writing.",
+      "Small sign/plaque text on the building facade and a hanging shop sign in the left background are partly legible.",
+      "Lighting is soft overcast, not the planned golden-hour daylight. Warm tones appear only in the window reflection (minor deviation from the plan).",
+      "Pose is fairly frontal with the head turned to camera rather than a clear three-quarter stance (minor)."
+    ],
+    "ok": false
+  },
+  {
+    "file": "cover_try2.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; right hand (on bag strap): thumb and 4 curled fingers, plausible; left hand (by side): 5 relaxed fingers, plausible; feet in closed shoes, so no toes visible",
+    "problems": [
+      "A large gold sign letter (looks like an 'E') is visible at the top of the shopfront. It is partial shop-sign lettering, which goes against the 'no readable text or logos' requirement.",
+      "The small labels in front of the pastries carry printed text that looks semi-legible at full resolution. The plan called for no readable text.",
+      "The light is fairly flat and neutral rather than warm golden-hour light, and reflections on the glass are minimal (minor).",
+      "Identity looks consistent: black bob with bangs, similar eye shape, nose, lips and jaw. Her expression is slightly more posed and her makeup more defined than in the reference (minor)."
+    ],
+    "ok": false
+  },
+  {
+    "file": "cover_try3.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; right hand (on bag strap) 5 fingers (thumb plus 4 curled), left hand (hanging) 5 fingers; feet in closed pumps, toes not visible",
+    "problems": [
+      "Pastry price cards carry small pseudo-text that is not legible; harmless at Instagram size but worth a quick check",
+      "A small plaque on the stone facade above the green door is blurred and illegible, so it is fine",
+      "Lighting reads as soft daylight rather than strong golden hour, which is a minor deviation from the plan"
+    ],
+    "ok": true
+  },
+  {
+    "file": "reel.mp4 tentativo 1",
+    "counts": "0.3s: same face yes (matches reference: eye shape, nose, lips, jaw, black bob with wispy bangs); 1 person in focus, 2 arms, 2 legs. 1.3s: same face unsure/no (head turned to near-profile toward the window, so identity can't be confirmed; hair looks like a fuller, heavier, blunter bob than in the reference); 1 person in focus, 2 arms, 2 legs. 2.5s: same face unsure/no (eyes closed, face reads longer and softer, features less like the reference); 1 person in focus, 2 arms, 2 legs. 3.7s: same face yes; 1 person in focus, 2 arms, 2 legs. 4.8s: same face yes; 1 person in focus, 2 arms, 2 legs. Background pedestrians are small and out of focus in all frames.",
+    "problems": [
+      "At 1.3s her face is in near-profile, so identity can't be verified against the reference. Her bob also looks fuller and heavier, with blunter bangs, than in the reference and first frame (hair drift).",
+      "At 2.5s, with eyes closed, her face looks noticeably different: a longer, softer face shape and less defined features. It is not clearly the same woman, and per the rule, unsure means fail.",
+      "No other issues: limbs stay consistent, hands and feet are not deformed, nothing turns see-through, she is never cut at the waist, and there is no heavy warping."
+    ],
+    "ok": false
+  },
+  {
+    "file": "reel.mp4 tentativo 2",
+    "counts": "0.3 s: same face yes (eyes closed, smiling; features and bob with bangs match), 1 person in focus (2 distant blurred pedestrians), 2 arms, 2 legs | 1.3 s: same face unsure (head turned to profile toward the shop window; hair becomes a much fuller, heavier, longer blunt bob), 1 person in focus, 2 arms, 2 legs | 2.5 s: same face unsure (profile again, same enlarged bob as 1.3 s), 1 person in focus, 2 arms, 2 legs | 3.7 s: same face yes (frontal; bangs wispier than reference but features match), 1 person in focus, 2 arms, 2 legs | 4.8 s: same face yes (matches 3.7 s), 1 person in focus, 2 arms, 2 legs",
+    "problems": [
+      "Identity cannot be confirmed at 1.3 s and 2.5 s. The face is in near-profile and the features (eye shape, nose, jaw) cannot be reliably matched to the reference. Per the rule, unsure means ok=false.",
+      "The hairstyle morphs mid-clip. At 1.3 s and 2.5 s the bob is noticeably fuller, heavier and longer, with thick blunt bangs. At 0.3 s, 3.7 s and 4.8 s it is a sleeker, chin-length bob with wispy bangs. This inconsistency will be visible on playback.",
+      "No other issues found. Limbs stay consistent, hands and pumps are not deformed, clothing stays opaque, background pedestrians stay small and out of focus, the full figure is framed, and there is no heavy warping."
+    ],
+    "ok": false
+  }
+]
