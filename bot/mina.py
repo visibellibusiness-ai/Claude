@@ -1,0 +1,346 @@
+"""Mina, la persona AI di @you.didnot.know (decisione di Andrea del 14/12/2026, prova di un mese).
+
+Un post: idea (Claude) -> foto (FLUX 2 Pro edit con le due foto di riferimento) -> controllo
+(Claude guarda la foto intera e due metà a piena risoluzione) -> per i Reel, clip MiniMax H3 e
+controllo dei fotogrammi -> posts/pending_mina.json. La pubblicazione è un passo separato: nelle
+prime due settimane parte solo dopo l'ok di Andrea (config MINA_AUTO_FROM).
+
+Spesa fal: tetto mensile duro in bot/fal.py. Prima di iniziare un post si controlla che il costo
+previsto ci stia tutto, così non si paga una foto per poi fermarsi prima del video.
+
+Uso:
+    python -m bot.mina create [--format reel|carousel|auto]
+    python -m bot.mina publish
+"""
+import argparse
+import base64
+import io
+import json
+import subprocess
+from datetime import datetime, timezone
+from pathlib import Path
+
+import anthropic
+from PIL import Image
+
+from bot import config, fal
+
+ROOT = Path(__file__).resolve().parent.parent
+MINA = ROOT / "posts" / "mina"
+PENDING = ROOT / "posts" / "pending_mina.json"
+HISTORY = ROOT / "posts" / "history.json"
+REF = [MINA / "ref" / "face.jpg", MINA / "ref" / "figure.jpg"]
+
+REEL_SIZE = (1080, 1920)
+CAROUSEL_SIZE = (1080, 1350)
+CAROUSEL_SLIDES = 4
+REEL_SECONDS = 5
+MAX_TRIES = 3  # prima foto più due rifacimenti, poi il post salta
+
+PLAN_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "properties": {
+        "topic": {"type": "string"},
+        "place": {"type": "string"},
+        "outfit": {"type": "string"},
+        "moment": {"type": "string"},
+        "scene": {"type": "string"},
+        "motion": {"type": "string"},
+        "framings": {"type": "array", "items": {"type": "string"}},
+        "caption": {"type": "string"},
+        "hashtags": {"type": "array", "items": {"type": "string"}},
+        "alt_texts": {"type": "array", "items": {"type": "string"}},
+    },
+    "required": ["topic", "place", "outfit", "moment", "scene", "motion", "framings", "caption", "hashtags", "alt_texts"],
+}
+
+CHECK_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "properties": {
+        "counts": {"type": "string"},
+        "problems": {"type": "array", "items": {"type": "string"}},
+        "ok": {"type": "boolean"},
+    },
+    "required": ["counts", "problems", "ok"],
+}
+
+
+def _persona() -> dict:
+    return json.loads((MINA / "persona.json").read_text())
+
+
+def _history() -> list[dict]:
+    return json.loads(HISTORY.read_text()) if HISTORY.exists() else []
+
+
+def _claude(content: list, schema: dict, effort: str = "medium") -> dict:
+    r = anthropic.Anthropic().messages.create(
+        model=config.MODEL,
+        max_tokens=8000,
+        output_config={"effort": effort, "format": {"type": "json_schema", "schema": schema}},
+        messages=[{"role": "user", "content": content}],
+    )
+    if r.stop_reason != "end_turn":
+        raise RuntimeError(f"Risposta interrotta: {r.stop_reason}")
+    return json.loads(next(b.text for b in r.content if b.type == "text"))
+
+
+def _b64(im: Image.Image, side: int = 1400) -> dict:
+    im = im.convert("RGB")
+    im.thumbnail((side, side))
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=88)
+    return {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                        "data": base64.standard_b64encode(buf.getvalue()).decode()}}
+
+
+def estimate(fmt: str) -> float:
+    """Costo previsto del post con un rifacimento medio, per decidere se partire."""
+    one = fal.FLUX_PRICE_PER_MP * 4  # due o tre riferimenti più l'uscita: 3-4 megapixel (vedi fal.flux_edit)
+    if fmt == "reel":
+        return one * 2 + fal.VIDEO_PRICE_PER_S * REEL_SECONDS
+    return one * CAROUSEL_SLIDES * 1.5
+
+
+def plan(fmt: str) -> dict:
+    p = _persona()
+    past = [h for h in _history() if h.get("series") == "mina"][-30:]
+    used = "\n".join(f"- {h.get('topic')}" for h in past) or "(none yet: this is her first post)"
+    task = (
+        "a 5-second vertical Reel: one still first frame and one simple, slow movement (she turns her head, "
+        "smiles, adjusts her hair, takes one step). The camera stays still: no zoom, no pan."
+        if fmt == "reel" else
+        f"a photo carousel of {CAROUSEL_SLIDES} pictures from the same moment: same place, same outfit, "
+        "same light, different framings (full length, three-quarter, a detail of the place with her in it, "
+        "a candid half-length)."
+    )
+    prompt = (
+        f"You plan Instagram posts for {p['name']}, an AI-generated lifestyle creator (the account is labelled as AI).\n"
+        f"Who she is: {p['age']}, lives in {p['city']}. {p['personality']}.\n"
+        f"Her look (fixed, never change it): {p['look']}.\n"
+        f"Places she uses (pick one, or a very similar everyday Paris place; famous monuments only as: "
+        f"{', '.join(p['landmarks_ok'])}):\n- " + "\n- ".join(p["places"]) + "\n"
+        f"Her wardrobe (pick one or a close variation):\n- " + "\n- ".join(p["wardrobe"]) + "\n"
+        f"Hard rules for the picture: {'; '.join(p['rules'])}.\n\n"
+        f"Recent posts, do not repeat place plus outfit plus idea:\n{used}\n\n"
+        f"Plan {task}\n\n"
+        "Fields:\n"
+        "- topic: 4 to 8 words that name this post (for the history).\n"
+        "- scene: one paragraph for the image model describing the first picture: place, her pose, outfit, "
+        "light (prefer golden hour or soft daylight), camera height and lens, framing that shows her whole "
+        "figure or at least to the knees. Do not describe her face or body beyond the outfit: the reference "
+        "photos fix them.\n"
+        "- motion: for a Reel, one or two sentences on the single movement and the quiet city sound; "
+        "say 'static camera, no zoom, no speech, no music, no text'. For a carousel, an empty string.\n"
+        f"- framings: for a carousel, exactly {CAROUSEL_SLIDES} short framing notes in order; for a Reel, an empty list.\n"
+        "- caption: English, first person, in her voice, one to three short lines, a small funny or tender "
+        "observation about the moment. No questions to the audience, no 'comment below', no emojis spam "
+        "(at most one), never mention being AI or a model.\n"
+        "- hashtags: 3 to 5, lower case, relevant (Paris, the place, the style), without '#'.\n"
+        "- alt_texts: one plain description per picture (one for a Reel)."
+    )
+    return _claude([{"type": "text", "text": prompt}], PLAN_SCHEMA, "high")
+
+
+def _image_prompt(scene: str) -> str:
+    return (
+        "Photorealistic Instagram lifestyle photo. The woman is the same person as in the reference images: "
+        "same face, same black bob with straight bangs, same skin tone and same tall long-legged figure. "
+        f"{scene} Opaque fabric, natural skin texture, realistic hands with five fingers, both feet natural. "
+        "No other identifiable people, no text, no logos, no watermark."
+    )
+
+
+def check_image(path: Path, plan_: dict) -> dict:
+    """Tre passaggi di anatomia (regola di Andrea del 21/11/2026) in una sola chiamata: intera,
+    metà alta e metà bassa a piena risoluzione, più il volto di riferimento per l'identità."""
+    im = Image.open(path).convert("RGB")
+    w, h = im.size
+    content = [
+        {"type": "text", "text": "Reference face of the persona:"}, _b64(Image.open(REF[0]), 800),
+        {"type": "text", "text": "Generated picture, whole:"}, _b64(im),
+        {"type": "text", "text": "Top half at full resolution:"}, _b64(im.crop((0, 0, w, h // 2 + 40)), 1600),
+        {"type": "text", "text": "Bottom half at full resolution:"}, _b64(im.crop((0, h // 2 - 40, w, h)), 1600),
+        {"type": "text", "text": (
+            f"Planned scene: {plan_['scene']}\n\n"
+            "You are a strict photo editor checking an AI-generated picture before it goes on Instagram. "
+            "In 'counts' write: number of people in focus, arms, legs, fingers on each visible hand, toes if feet are bare. "
+            "List every problem in 'problems'. Set ok=false if ANY of these is true: more or fewer than one main person; "
+            "a limb missing, extra or merged; a hand with wrong fingers; deformed feet or shoes; the face clearly not the "
+            "same woman as the reference (hair must be a black bob with bangs); see-through or sheer fabric, visible "
+            "underwear, nudity; framing centred on chest or bottom; visible underarm hair; readable text or a brand logo; "
+            "a famous monument that is clearly wrong or distorted; melted or warped objects; a second copy of her; "
+            "plastic-looking skin. Small harmless imperfections in the far background are fine."
+        )},
+    ]
+    return _claude(content, CHECK_SCHEMA, "medium")
+
+
+def make_photo(scene: str, size: tuple[int, int], out: Path, plan_: dict, extra_refs: list[Path] | None = None,
+               log: list | None = None) -> Path:
+    for attempt in range(1, MAX_TRIES + 1):
+        target = out.with_name(f"{out.stem}_try{attempt}{out.suffix}")
+        try:
+            fal.flux_edit(_image_prompt(scene), REF + (extra_refs or []), size[0], size[1], target,
+                          f"foto {out.name} tentativo {attempt}")
+        except fal.BudgetExceeded:
+            raise
+        except ValueError as e:  # rifiuto del filtro o nessuna immagine: conta come tentativo
+            (log if log is not None else []).append({"file": target.name, "error": str(e)[:300]})
+            print(f"::warning::{e}")
+            continue
+        verdict = check_image(target, plan_)
+        (log if log is not None else []).append({"file": target.name, **verdict})
+        print(f"Controllo {target.name}: {'OK' if verdict['ok'] else 'NO'} | {verdict['counts']} | {verdict['problems']}")
+        if verdict["ok"]:
+            target.rename(out)
+            return out
+        target.unlink(missing_ok=True)
+    raise RuntimeError(f"{out.name}: nessuna foto passa il controllo dopo {MAX_TRIES} tentativi")
+
+
+def _frames(video: Path, times: list[float]) -> list[Image.Image]:
+    import imageio_ffmpeg
+
+    ff = imageio_ffmpeg.get_ffmpeg_exe()
+    out = []
+    for t in times:
+        raw = subprocess.run([ff, "-v", "error", "-ss", str(t), "-i", str(video), "-frames:v", "1", "-f", "image2pipe",
+                              "-vcodec", "mjpeg", "-"], capture_output=True, check=True).stdout
+        out.append(Image.open(io.BytesIO(raw)))
+    return out
+
+
+def check_video(video: Path, first: Path) -> dict:
+    frames = _frames(video, [0.6, 2.5, 4.4])
+    content = [{"type": "text", "text": "Approved first frame:"}, _b64(Image.open(first), 1000)]
+    for i, f in enumerate(frames):
+        content += [{"type": "text", "text": f"Frame {i + 1} of the clip:"}, _b64(f, 1000)]
+    content.append({"type": "text", "text": (
+        "Check this AI clip before Instagram. In 'counts' write people, arms and legs seen in each frame. ok=false if: "
+        "the face changes into a different woman or melts; limbs appear, vanish or merge; hands or feet deform; "
+        "clothes become see-through; a second person appears in focus; the camera zooms in so much that her figure is cut "
+        "at the waist; heavy warping of the background. Small natural motion blur is fine."
+    )})
+    return _claude(content, CHECK_SCHEMA, "medium")
+
+
+def create(fmt: str = "auto") -> None:
+    if PENDING.exists():
+        print("C'è già un post di Mina in attesa di pubblicazione: non ne creo un altro.")
+        return
+    if fmt == "auto":
+        fmt = "carousel" if datetime.now(timezone.utc).weekday() == 2 else "reel"
+    need = estimate(fmt)
+    if fal.spent() + need > fal.MONTHLY_CAP:
+        print(f"::warning::Spesa fal del mese {fal.spent():.2f} $: un {fmt} (circa {need:.2f} $) supererebbe il tetto "
+              f"di {fal.MONTHLY_CAP:.2f} $. Post saltato.")
+        return
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M")
+    out_dir = MINA / "posts" / stamp
+    out_dir.mkdir(parents=True, exist_ok=True)
+    p = plan(fmt)
+    (out_dir / "plan.json").write_text(json.dumps(p, ensure_ascii=False, indent=2))
+    checks: list = []
+    try:
+        if fmt == "reel":
+            first = make_photo(p["scene"], REEL_SIZE, out_dir / "cover.jpg", p, log=checks)
+            video = out_dir / "reel.mp4"
+            for attempt in (1, 2):
+                fal.video(p["motion"], first, REEL_SECONDS, video, f"video {stamp} tentativo {attempt}")
+                v = check_video(video, first)
+                checks.append({"file": f"reel.mp4 tentativo {attempt}", **v})
+                print(f"Controllo video: {'OK' if v['ok'] else 'NO'} | {v['problems']}")
+                if v["ok"]:
+                    break
+                video.unlink(missing_ok=True)
+            else:
+                raise RuntimeError("Il video non passa il controllo dopo 2 tentativi")
+            images = [first]
+        else:
+            images = []
+            for i, framing in enumerate(p["framings"][:CAROUSEL_SLIDES]):
+                scene = p["scene"] if i == 0 else f"{p['scene']} This picture: {framing}. Same outfit, place and light as the third reference image."
+                extra = [images[0]] if images else None
+                images.append(make_photo(scene, CAROUSEL_SIZE, out_dir / f"slide{i + 1}.jpg", p, extra, checks))
+    finally:
+        (out_dir / "checks.json").write_text(json.dumps(checks, ensure_ascii=False, indent=2))
+    tags = " ".join("#" + t.lstrip("#").replace(" ", "") for t in p["hashtags"][: config.MAX_HASHTAGS])
+    pending = {
+        "series": "mina",
+        "date": stamp,
+        "format": fmt,
+        "topic": p["topic"],
+        "caption": f"{p['caption'].strip()}\n\n{tags}",
+        "images": [img.relative_to(ROOT).as_posix() for img in images],
+        "video": (out_dir / "reel.mp4").relative_to(ROOT).as_posix() if fmt == "reel" else None,
+        "alt_texts": p["alt_texts"],
+        "ai": True,
+        "cost_month_so_far": round(fal.spent(), 2),
+    }
+    PENDING.write_text(json.dumps(pending, ensure_ascii=False, indent=2))
+    print(f"Post di Mina pronto ({fmt}): {pending['images']} | spesa fal del mese {fal.spent():.2f} $")
+
+
+def _check_public(url: str, tries: int = 6, wait: int = 10) -> None:
+    """Come bot.main._check_public, senza importare bot.main (che carica i moduli pesanti dei fatti)."""
+    import time
+
+    import requests
+
+    status = None
+    for i in range(tries):
+        try:
+            status = requests.head(url, timeout=30, allow_redirects=True).status_code
+            if status == 200:
+                return
+        except requests.RequestException as e:
+            status = str(e)
+        time.sleep(wait)
+    raise RuntimeError(f"File non raggiungibile ({status}): {url}. Non lo mando a Instagram.")
+
+
+def publish() -> None:
+    import os
+
+    from bot.publish import publish_carousel, publish_reel
+
+    if not PENDING.exists():
+        print("Nessun post di Mina in attesa")
+        return
+    pend = json.loads(PENDING.read_text())
+    base = os.environ["MEDIA_BASE_URL"].rstrip("/")
+    if pend["format"] == "reel":
+        url = f"{base}/{pend['video']}"
+        _check_public(url)
+        media_id, _ = publish_reel(url, pend["caption"], False, True, f"{base}/{pend['images'][0]}", [])
+    else:
+        media_id = publish_carousel([f"{base}/{p}" for p in pend["images"]], pend["caption"], True)
+    history = _history()
+    history.append({
+        "date": pend["date"], "series": "mina", "topic": pend["topic"], "format": pend["format"], "trial": False,
+        "music": None, "category": "mina", "hook": pend["caption"].split("\n")[0][:120], "slides": [],
+        "variant": None, "tags": [], "design": "mina", "media_id": media_id,
+    })
+    HISTORY.write_text(json.dumps(history, ensure_ascii=False, indent=2))
+    PENDING.unlink()
+    print(f"Pubblicato post di Mina ({pend['format']}): media_id={media_id}")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("command", choices=["create", "publish", "spend"])
+    ap.add_argument("--format", choices=["reel", "carousel", "auto"], default="auto")
+    a = ap.parse_args()
+    if a.command == "create":
+        create(a.format)
+    elif a.command == "publish":
+        publish()
+    else:
+        print(f"Spesa fal {datetime.now(timezone.utc):%Y-%m}: {fal.spent():.2f} $ su {fal.MONTHLY_CAP:.2f} $")
+
+
+if __name__ == "__main__":
+    main()

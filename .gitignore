@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 posts/**/*.mp4
 posts/**/*.wav
+# i video di Mina restano nel repo: la pubblicazione avviene in un giro diverso da quello che li crea
+!posts/mina/**/*.mp4

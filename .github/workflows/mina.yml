@@ -1,0 +1,77 @@
+name: Mina post
+
+# Persona AI Mina (decisione di Andrea del 14/12/2026, prova di un mese, spesa fal sotto 10 $ al mese).
+# Per ora solo a mano: "create" prepara il post e lo salva nel repo, "publish" lo pubblica.
+# Nelle prime due settimane si pubblica solo dopo l'ok di Andrea. La programmazione (3 a settimana)
+# si aggiunge dopo la prova a vuoto approvata.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "create = prepara il post, publish = pubblica quello in attesa"
+        type: choice
+        options: [create, publish]
+        default: create
+      format:
+        description: "Solo per create"
+        type: choice
+        options: [auto, reel, carousel]
+        default: auto
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-post
+  cancel-in-progress: false
+
+jobs:
+  mina:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Controlla le chiavi
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          if [ "${{ inputs.action }}" = "create" ]; then need="ANTHROPIC_API_KEY FAL_KEY"; else need="IG_USER_ID IG_ACCESS_TOKEN"; fi
+          for k in $need; do
+            if [ -z "${!k}" ]; then echo "::error::Manca il secret $k"; exit 1; fi
+          done
+
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Installa il minimo
+        run: pip install "anthropic>=0.70" "requests>=2.31" "pillow>=10.0" "imageio-ffmpeg>=0.5"
+
+      - name: Prepara il post
+        if: inputs.action == 'create'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+        run: python -m bot.mina create --format ${{ inputs.format }}
+
+      - name: Pubblica il post in attesa
+        if: inputs.action == 'publish'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
+        run: python -m bot.mina publish
+
+      # sempre, anche se un passo fallisce: la spesa registrata in posts/mina/spend.json non va persa
+      - name: Salva post, controlli e spesa nel repo
+        if: always()
+        run: |
+          git config user.name "instagram-bot"
+          git config user.email "instagram-bot@users.noreply.github.com"
+          git add -A posts
+          git diff --cached --quiet || git commit -m "Mina: ${{ inputs.action }}"
+          git push
