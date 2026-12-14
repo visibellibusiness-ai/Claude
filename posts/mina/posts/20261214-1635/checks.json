@@ -1,0 +1,20 @@
+[
+  {
+    "file": "cover_try1.jpg",
+    "counts": "1 person in focus (two tiny blurred figures on a far boat in the background); 2 arms; 2 legs; right hand resting on the book: 5 fingers (thumb partly hidden); left hand at her side: 5 fingers, curled, with a ring; feet in shoes, no toes visible",
+    "problems": [
+      "The bookseller boxes are closed and stacked rather than open along the parapet with books and prints inside, which deviates from the plan",
+      "The shoes are high pointed pumps rather than the planned simple low heels",
+      "The book spine carries gold lettering; it is blurred and not legible, but worth a check",
+      "A plastic bag is cut off at the right edge and a small ring or coin lies on the ground; both are minor clutter",
+      "The camera angle reads slightly higher than waist height; minor"
+    ],
+    "ok": true
+  },
+  {
+    "file": "reel.mp4 tentativo 1",
+    "counts": "Frame 1: 1 person, 2 arms, 2 legs. Frame 2: 1 person in focus, 2 arms, 2 legs; the distant boat figure is tiny and out of focus. Frame 3: 1 person, 2 arms, 2 legs. Minor notes: in frame 3 the wind lifts her bangs and hair and flares the coat; the small background boat drifts out of view. Both read as natural motion.",
+    "problems": [],
+    "ok": true
+  }
+]
