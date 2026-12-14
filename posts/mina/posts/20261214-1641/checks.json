@@ -1,0 +1,43 @@
+[
+  {
+    "file": "cover_try1.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; right hand (holding cup): 5 fingers, partly overlapping on the handle; left hand (on saucer): 5 fingers; feet in boots, so no toes visible",
+    "problems": [
+      "Deformed or duplicated footwear: beneath the raised crossed-leg boot there is an extra black shoe- or boot-sole shape lying on the pavement next to the table base. It reads as a third shoe or a melted object.",
+      "The crossed-leg boot at left is tangled with the leg of the foreground wicker chair and the table base, giving confusing, partly merged geometry.",
+      "The raised foot's position looks off: the boot appears to hang low and close to the ground rather than lifted naturally from the crossed knee.",
+      "The face is broadly similar (black bob with bangs, similar eyes and lips) but looks somewhat older and more mature than about 29, and the jaw looks a little stronger. The match is not fully certain.",
+      "Minor: the right-hand fingers wrapped around the cup handle are slightly ambiguous."
+    ],
+    "ok": false
+  },
+  {
+    "file": "cover_try2.jpg",
+    "counts": "1 person in focus; 2 arms; 2 legs; right hand (holding raised cup) 5 fingers; left hand (on saucer) 5 fingers, partly foreshortened; feet in boots, no toes visible",
+    "problems": [
+      "Readable text on the awning ('E& SAIT'); the plan required no readable text",
+      "A strange warped dark metal object lies on the cobblestones at bottom right, looking like a melted shoe or sculpted table base. This is a melted or warped object.",
+      "There are two espresso cups: one raised in her hand and a second full cup on the saucer. This is a logical duplication.",
+      "The dress is a very short mini rather than knee-length, with most of the thighs exposed. This does not match the planned outfit.",
+      "Face does not clearly match the reference. She looks noticeably older than about 29, with a different face shape, fuller cheeks and jaw, and heavier makeup, so identity is uncertain.",
+      "Skin is overly smoothed and airbrushed, with a slightly plastic look on the face and legs.",
+      "The bob is longer and has a different shape from the reference's chin-length bob, though it is still a black bob with bangs.",
+      "Framing is not centred on her face and cup. The full-length crop puts the visual centre around her lap and crossed legs."
+    ],
+    "ok": false
+  },
+  {
+    "file": "cover_try3.jpg",
+    "counts": "1 person in focus; 2 arms (left hand hidden by the coat and table); 2 legs, crossed; right hand shows 5 fingers holding the cup, left hand not visible; no bare feet (black ankle boots)",
+    "problems": [
+      "Leg anatomy is implausible: the legs are crossed at the knee yet both boots are planted flat on the ground side by side, so the crossed legs read as tangled or merged.",
+      "Legs look overly muscular and veiny with rough, aged-looking skin, inconsistent with a woman of about 29.",
+      "The face looks somewhat older and more angular than the reference; it is not clearly the same woman. Bob and bangs match, but per the rule, unsure means fail.",
+      "Frame is centred on the lap and thighs rather than on her face and the cup, as the plan requires.",
+      "Her free hand is not resting on the table as planned; it is hidden, and the cup is held in the air.",
+      "No dark awning in the background as planned.",
+      "Face skin looks slightly airbrushed or retouched."
+    ],
+    "ok": false
+  }
+]

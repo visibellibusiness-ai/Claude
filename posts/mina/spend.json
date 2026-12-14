@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 3.42,
+    "total": 3.78,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -16,6 +16,21 @@
         "at": "2026-12-14 16:38",
         "what": "video 20261214-1635 tentativo 1",
         "cost": 0.3
+      },
+      {
+        "at": "2026-12-14 16:42",
+        "what": "foto cover.jpg tentativo 1",
+        "cost": 0.12
+      },
+      {
+        "at": "2026-12-14 16:42",
+        "what": "foto cover.jpg tentativo 2",
+        "cost": 0.12
+      },
+      {
+        "at": "2026-12-14 16:43",
+        "what": "foto cover.jpg tentativo 3",
+        "cost": 0.12
       }
     ]
   }
