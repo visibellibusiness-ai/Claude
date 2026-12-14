@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 6.4539,
+    "total": 6.6552,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -141,6 +141,11 @@
         "at": "2026-12-14 18:25",
         "what": "campione C2 pi\u00f9 provocante (Nano Banana 3, costo letto nella risposta)",
         "cost": 0.0686
+      },
+      {
+        "at": "2026-12-14 18:40",
+        "what": "3 proposte persona est europea (Nano Banana 3, costo letto nella risposta)",
+        "cost": 0.2013
       }
     ]
   }
