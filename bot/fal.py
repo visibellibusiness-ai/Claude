@@ -123,12 +123,13 @@ def flux_edit(prompt: str, refs: list[Path], width: int, height: int, out: Path,
 
 
 def video(prompt: str, image: Path, seconds: int, out: Path, what: str) -> Path:
-    """Clip MiniMax H3 768P dalla foto approvata (primo fotogramma)."""
+    """Clip MiniMax H3 768P dalla foto approvata. La stessa foto è anche l'ultimo fotogramma: tiene
+    fermo il volto (prova del 14/12/2026: senza, a fine clip era diventata un'altra donna)."""
     cost = VIDEO_PRICE_PER_S * seconds
     _guard(cost, what)
     uri, _ = data_uri(image, 1920)
     try:
-        r = _run(VIDEO, {"prompt": prompt, "image_url": uri, "duration": seconds, "resolution": "768P",
+        r = _run(VIDEO, {"prompt": prompt, "image_url": uri, "end_image_url": uri, "duration": seconds, "resolution": "768P",
                          "enable_safety_checker": True, "prompt_expansion_mode": "fast"}, max_wait=900)
     finally:
         _record(cost, what)

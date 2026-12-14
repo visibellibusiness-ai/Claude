@@ -109,8 +109,10 @@ def plan(fmt: str) -> dict:
     past = [h for h in _history() if h.get("series") == "mina"][-30:]
     used = "\n".join(f"- {h.get('topic')}" for h in past) or "(none yet: this is her first post)"
     task = (
-        "a 5-second vertical Reel: one still first frame and one simple, slow movement (she turns her head, "
-        "smiles, adjusts her hair, takes one step). The camera stays still: no zoom, no pan."
+        "a 5-second vertical Reel: one still first frame and one small, slow movement that ends back in the same "
+        "pose (she looks up and smiles, blinks, tucks her hair, glances at something and back). Her face stays "
+        "turned towards the camera or in the same three-quarter view, no turning away, no strong wind. "
+        "The camera stays still: no zoom, no pan."
         if fmt == "reel" else
         f"a photo carousel of {CAROUSEL_SLIDES} pictures from the same moment: same place, same outfit, "
         "same light, different framings (full length, three-quarter, a detail of the place with her in it, "
@@ -146,8 +148,10 @@ def plan(fmt: str) -> dict:
 
 def _image_prompt(scene: str) -> str:
     return (
-        "Photorealistic Instagram lifestyle photo. The woman is the same person as in the reference images: "
-        "same face, same black bob with straight bangs, same skin tone and same tall long-legged figure. "
+        "Photorealistic Instagram lifestyle photo. The woman is exactly the same person as in the reference images: "
+        "her face is identical to the first reference image (same eye shape, nose, lips, jawline, same age, about 29, "
+        "same polished glam make-up) and she has the same black glossy bob with straight bangs; her body is identical "
+        "to the second reference image (very tall runway-model figure, exceptionally long legs). "
         f"{scene} Opaque fabric, natural skin texture, realistic hands with five fingers, both feet natural. "
         "No other identifiable people, no text, no logos, no watermark."
     )
@@ -170,7 +174,8 @@ def check_image(path: Path, plan_: dict) -> dict:
             "List every problem in 'problems'. Set ok=false if ANY of these is true: more or fewer than one main person; "
             "a limb missing, extra or merged; a hand with wrong fingers; deformed feet or shoes; the face clearly not the "
             "same woman as the reference (hair must be a black bob with bangs); see-through or sheer fabric, visible "
-            "underwear, nudity; framing centred on chest or bottom; visible underarm hair; readable text or a brand logo; "
+            "underwear, nudity; the face not clearly the same woman as the reference (same age about 29, same eye shape, "
+            "nose, lips and jaw: if unsure, ok=false); framing centred on chest or bottom; visible underarm hair; readable text or a brand logo; "
             "a famous monument that is clearly wrong or distorted; melted or warped objects; a second copy of her; "
             "plastic-looking skin. Small harmless imperfections in the far background are fine."
         )},
@@ -214,17 +219,24 @@ def _frames(video: Path, times: list[float]) -> list[Image.Image]:
 
 
 def check_video(video: Path, first: Path) -> dict:
-    frames = _frames(video, [0.6, 2.5, 4.4])
-    content = [{"type": "text", "text": "Approved first frame:"}, _b64(Image.open(first), 1000)]
-    for i, f in enumerate(frames):
-        content += [{"type": "text", "text": f"Frame {i + 1} of the clip:"}, _b64(f, 1000)]
+    """Cinque fotogrammi interi più il ritaglio alto (volto) a piena risoluzione, confrontati con il
+    volto di riferimento: la prova del 14/12/2026 è passata con il volto cambiato a fine clip."""
+    times = [0.3, 1.3, 2.5, 3.7, 4.8]
+    frames = _frames(video, times)
+    content = [{"type": "text", "text": "Reference face of the persona:"}, _b64(Image.open(REF[0]), 800),
+               {"type": "text", "text": "Approved first frame:"}, _b64(Image.open(first), 1000)]
+    for t, f in zip(times, frames):
+        w, h = f.size
+        content += [{"type": "text", "text": f"Clip at {t} s, whole frame:"}, _b64(f, 900),
+                    {"type": "text", "text": f"Clip at {t} s, top part at full resolution (face):"}, _b64(f.crop((0, 0, w, int(h * 0.45))), 1200)]
     content.append({"type": "text", "text": (
-        "Check this AI clip before Instagram. In 'counts' write people, arms and legs seen in each frame. ok=false if: "
-        "the face changes into a different woman or melts; limbs appear, vanish or merge; hands or feet deform; "
-        "clothes become see-through; a second person appears in focus; the camera zooms in so much that her figure is cut "
-        "at the waist; heavy warping of the background. Small natural motion blur is fine."
+        "Check this AI clip before Instagram. First compare the face in EVERY frame with the reference face: same woman, "
+        "same age (about 29), same eye shape, nose, lips and jaw, same black bob with bangs. If in any frame she looks older, "
+        "thinner-faced, or like a different woman, ok=false; if you are unsure, ok=false. In 'counts' write, for each time, "
+        "'same face yes/no' plus people, arms and legs. Also ok=false if: limbs appear, vanish or merge; hands or feet deform; "
+        "clothes become see-through; a second person appears in focus; her figure gets cut at the waist; heavy warping."
     )})
-    return _claude(content, CHECK_SCHEMA, "medium")
+    return _claude(content, CHECK_SCHEMA, "high")
 
 
 def create(fmt: str = "auto", dry: bool = False) -> None:
@@ -250,7 +262,9 @@ def create(fmt: str = "auto", dry: bool = False) -> None:
             first = make_photo(p["scene"], REEL_SIZE, out_dir / "cover.jpg", p, log=checks)
             video = out_dir / "reel.mp4"
             for attempt in (1, 2):
-                fal.video(p["motion"], first, REEL_SECONDS, video, f"video {stamp} tentativo {attempt}")
+                motion = (f"{p['motion']} She remains exactly the same woman from the first to the last frame: same face, "
+                          "same age, same hair. Subtle natural movement only.")
+                fal.video(motion, first, REEL_SECONDS, video, f"video {stamp} tentativo {attempt}")
                 v = check_video(video, first)
                 checks.append({"file": f"reel.mp4 tentativo {attempt}", **v})
                 print(f"Controllo video: {'OK' if v['ok'] else 'NO'} | {v['problems']}")
