@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 6.8633,
+    "total": 7.0011,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -156,6 +156,11 @@
         "at": "2026-12-14 19:20",
         "what": "persona castana pi\u00f9 magra (Nano Banana 3 edit, costo letto nella risposta)",
         "cost": 0.0704
+      },
+      {
+        "at": "2026-12-14 20:00",
+        "what": "2 campioni resort castana senza costume (Nano Banana 3, costo letto nella risposta)",
+        "cost": 0.1378
       }
     ]
   }
