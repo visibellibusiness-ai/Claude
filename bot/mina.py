@@ -164,6 +164,8 @@ def _image_prompt(scene: str) -> str:
         f"her face is identical to the first reference image (same eye shape, nose, lips, jawline, same age, about {p['age']}, "
         f"same bronzed glam make-up) and she has {p['hair']}; her body is identical "
         f"to the second reference image ({p['body']}). "
+        # dal 14/12/2026 la figura di riferimento è in bikini: il vestito si prende solo dalla scena
+        "Take only her body from the second reference image, never her clothes: she wears only the outfit described here. "
         f"{scene} Opaque fabric, natural skin texture, realistic hands with five fingers, both feet natural. "
         "No other identifiable people, no text, no logos, no watermark."
     )
