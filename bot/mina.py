@@ -36,6 +36,7 @@ CAROUSEL_ASPECT = "4:5"
 CAROUSEL_SLIDES = 4
 REEL_SECONDS = 5
 MAX_TRIES = 3  # prima foto più due rifacimenti, poi il post salta
+ALTS: dict = {}  # testo alternativo scritto guardando la foto vera, per nome del file
 
 PLAN_SCHEMA = {
     "type": "object",
@@ -62,8 +63,9 @@ CHECK_SCHEMA = {
         "counts": {"type": "string"},
         "problems": {"type": "array", "items": {"type": "string"}},
         "ok": {"type": "boolean"},
+        "alt": {"type": "string"},
     },
-    "required": ["counts", "problems", "ok"],
+    "required": ["counts", "problems", "ok", "alt"],
 }
 
 
@@ -179,14 +181,26 @@ def check_image(path: Path, plan_: dict) -> dict:
             "underwear, nudity; the face not clearly the same woman as the reference (same age about 29, same eye shape, "
             "nose, lips and jaw: if unsure, ok=false); framing centred on chest or bottom; visible underarm hair; readable text or a brand logo; "
             "a famous monument that is clearly wrong or distorted; melted or warped objects; a second copy of her; "
-            "plastic-looking skin. Small harmless imperfections in the far background are fine."
+            "plastic-looking skin. Small harmless imperfections in the far background are fine. "
+            "In 'alt' write one plain sentence describing what this picture really shows (for blind users; no 'image of')."
         )},
     ]
     return _claude(content, CHECK_SCHEMA, "medium")
 
 
+MIN_DIFF = 8.0  # prova del 14/12/2026: due slide quasi uguali davano 2,1, quelle diverse da 13,8 in su
+
+
+def _diff(a: Path, b: Path) -> float:
+    """Quanto due foto sono diverse: media della differenza in grigio a 48x60 (0 = identiche)."""
+    import numpy as np
+
+    x = [np.asarray(Image.open(p).convert("L").resize((48, 60)), dtype=float) for p in (a, b)]
+    return float(np.abs(x[0] - x[1]).mean())
+
+
 def make_photo(scene: str, aspect: str, out: Path, plan_: dict, extra_refs: list[Path] | None = None,
-               log: list | None = None) -> Path:
+               log: list | None = None, avoid: list[Path] | None = None) -> Path:
     for attempt in range(1, MAX_TRIES + 1):
         target = out.with_name(f"{out.stem}_try{attempt}{out.suffix}")
         try:
@@ -198,11 +212,18 @@ def make_photo(scene: str, aspect: str, out: Path, plan_: dict, extra_refs: list
             (log if log is not None else []).append({"file": target.name, "error": str(e)[:300]})
             print(f"::warning::{e}")
             continue
+        same = [round(_diff(target, a), 1) for a in (avoid or [])]
+        if same and min(same) < MIN_DIFF:
+            (log if log is not None else []).append({"file": target.name, "ok": False, "problems": [f"quasi uguale a una slide precedente (differenza {min(same)})"]})
+            print(f"Controllo {target.name}: NO | quasi uguale a una slide precedente (differenza {min(same)})")
+            target.unlink(missing_ok=True)
+            continue
         verdict = check_image(target, {**plan_, "scene": scene})  # ogni slide con la sua inquadratura
         (log if log is not None else []).append({"file": target.name, **verdict})
         print(f"Controllo {target.name}: {'OK' if verdict['ok'] else 'NO'} | {verdict['counts']} | {verdict['problems']}")
         if verdict["ok"]:
             target.rename(out)
+            ALTS[out.name] = verdict.get("alt", "")
             return out
         target.unlink(missing_ok=True)
     raise RuntimeError(f"{out.name}: nessuna foto passa il controllo dopo {MAX_TRIES} tentativi")
@@ -236,7 +257,8 @@ def check_video(video: Path, first: Path) -> dict:
         "same age (about 29), same eye shape, nose, lips and jaw, same black bob with bangs. If in any frame she looks older, "
         "thinner-faced, or like a different woman, ok=false; if you are unsure, ok=false. In 'counts' write, for each time, "
         "'same face yes/no' plus people, arms and legs. Also ok=false if: limbs appear, vanish or merge; hands or feet deform; "
-        "clothes become see-through; a second person appears in focus; her figure gets cut at the waist; heavy warping."
+        "clothes become see-through; a second person appears in focus; her figure gets cut at the waist; heavy warping. "
+        "In 'alt' write one plain sentence describing the clip."
     )})
     return _claude(content, CHECK_SCHEMA, "high")
 
@@ -282,9 +304,12 @@ def create(fmt: str = "auto", dry: bool = False) -> None:
         else:
             images = []
             for i, framing in enumerate(p["framings"][:CAROUSEL_SLIDES]):
-                scene = p["scene"] if i == 0 else f"{p['scene']} This picture: {framing}. Same outfit, place and light as the third reference image."
+                scene = p["scene"] if i == 0 else (
+                    f"{p['scene']} THIS picture is a different shot of the same moment: {framing}. Use the third reference "
+                    "image only for her outfit and the place; the camera position, distance and her pose must be clearly "
+                    "different from it.")
                 extra = [images[0]] if images else None
-                images.append(make_photo(scene, CAROUSEL_ASPECT, out_dir / f"slide{i + 1}.jpg", p, extra, checks))
+                images.append(make_photo(scene, CAROUSEL_ASPECT, out_dir / f"slide{i + 1}.jpg", p, extra, checks, avoid=images))
     finally:
         (out_dir / "checks.json").write_text(json.dumps(checks, ensure_ascii=False, indent=2))
     tags = " ".join("#" + t.lstrip("#").replace(" ", "") for t in p["hashtags"][: config.MAX_HASHTAGS])
@@ -296,7 +321,7 @@ def create(fmt: str = "auto", dry: bool = False) -> None:
         "caption": f"{p['caption'].strip()}\n\n{tags}",
         "images": [img.relative_to(ROOT).as_posix() for img in images],
         "video": (out_dir / "reel.mp4").relative_to(ROOT).as_posix() if fmt == "reel" else None,
-        "alt_texts": p["alt_texts"],
+        "alt_texts": [ALTS.get(Path(img).name) or a for img, a in zip(images, p["alt_texts"] + [""] * len(images))],
         "ai": True,
         "cost_month_so_far": round(fal.spent(), 2),
     }
