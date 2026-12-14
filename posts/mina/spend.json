@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 7.4195,
+    "total": 8.0995,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -186,6 +186,11 @@
         "at": "2026-12-14 21:25",
         "what": "Mila in bikini foderato (Nano Banana 3, costo letto nella risposta)",
         "cost": 0.0718
+      },
+      {
+        "at": "2026-12-14 18:54",
+        "what": "Reel di prova (giro 49365801802): 1 copertina + 2 video da 5 s scartati dal controllo; registro del bot perso per push rifiutato, importo di listino del bot (0,08 + 2 x 0,30)",
+        "cost": 0.68
       }
     ]
   }

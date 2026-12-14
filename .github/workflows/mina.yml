@@ -78,4 +78,14 @@ jobs:
           git config user.email "instagram-bot@users.noreply.github.com"
           git add -A posts
           git diff --cached --quiet || git commit -m "Mina: ${{ inputs.action }}"
-          git push
+          # il ramo può essere cambiato durante il giro (prova del 14/12/2026: push rifiutato e file persi)
+          if ! git push; then
+            if git pull --rebase origin "${{ github.ref_name }}" && git push; then
+              echo "Salvato dopo aver ripreso le modifiche nuove del ramo"
+            else
+              git rebase --abort 2>/dev/null || true
+              b="mina-salvataggio-${{ github.run_id }}"
+              git push origin "HEAD:refs/heads/$b"
+              echo "::warning::Conflitto sul ramo: post, controlli e spesa salvati nel ramo $b"
+            fi
+          fi

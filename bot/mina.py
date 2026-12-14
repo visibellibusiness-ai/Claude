@@ -116,7 +116,9 @@ def plan(fmt: str) -> dict:
     used = "\n".join(made) or "(none yet: this is her first post)"
     task = (
         "a 5-second vertical Reel: one still first frame where she faces the camera, and one tiny movement: "
-        "she slowly breaks into a smile, blinks, or touches her bag strap or hair. She never turns her head away, "
+        # prova del 14/12/2026: il sorriso largo cambia il volto e il controllo scarta il video
+        "she gently touches her hair or adjusts a strap, keeping a calm, soft closed-lip expression with her eyes open. "
+        "She never turns her head away, "
         "never looks sideways, no walking, no wind. The camera stays still: no zoom, no pan."
         if fmt == "reel" else
         f"a photo carousel of {CAROUSEL_SLIDES} pictures from the same moment: same place, same outfit, "
