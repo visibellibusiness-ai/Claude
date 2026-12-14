@@ -227,8 +227,9 @@ def check_video(video: Path, first: Path) -> dict:
     return _claude(content, CHECK_SCHEMA, "medium")
 
 
-def create(fmt: str = "auto") -> None:
-    if PENDING.exists():
+def create(fmt: str = "auto", dry: bool = False) -> None:
+    """dry=True (prova a vuoto): il post si prepara ma resta nella sua cartella, non va in coda di pubblicazione."""
+    if PENDING.exists() and not dry:
         print("C'è già un post di Mina in attesa di pubblicazione: non ne creo un altro.")
         return
     if fmt == "auto":
@@ -280,8 +281,8 @@ def create(fmt: str = "auto") -> None:
         "ai": True,
         "cost_month_so_far": round(fal.spent(), 2),
     }
-    PENDING.write_text(json.dumps(pending, ensure_ascii=False, indent=2))
-    print(f"Post di Mina pronto ({fmt}): {pending['images']} | spesa fal del mese {fal.spent():.2f} $")
+    (out_dir / "pending.json" if dry else PENDING).write_text(json.dumps(pending, ensure_ascii=False, indent=2))
+    print(f"{'PROVA A VUOTO, non in coda. ' if dry else ''}Post di Mina pronto ({fmt}): {pending['images']} | spesa fal del mese {fal.spent():.2f} $")
 
 
 def _check_public(url: str, tries: int = 6, wait: int = 10) -> None:
@@ -333,9 +334,10 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("command", choices=["create", "publish", "spend"])
     ap.add_argument("--format", choices=["reel", "carousel", "auto"], default="auto")
+    ap.add_argument("--dry", action="store_true", help="prova a vuoto: non mette il post in coda")
     a = ap.parse_args()
     if a.command == "create":
-        create(a.format)
+        create(a.format, a.dry)
     elif a.command == "publish":
         publish()
     else:

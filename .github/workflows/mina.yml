@@ -17,6 +17,10 @@ on:
         type: choice
         options: [auto, reel, carousel]
         default: auto
+      dry:
+        description: "Prova a vuoto: prepara il post ma non lo mette in coda"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -56,7 +60,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
-        run: python -m bot.mina create --format ${{ inputs.format }}
+        run: python -m bot.mina create --format ${{ inputs.format }} ${{ inputs.dry && '--dry' || '' }}
 
       - name: Pubblica il post in attesa
         if: inputs.action == 'publish'
