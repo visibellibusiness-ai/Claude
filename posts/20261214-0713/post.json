@@ -1,0 +1,94 @@
+{
+  "reasoning": "The mandatory experiment calls for a short Reel: 3 slides, a hook of 7 words or fewer, and bodies of 12 words or fewer. The topic follows the core body/brain mix and is new: saccadic masking, the reason you can never see your own eyes move in a mirror. It hooks with a contradiction and a mini-challenge viewers can try right away, which may lift watch time, comments and shares. The hook is a statement, not a question. Saccades are not in the published list; microsaccades are, but that is a different fact. The 3-per-second figure is standard textbook data. Palette 3 and mystery music keep the rotation going. No tags, because no listed institution is the source.",
+  "format": "reel",
+  "music": "lofi",
+  "trial": false,
+  "category": "human brain",
+  "topic": "Saccadic masking: you can't see your own eyes move in a mirror",
+  "hook": "You can't see your own eyes move",
+  "slides": [
+    {
+      "title": "Try it in a mirror",
+      "body": "Look from one eye to the other. You'll never see them move.",
+      "highlight": "",
+      "image_query": "mirror reflection",
+      "image_prompt": "A round vintage mirror on a dark wall reflecting a soft glowing light, mysterious atmosphere, no people",
+      "image": "/home/runner/work/Claude/Claude/posts/20261214-0713/img_01.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "Your brain hits mute",
+      "body": "Eyes jump about 3 times a second. Your brain blanks each jump.",
+      "highlight": "3/sec",
+      "image_query": "",
+      "image_prompt": "A glass sphere eye model with motion trails frozen mid-jump, a dimmed light switch beside it, dark blue background",
+      "image": "/home/runner/work/Claude/Claude/posts/20261214-0713/img_02.jpg",
+      "credit": null,
+      "generated": true
+    },
+    {
+      "title": "No blurry world",
+      "body": "Without it, the world would blur every time your eyes jump.",
+      "highlight": "",
+      "image_query": "motion blur city",
+      "image_prompt": "A city street at night split in two: one half sharp and still, the other half smeared in heavy motion blur",
+      "image": "/home/runner/work/Claude/Claude/posts/20261214-0713/img_03.jpg",
+      "credit": "Brian Holland from New York, NY, United States (CC BY 2.0) via wikimedia",
+      "generated": false
+    }
+  ],
+  "cta": "Follow for a new brain fact daily",
+  "caption": "Stand in front of a mirror and look from your left eye to your right. Your eyes clearly moved, but you never see them do it.\n\nEach quick eye jump is called a saccade, and you make about 3 every second. During each one your brain turns down what you see, so the world doesn't smear into a blur. Watch a friend's eyes and the jumps are obvious.\n\nSend this to someone who will run to a mirror right now. Did you try it?\n\n📷 Basile Morin (CC BY-SA 4.0) via wikimedia · Brian Holland from New York, NY, United States (CC BY 2.0) via wikimedia",
+  "hashtags": [
+    "saccades",
+    "brainfacts",
+    "neuroscience",
+    "humanbody",
+    "didyouknow"
+  ],
+  "tag_accounts": [],
+  "tag_reason": "",
+  "sources": [
+    "Burr DC, Morrone MC, Ross J. Selective suppression of the magnocellular visual pathway during saccadic eye movements. Nature, 1994",
+    "Ross J, Morrone MC, Goldberg ME, Burr DC. Changes in visual perception at the time of saccades. Trends in Neurosciences, 2001",
+    "Purves D et al. Neuroscience, 2nd ed., chapter 'Types of Eye Movements and Their Functions' (NCBI Bookshelf)"
+  ],
+  "image_query": "eye close up",
+  "image_prompt": "An antique hand mirror lying on dark velvet, its glass catching a faint streak of light, moody cinematic lighting, no people",
+  "design": {
+    "palette": 3,
+    "cover_label": "Brain trick",
+    "swipe_text": "Try it",
+    "follow_line": "Daily facts about your body and brain"
+  },
+  "variant": "short",
+  "cover_image": "/home/runner/work/Claude/Claude/posts/20261214-0713/img_cover.jpg",
+  "cover_credit": "Basile Morin (CC BY-SA 4.0) via wikimedia",
+  "cover_generated": false,
+  "ai_generated": true,
+  "cover_ai_generated": false,
+  "caption_plain": "Stand in front of a mirror and look from your left eye to your right. Your eyes clearly moved, but you never see them do it.\n\nEach quick eye jump is called a saccade, and you make about 3 every second. During each one your brain turns down what you see, so the world doesn't smear into a blur. Watch a friend's eyes and the jumps are obvious.\n\nSend this to someone who will run to a mirror right now. Did you try it?",
+  "design_used": {
+    "style": "mystery",
+    "palette": 3
+  },
+  "reel_fx": {
+    "motion": "in",
+    "entrances": [
+      "left",
+      "blur",
+      "scale",
+      "blur",
+      "left"
+    ],
+    "cuts": [
+      "cut",
+      "dip",
+      "cut",
+      "punch",
+      "glitch"
+    ]
+  },
+  "music_used": "lofi"
+}

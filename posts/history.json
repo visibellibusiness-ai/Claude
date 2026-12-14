@@ -2638,7 +2638,19 @@
       "swipe_text": "Watch this",
       "follow_line": "Your body, explained in seconds"
     },
-    "media_id": "18080513864752481"
+    "media_id": "18080513864752481",
+    "metrics": {
+      "reach": 13,
+      "views": 15,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 1852,
+      "ig_reels_video_view_total_time": 27793,
+      "reels_skip_rate": 73.3
+    }
   },
   {
     "date": "20261212-0859",
