@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 7.0011,
+    "total": 7.1379,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -161,6 +161,16 @@
         "at": "2026-12-14 20:00",
         "what": "2 campioni resort castana senza costume (Nano Banana 3, costo letto nella risposta)",
         "cost": 0.1378
+      },
+      {
+        "at": "2026-12-14 20:20",
+        "what": "campione ripetuto per errore mio nel prompt (Nano Banana 3)",
+        "cost": 0.0678
+      },
+      {
+        "at": "2026-12-14 20:30",
+        "what": "campione resort abito aderente (Nano Banana 3, costo letto nella risposta)",
+        "cost": 0.069
       }
     ]
   }
