@@ -109,10 +109,9 @@ def plan(fmt: str) -> dict:
     past = [h for h in _history() if h.get("series") == "mina"][-30:]
     used = "\n".join(f"- {h.get('topic')}" for h in past) or "(none yet: this is her first post)"
     task = (
-        "a 5-second vertical Reel: one still first frame and one small, slow movement that ends back in the same "
-        "pose (she looks up and smiles, blinks, tucks her hair, glances at something and back). Her face stays "
-        "turned towards the camera or in the same three-quarter view, no turning away, no strong wind. "
-        "The camera stays still: no zoom, no pan."
+        "a 5-second vertical Reel: one still first frame where she faces the camera, and one tiny movement: "
+        "she slowly breaks into a smile, blinks, or touches her bag strap or hair. She never turns her head away, "
+        "never looks sideways, no walking, no wind. The camera stays still: no zoom, no pan."
         if fmt == "reel" else
         f"a photo carousel of {CAROUSEL_SLIDES} pictures from the same moment: same place, same outfit, "
         "same light, different framings (full length, three-quarter, a detail of the place with her in it, "
@@ -263,15 +262,18 @@ def create(fmt: str = "auto", dry: bool = False) -> None:
             first = make_photo(p["scene"], REEL_ASPECT, out_dir / "cover.jpg", p, log=checks)
             video = out_dir / "reel.mp4"
             for attempt in (1, 2):
-                motion = (f"{p['motion']} She remains exactly the same woman from the first to the last frame: same face, "
-                          "same age, same hair. Subtle natural movement only.")
+                # prova del 14/12/2026: appena gira la testa (profilo) il modello cambia volto e capelli;
+                # con lo sguardo sempre in camera il volto resta identico in tutti i fotogrammi
+                motion = (f"{p['motion']} She keeps facing the camera the whole time with her head almost still. Her hair "
+                          "keeps exactly the same shape and length. She remains exactly the same woman from the first to the "
+                          "last frame: same face, same age. Static camera, no zoom, no pan, no speech, no music, no text.")
                 fal.video(motion, first, REEL_SECONDS, video, f"video {stamp} tentativo {attempt}")
                 v = check_video(video, first)
                 checks.append({"file": f"reel.mp4 tentativo {attempt}", **v})
                 print(f"Controllo video: {'OK' if v['ok'] else 'NO'} | {v['problems']}")
                 if v["ok"]:
                     break
-                video.unlink(missing_ok=True)
+                video.rename(out_dir / f"scartato_video{attempt}.mp4")  # resta per la revisione
             else:
                 raise RuntimeError("Il video non passa il controllo dopo 2 tentativi")
             images = [first]

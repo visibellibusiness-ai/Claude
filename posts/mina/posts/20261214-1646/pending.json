@@ -1,0 +1,16 @@
+{
+  "series": "mina",
+  "date": "20261214-1646",
+  "format": "reel",
+  "topic": "Pausing at a pastry shop window",
+  "caption": "I was just walking past.\nThe eclairs had other plans.\n\n#paris #patisserie #parisstreetstyle #7emearrondissement #goldenhour",
+  "images": [
+    "posts/mina/posts/20261214-1646/cover.jpg"
+  ],
+  "video": "posts/mina/posts/20261214-1646/reel.mp4",
+  "alt_texts": [
+    "A woman with a black glossy bob and bangs stands on a Paris sidewalk next to a pastry shop window filled with eclairs, macarons and tarts. She wears a cream knit dress and a long beige trench coat in warm golden-hour light."
+  ],
+  "ai": true,
+  "note": "prova a vuoto: foto del bot, video rifatto a mano con lo sguardo in camera (il bot aveva scartato 2 video)"
+}
