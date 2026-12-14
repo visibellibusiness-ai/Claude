@@ -117,7 +117,8 @@ def plan(fmt: str) -> dict:
     task = (
         "a 5-second vertical Reel: one still first frame where she faces the camera, and one tiny movement: "
         # prova del 14/12/2026: il sorriso largo cambia il volto e il controllo scarta il video
-        "she gently touches her hair or adjusts a strap, keeping a calm, soft closed-lip expression with her eyes open. "
+        # dal 14/12/2026 anche in costume: niente mani sulle spalline
+        "she gently touches her hair or her earring, keeping a calm, soft closed-lip expression with her eyes open. "
         "She never turns her head away, "
         "never looks sideways, no walking, no wind. The camera stays still: no zoom, no pan."
         if fmt == "reel" else
@@ -134,7 +135,9 @@ def plan(fmt: str) -> dict:
         f"{', '.join(p['landmarks_ok'])}):\n- " + "\n- ".join(p["places"]) + "\n"
         f"Her wardrobe (pick one or a close variation):\n- " + "\n- ".join(p["wardrobe"]) + "\n"
         f"Hard rules for the picture: {'; '.join(p['rules'])}.\n\n"
-        f"Recent posts: use a different place AND a different outfit from the last three, and a new idea:\n{used}\n\n"
+        f"Recent posts: use a different place AND a different outfit from the last three, and a new idea; "
+        "rotate the three kinds of outfit (swimwear, sportswear, lifestyle) so the next post is a different kind "
+        f"from the last one, and pick a place that fits that kind:\n{used}\n\n"
         f"Plan {task}\n\n"
         "Fields:\n"
         "- topic: 4 to 8 words that name this post (for the history).\n"
@@ -191,7 +194,13 @@ def check_image(path: Path, plan_: dict) -> dict:
             "underwear, nudity; the face not clearly the same woman as the reference (same age about 27, same eye shape, "
             "nose, lips and jaw: if unsure, ok=false); framing centred on chest or bottom; visible underarm hair; readable text or a brand logo; "
             "a famous monument that is clearly wrong or distorted; melted or warped objects; a second copy of her; "
-            "plastic-looking skin; prim, frumpy or covered-up styling (long loose coats, turtlenecks, baggy clothes) instead of a glamorous fitted look. Small harmless imperfections in the far background are fine. "
+            "plastic-looking skin; prim, frumpy or covered-up styling (long loose coats, turtlenecks, baggy clothes) instead of a glamorous fitted look; "
+            # regola obbligatoria di Andrea del 14/12/2026: spalle, scollatura e gambe sempre visibili
+            "her shoulders covered, a closed neckline that shows no cleavage, or her legs covered above mid-thigh (trousers, leggings, long skirt); "
+            "a visible nipple outline through the fabric; swimwear or a sports bra without smooth padded cups; "
+            "swimwear away from the water or sportswear away from a sport place; a picture taken from behind or from a low angle. "
+            "Lined opaque swimwear by the water and sports bras at sport places are allowed and are not underwear. "
+            "Small harmless imperfections in the far background are fine. "
             "In 'alt' write one plain sentence describing what this picture really shows (for blind users; no 'image of')."
         )},
     ]
@@ -267,7 +276,7 @@ def check_video(video: Path, first: Path) -> dict:
         "same age (about 27), same eye shape, nose, lips and jaw, same long dark brown hair. If in any frame she looks older, "
         "thinner-faced, or like a different woman, ok=false; if you are unsure, ok=false. In 'counts' write, for each time, "
         "'same face yes/no' plus people, arms and legs. Also ok=false if: limbs appear, vanish or merge; hands or feet deform; "
-        "clothes become see-through; a second person appears in focus; her figure gets cut at the waist; heavy warping. "
+        "clothes become see-through or a nipple outline shows through the fabric; a second person appears in focus; her figure gets cut at the waist; heavy warping. "
         "In 'alt' write one plain sentence describing the clip."
     )})
     return _claude(content, CHECK_SCHEMA, "high")
