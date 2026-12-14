@@ -2706,5 +2706,23 @@
       "style": "template"
     },
     "media_id": "17919937662511736"
+  },
+  {
+    "date": "20261214-0713",
+    "series": "facts",
+    "topic": "Saccadic masking: you can't see your own eyes move in a mirror",
+    "format": "reel",
+    "trial": false,
+    "music": "lofi",
+    "category": "human brain",
+    "hook": "You can't see your own eyes move",
+    "slides": 3,
+    "variant": "short",
+    "tags": [],
+    "design": {
+      "style": "mystery",
+      "palette": 3
+    },
+    "media_id": "18083479097474580"
   }
 ]
