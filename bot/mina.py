@@ -381,7 +381,8 @@ def publish() -> None:
         _check_public(url)
         media_id, _ = publish_reel(url, pend["caption"], False, True, f"{base}/{pend['images'][0]}", [])
     else:
-        media_id = publish_carousel([f"{base}/{p}" for p in pend["images"]], pend["caption"], True)
+        media_id = publish_carousel([f"{base}/{p}" for p in pend["images"]], pend["caption"], True,
+                                    alt_texts=pend.get("alt_texts"), strict_ai=True)
     history = _history()
     history.append({
         "date": pend["date"], "series": "mina", "topic": pend["topic"], "format": pend["format"], "trial": False,

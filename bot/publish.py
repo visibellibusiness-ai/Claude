@@ -26,14 +26,17 @@ def _post(path: str, **params) -> dict:
     return r.json()
 
 
-def _create(user_id: str, ai: bool, **params) -> dict:
+def _create(user_id: str, ai: bool, strict_ai: bool = False, **params) -> dict:
     """Crea il container. Con ai=True dichiara che il contenuto è stato creato con l'AI
     (is_ai_generated). Se Instagram rifiuta il container si riprova senza dichiarazione, come
-    prima, ma con un avviso ben visibile nel log del giro."""
+    prima, ma con un avviso ben visibile nel log del giro. Con strict_ai=True (Yara) non si pubblica
+    mai senza dichiarazione: l'errore ferma la pubblicazione."""
     if ai:
         try:
             return _post(f"{user_id}/media", is_ai_generated="true", **params)
         except RuntimeError as e:
+            if strict_ai:
+                raise
             print(f"::warning::Container con dichiarazione AI non accettato, riprovo senza dichiarazione: {e}")
     return _post(f"{user_id}/media", **params)
 
@@ -55,7 +58,8 @@ def _wait_ready(container_id: str, timeout: int = 600) -> None:
     raise TimeoutError(f"Container {container_id} non pronto dopo {timeout}s")
 
 
-def publish_carousel(image_urls: list[str], caption: str, ai: bool = False, slide_captions: list[str] | None = None) -> str:
+def publish_carousel(image_urls: list[str], caption: str, ai: bool = False, slide_captions: list[str] | None = None,
+                     alt_texts: list[str] | None = None, strict_ai: bool = False) -> str:
     """Con slide_captions prova a dare una didascalia a ogni immagine (le "didascalie multiple" dell'app).
     La documentazione dell'API dice che sugli elementi di un carosello non è supportata: se Instagram
     rifiuta, si crea l'elemento senza e si va avanti, con un avviso nel log. La didascalia del carosello
@@ -67,6 +71,8 @@ def publish_carousel(image_urls: list[str], caption: str, ai: bool = False, slid
     children = []
     for i, url in enumerate(image_urls):
         params = {"image_url": url, "is_carousel_item": "true"}
+        if alt_texts and i < len(alt_texts) and alt_texts[i]:
+            params["alt_text"] = alt_texts[i][:1000]
         if per_slide_ok:
             try:
                 child = _post(f"{user_id}/media", caption=slide_captions[i], **params)
@@ -85,6 +91,7 @@ def publish_carousel(image_urls: list[str], caption: str, ai: bool = False, slid
     carousel = _create(
         user_id,
         ai,
+        strict_ai,
         media_type="CAROUSEL",
         children=",".join(children),
         caption=caption,
