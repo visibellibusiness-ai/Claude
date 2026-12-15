@@ -115,7 +115,10 @@ def plan(fmt: str) -> dict:
         made.append(f"- {q.get('topic')} | place: {q.get('place')} | outfit: {q.get('outfit')}")
     used = "\n".join(made) or "(none yet: this is her first post)"
     task = (
-        "a 5-second vertical Reel: one still first frame where she faces the camera, and one tiny movement: "
+        "a 5-second vertical Reel that looks filmed on a phone by a friend: one still first frame where she faces the camera "
+        # regola di Andrea del 15/12/2026: «her body must be visible in every reels»
+        "and her WHOLE FIGURE is visible, head to feet or at least to the knees, never a close selfie, "
+        "and one small movement: "
         # prova del 14/12/2026: il sorriso largo cambia il volto e il controllo scarta il video
         # dal 14/12/2026 anche in costume: niente mani sulle spalline
         "she gently touches her hair or her earring, keeping a calm, soft closed-lip expression with her eyes open. "
@@ -145,7 +148,7 @@ def plan(fmt: str) -> dict:
         "walking only: never sitting, never crossed legs), outfit, "
         "light (prefer hard direct sun with crisp shadows; indoors, the real lamps of the place), a phone held by her or by a friend, "
         "a spontaneous expression (amused, mid-sentence, laughing, squinting), and the framing: either a close selfie, head and "
-        "shoulders with her face as the subject, or her whole figure or at least to the knees. Do not describe her face or body beyond the outfit: the reference "
+        "shoulders with her face as the subject (carousels only, never a Reel), or her whole figure or at least to the knees. Do not describe her face or body beyond the outfit: the reference "
         "photos fix them.\n"
         "- motion: for a Reel, one or two sentences on the single movement and the quiet city sound; "
         "say 'static camera, no zoom, no speech, no music, no text'. For a carousel, an empty string.\n"
@@ -281,7 +284,7 @@ def check_video(video: Path, first: Path) -> dict:
         "same age (about 27), same eye shape, nose, lips and jaw, same green eyes, same very long black hair. If in any frame she looks older, "
         "thinner-faced, or like a different woman, ok=false; if you are unsure, ok=false. In 'counts' write, for each time, "
         "'same face yes/no' plus people, arms and legs. Also ok=false if: limbs appear, vanish or merge; hands or feet deform; "
-        "clothes become see-through or a nipple outline shows through the fabric; a second person appears in focus; her figure gets cut at the waist; heavy warping. "
+        "her body is not visible at least to the knees in the first frames (a Reel is never only a close-up); clothes become see-through or a nipple outline shows through the fabric; a second person appears in focus; her figure gets cut at the waist; heavy warping. "
         "In 'alt' write one plain sentence describing the clip."
     )})
     return _claude(content, CHECK_SCHEMA, "high")
