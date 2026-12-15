@@ -2756,5 +2756,20 @@
       "follow_line": "Your body, explained in seconds"
     },
     "media_id": "18085749878370058"
+  },
+  {
+    "date": "2026-12-15",
+    "series": "mina",
+    "topic": "Hotel evening",
+    "format": "carousel",
+    "trial": false,
+    "music": null,
+    "category": "mina",
+    "hook": "Dinner time ✨",
+    "slides": [],
+    "variant": null,
+    "tags": [],
+    "design": "mina",
+    "media_id": "18120766229114152"
   }
 ]
