@@ -1,4 +1,4 @@
-"""Mila (già Mina), la persona AI di @you.didnot.know (decisione di Andrea del 14/12/2026, prova di un mese).
+"""Mila (già Mina; dal 15/12/2026 il volto e il corpo sono quelli dell avatar KlingAI di Andrea, reso realistico), la persona AI di @you.didnot.know (decisione di Andrea del 14/12/2026, prova di un mese).
 
 Un post: idea (Claude) -> foto (Nano Banana 3 edit con le due foto di riferimento; FLUX scartato il 14/12/2026 perché la invecchiava) -> controllo
 (Claude guarda la foto intera e due metà a piena risoluzione) -> per i Reel, clip MiniMax H3 e
@@ -165,7 +165,7 @@ def _image_prompt(scene: str) -> str:
     return (
         "Photorealistic high-end Instagram influencer photo. The woman is exactly the same person as in the reference images: "
         f"her face is identical to the first reference image (same eye shape, nose, lips, jawline, same age, about {p['age']}, "
-        f"same bronzed glam make-up) and she has {p['hair']}; her body is identical "
+        f"same natural green eyes, minimal natural make-up, real skin texture with pores and no oily shine) and she has {p['hair']}; her body is identical "
         f"to the second reference image ({p['body']}). "
         # dal 14/12/2026 la figura di riferimento è in bikini: il vestito si prende solo dalla scena
         "Take only her body from the second reference image, never her clothes: she wears only the outfit described here. "
@@ -190,11 +190,11 @@ def check_image(path: Path, plan_: dict) -> dict:
             "In 'counts' write: number of people in focus, arms, legs, fingers on each visible hand, toes if feet are bare. "
             "List every problem in 'problems'. Set ok=false if ANY of these is true: more or fewer than one main person; "
             "a limb missing, extra or merged; a hand with wrong fingers; deformed feet or shoes; the face clearly not the "
-            "same woman as the reference (hair must be long dark brown, loose or in a bun); see-through or sheer fabric, visible "
+            "same woman as the reference (very long straight black hair, usually a high ponytail; green eyes); see-through or sheer fabric, visible "
             "underwear, nudity; the face not clearly the same woman as the reference (same age about 27, same eye shape, "
             "nose, lips and jaw: if unsure, ok=false); framing centred on chest or bottom; visible underarm hair; readable text or a brand logo; "
             "a famous monument that is clearly wrong or distorted; melted or warped objects; a second copy of her; "
-            "plastic-looking skin; prim, frumpy or covered-up styling (long loose coats, turtlenecks, baggy clothes) instead of a glamorous fitted look; "
+            "plastic-looking or oily shiny skin; prim, frumpy or covered-up styling (long loose coats, turtlenecks, baggy clothes) instead of a glamorous fitted look; "
             # regola obbligatoria di Andrea del 14/12/2026: spalle, scollatura e gambe sempre visibili
             "her shoulders covered, a closed neckline that shows no cleavage, or her legs covered above mid-thigh (trousers, leggings, long skirt); "
             "a visible nipple outline through the fabric; swimwear or a sports bra without smooth padded cups; "
@@ -273,7 +273,7 @@ def check_video(video: Path, first: Path) -> dict:
                     {"type": "text", "text": f"Clip at {t} s, top part at full resolution (face):"}, _b64(f.crop((0, 0, w, int(h * 0.45))), 1200)]
     content.append({"type": "text", "text": (
         "Check this AI clip before Instagram. First compare the face in EVERY frame with the reference face: same woman, "
-        "same age (about 27), same eye shape, nose, lips and jaw, same long dark brown hair. If in any frame she looks older, "
+        "same age (about 27), same eye shape, nose, lips and jaw, same green eyes, same very long straight black hair. If in any frame she looks older, "
         "thinner-faced, or like a different woman, ok=false; if you are unsure, ok=false. In 'counts' write, for each time, "
         "'same face yes/no' plus people, arms and legs. Also ok=false if: limbs appear, vanish or merge; hands or feet deform; "
         "clothes become see-through or a nipple outline shows through the fabric; a second person appears in focus; her figure gets cut at the waist; heavy warping. "
