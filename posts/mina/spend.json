@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 8.5932,
+    "total": 9.0863,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -226,6 +226,21 @@
         "at": "2026-12-15 10:56",
         "what": "Avatar KlingAI di Andrea reso pi\u00f9 realistico (Nano Banana 3 edit, costo letto nella risposta)",
         "cost": 0.0735
+      },
+      {
+        "at": "2026-12-15 13:20",
+        "what": "Primo reel dal mare: fotogramma 1 (Nano Banana 3 edit, costo letto nella risposta)",
+        "cost": 0.0678
+      },
+      {
+        "at": "2026-12-15 13:20",
+        "what": "Primo reel dal mare: fotogramma 2, scelto (Nano Banana 3 edit, costo letto nella risposta)",
+        "cost": 0.0823
+      },
+      {
+        "at": "2026-12-15 13:20",
+        "what": "Primo reel dal mare: bozza Kling 4.5 480p, 7 s (0,049 $/s, prezzo di listino)",
+        "cost": 0.343
       }
     ]
   }
