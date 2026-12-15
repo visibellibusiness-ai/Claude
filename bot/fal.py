@@ -26,6 +26,11 @@ FLUX = "fal-ai/flux-2-pro/edit"
 NANO = "google/nano-banana-3/edit"
 # Prova del 14/12/2026: costo letto nella risposta 0,068 $ per un'immagine 2K; si tiene 0,08 per il controllo
 NANO_EST = 0.08
+# Scelta di Andrea del 15/12/2026 (foto B2): le foto di Yara si fanno con Seedream 5.5. Listino fal letto
+# lo stesso giorno: 0,0525 $ per immagine 2K più 0,012 $ per ogni foto di riferimento.
+SEEDREAM = "bytedance/seedream/v5.5/edit"
+SEEDREAM_PRICE, SEEDREAM_REF_PRICE = 0.0525, 0.012
+SEEDREAM_SIZES = {"9:16": (1440, 2560), "4:5": (1728, 2160)}  # entro i 4.624.220 pixel della fascia 2K
 VIDEO = "minimax/h3/image-to-video"
 FLUX_PRICE_PER_MP = 0.03
 # L'API prezzi di fal dà 0,05 $ al secondo senza dire la risoluzione; la pagina del modello vista
@@ -149,6 +154,31 @@ def nano_edit(prompt: str, refs: list[Path], aspect: str, out: Path, what: str) 
     imgs = r.get("images") or []
     if not imgs:
         raise ValueError(f"Nessuna immagine da {NANO}")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(requests.get(imgs[0]["url"], timeout=120).content)
+    return out
+
+
+def seedream_cost(refs: int) -> float:
+    return SEEDREAM_PRICE + SEEDREAM_REF_PRICE * refs
+
+
+def seedream_edit(prompt: str, refs: list[Path], aspect: str, out: Path, what: str) -> Path:
+    """Una foto con Seedream 5.5 edit, 2K, filtro di sicurezza acceso."""
+    cost = seedream_cost(len(refs))
+    _guard(cost, what)
+    width, height = SEEDREAM_SIZES[aspect]
+    uris = [data_uri(p, 1536)[0] for p in refs]
+    real = None
+    try:
+        r = _run(SEEDREAM, {"prompt": prompt, "image_urls": uris, "num_images": 1, "output_format": "jpeg",
+                            "image_size": {"width": width, "height": height}, "enable_safety_checker": True})
+        real = _usage(r)
+    finally:
+        _record(real if real is not None else cost, what)
+    imgs = r.get("images") or []
+    if not imgs:
+        raise ValueError(f"Nessuna immagine da {SEEDREAM}")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_bytes(requests.get(imgs[0]["url"], timeout=120).content)
     return out

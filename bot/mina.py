@@ -1,6 +1,6 @@
 """Yara Soleil (già Mina e Mila; dal 15/12/2026 il volto e il corpo sono quelli dell avatar KlingAI di Andrea, reso realistico), la persona AI di @itsyarasoleil (fino al 15/12/2026 @you.didnot.know) (decisione di Andrea del 14/12/2026, prova di un mese).
 
-Un post: idea (Claude) -> foto (Nano Banana 3 edit con le due foto di riferimento; FLUX scartato il 14/12/2026 perché la invecchiava) -> controllo
+Un post: idea (Claude) -> foto (Seedream 5.5 edit con le due foto di riferimento, stile selfie da telefono: scelta di Andrea del 15/12/2026, foto B2) -> controllo
 (Claude guarda la foto intera e due metà a piena risoluzione) -> per i Reel, clip MiniMax H3 e
 controllo dei fotogrammi -> posts/pending_mina.json. La pubblicazione è un passo separato: nelle
 prime due settimane parte solo dopo l'ok di Andrea (config MINA_AUTO_FROM).
@@ -100,7 +100,7 @@ def _b64(im: Image.Image, side: int = 1400) -> dict:
 
 def estimate(fmt: str) -> float:
     """Costo previsto del post con un rifacimento medio, per decidere se partire."""
-    one = fal.NANO_EST
+    one = fal.seedream_cost(3)
     if fmt == "reel":
         return one * 2 + fal.VIDEO_PRICE_PER_S * REEL_SECONDS
     return one * CAROUSEL_SLIDES * 1.5
@@ -123,8 +123,8 @@ def plan(fmt: str) -> dict:
         "never looks sideways, no walking, no wind. The camera stays still: no zoom, no pan."
         if fmt == "reel" else
         f"a photo carousel of {CAROUSEL_SLIDES} pictures from the same moment: same place, same outfit, "
-        "same light, different framings (full length, three-quarter, a detail of the place with her in it, "
-        "a candid half-length)."
+        "same light, different framings (a close phone selfie with her face large, a full length taken by a friend, "
+        "a three-quarter, a candid laugh)."
     )
     prompt = (
         f"You plan Instagram posts for {p['name']}, an AI-generated lifestyle creator (the account is labelled as AI).\n"
@@ -143,8 +143,9 @@ def plan(fmt: str) -> dict:
         "- topic: 4 to 8 words that name this post (for the history).\n"
         "- scene: one paragraph for the image model describing the first picture: place, her pose (standing or "
         "walking only: never sitting, never crossed legs), outfit, "
-        "light (prefer golden hour or soft daylight), camera height and lens, framing that shows her whole "
-        "figure or at least to the knees. Do not describe her face or body beyond the outfit: the reference "
+        "light (prefer hard direct sun with crisp shadows; indoors, the real lamps of the place), a phone held by her or by a friend, "
+        "a spontaneous expression (amused, mid-sentence, laughing, squinting), and the framing: either a close selfie, head and "
+        "shoulders with her face as the subject, or her whole figure or at least to the knees. Do not describe her face or body beyond the outfit: the reference "
         "photos fix them.\n"
         "- motion: for a Reel, one or two sentences on the single movement and the quiet city sound; "
         "say 'static camera, no zoom, no speech, no music, no text'. For a carousel, an empty string.\n"
@@ -163,13 +164,16 @@ def plan(fmt: str) -> dict:
 def _image_prompt(scene: str) -> str:
     p = _persona()
     return (
-        "Photorealistic high-end Instagram influencer photo. The woman is exactly the same person as in the reference images: "
+        "An ordinary phone photo, one unposed moment, not a catalogue and not a photo shoot. The woman is exactly the same person as in the reference images: "
         f"her face is identical to the first reference image (same eye shape, nose, lips, jawline, same age, about {p['age']}, "
-        f"same natural green eyes, minimal natural make-up, real skin texture with pores and no oily shine) and she has {p['hair']}; her body is identical "
+        f"same natural green eyes, minimal natural make-up) and she has {p['hair']}; her body is identical "
         f"to the second reference image ({p['body']}). "
         # dal 14/12/2026 la figura di riferimento è in bikini: il vestito si prende solo dalla scena
         "Take only her body from the second reference image, never her clothes: she wears only the outfit described here. "
-        f"{scene} Opaque fabric, natural skin texture, realistic hands with five fingers, both feet natural. "
+        "Take only her identity from the first reference image: not its redness, its worried expression, its wet hair or its beach. "
+        "Real unretouched skin: visible pores, a few freckles and tiny marks, an even light tan, small natural highlights. "
+        "Phone picture quality: deep focus, mild sensor noise, slightly careless crop; no beauty filter, no studio light, no background blur. "
+        f"{scene} Opaque fabric, realistic hands with five fingers, both feet natural. "
         "No other identifiable people, no text, no logos, no watermark."
     )
 
@@ -190,16 +194,17 @@ def check_image(path: Path, plan_: dict) -> dict:
             "In 'counts' write: number of people in focus, arms, legs, fingers on each visible hand, toes if feet are bare. "
             "List every problem in 'problems'. Set ok=false if ANY of these is true: more or fewer than one main person; "
             "a limb missing, extra or merged; a hand with wrong fingers; deformed feet or shoes; the face clearly not the "
-            "same woman as the reference (very long straight black hair, usually a high ponytail; green eyes); see-through or sheer fabric, visible "
+            "same woman as the reference (very long black hair, in a high ponytail or loose; green eyes); see-through or sheer fabric, visible "
             "underwear, nudity; the face not clearly the same woman as the reference (same age about 27, same eye shape, "
             "nose, lips and jaw: if unsure, ok=false); framing centred on chest or bottom; visible underarm hair; readable text or a brand logo; "
             "a famous monument that is clearly wrong or distorted; melted or warped objects; a second copy of her; "
-            "plastic-looking or oily shiny skin; prim, frumpy or covered-up styling (long loose coats, turtlenecks, baggy clothes) instead of a glamorous fitted look; "
+            "plastic-looking or airbrushed skin; strong red patches on cheeks or nose; prim, frumpy or covered-up styling (long loose coats, turtlenecks, baggy clothes) instead of a glamorous fitted look; "
             # regola obbligatoria di Andrea del 14/12/2026: spalle, scollatura e gambe sempre visibili
-            "her shoulders covered, a closed neckline that shows no cleavage, or her legs covered above mid-thigh (trousers, leggings, long skirt); "
+            "her shoulders covered, a closed neckline that shows no cleavage, or her legs covered above mid-thigh (trousers, leggings, long skirt; legs simply outside a close selfie are fine); "
             "a visible nipple outline through the fabric; swimwear or a sports bra without smooth padded cups; "
             "swimwear away from the water or sportswear away from a sport place; a picture taken from behind or from a low angle. "
             "Lined opaque swimwear by the water and sports bras at sport places are allowed and are not underwear. "
+            "Pores, freckles, fine lines, hard sun shadows, sun highlights, water drops, a tilted horizon and phone-camera noise are wanted, not problems. "
             "Small harmless imperfections in the far background are fine. "
             "In 'alt' write one plain sentence describing what this picture really shows (for blind users; no 'image of')."
         )},
@@ -223,7 +228,7 @@ def make_photo(scene: str, aspect: str, out: Path, plan_: dict, extra_refs: list
     for attempt in range(1, MAX_TRIES + 1):
         target = out.with_name(f"{out.stem}_try{attempt}{out.suffix}")
         try:
-            fal.nano_edit(_image_prompt(scene), REF + (extra_refs or []), aspect, target,
+            fal.seedream_edit(_image_prompt(scene), REF + (extra_refs or []), aspect, target,
                           f"foto {out.name} tentativo {attempt}")
         except fal.BudgetExceeded:
             raise
@@ -273,7 +278,7 @@ def check_video(video: Path, first: Path) -> dict:
                     {"type": "text", "text": f"Clip at {t} s, top part at full resolution (face):"}, _b64(f.crop((0, 0, w, int(h * 0.45))), 1200)]
     content.append({"type": "text", "text": (
         "Check this AI clip before Instagram. First compare the face in EVERY frame with the reference face: same woman, "
-        "same age (about 27), same eye shape, nose, lips and jaw, same green eyes, same very long straight black hair. If in any frame she looks older, "
+        "same age (about 27), same eye shape, nose, lips and jaw, same green eyes, same very long black hair. If in any frame she looks older, "
         "thinner-faced, or like a different woman, ok=false; if you are unsure, ok=false. In 'counts' write, for each time, "
         "'same face yes/no' plus people, arms and legs. Also ok=false if: limbs appear, vanish or merge; hands or feet deform; "
         "clothes become see-through or a nipple outline shows through the fabric; a second person appears in focus; her figure gets cut at the waist; heavy warping. "

@@ -2,11 +2,11 @@
   "name": "Yara",
   "age": 27,
   "city": "Paris",
-  "hair": "very long straight black hair, usually in a high sleek ponytail",
+  "hair": "very long black hair, in a high sleek ponytail or loose and natural, wet and wavy after a swim",
   "body": "very slim, tall fashion-model figure: toned stomach with soft natural definition, tiny waist, narrow hips, long slender legs, a large full natural-looking bust",
-  "look": "27-year-old woman with striking natural green eyes, thick straight dark brows, straight nose, full lips, defined cheekbones and jaw, light olive skin with a golden tan, very long straight black hair usually in a high sleek ponytail, very slim, tall fashion-model figure with a toned stomach, tiny waist, narrow hips, long slender legs and a large full natural-looking bust, minimal natural make-up, real skin texture",
+  "look": "27-year-old woman with striking natural green eyes, thick straight dark brows, straight nose, full lips, defined cheekbones and jaw, light olive skin with a golden tan, very long black hair in a high ponytail or loose, very slim, tall fashion-model figure with a toned stomach, tiny waist, narrow hips, long slender legs and a large full natural-looking bust, minimal natural make-up, real unretouched skin with pores and a few freckles",
   "personality": "glamorous lifestyle and travel creator based in Paris, confident and playful, a little self-ironic, enjoys beautiful places and good food, never brags, writes short",
-  "style": "glamorous, sexy and confident like a top fashion influencer, in three kinds of outfits: swimwear by the water, skin-tight sportswear at sport places and fitted lifestyle outfits everywhere else; always bare shoulders, a neckline that shows some cleavage and bare legs; heels, elegant sandals, trainers with sportswear or barefoot by the water; model poses; never prim, frumpy or covered-up",
+  "style": "glamorous, sexy and confident like a top fashion influencer, in three kinds of outfits: swimwear by the water, skin-tight sportswear at sport places and fitted lifestyle outfits everywhere else; always bare shoulders, a neckline that shows some cleavage and bare legs; heels, elegant sandals, trainers with sportswear or barefoot by the water; spontaneous poses and real expressions, like a phone photo among friends; never prim, frumpy or covered-up",
   "places": [
     "the infinity pool deck of a luxury tropical resort with palm trees and the sea",
     "a beach club with white loungers and parasols in Ibiza",
@@ -46,15 +46,15 @@
     "lifestyle: a fitted cream halter mini dress with a low V neckline"
   ],
   "rules": [
-    "MANDATORY in every picture: bare shoulders, a neckline that shows some cleavage, and bare legs visible at least from mid-thigh down",
+    "MANDATORY in every picture: bare shoulders, a neckline that shows some cleavage, and bare legs visible at least from mid-thigh down (in a close selfie the legs are simply outside the picture)",
     "outfit matches the place: swimwear only by the water (pool, beach, beach club, yacht deck); sportswear only at sport places (court, gym, running path); lifestyle outfits everywhere else",
     "opaque smooth matte fabrics only: never see-through, sheer, mesh, lace, satin or ribbed knit",
     "swimwear and sports bras: fully lined with padded cups, smooth over the chest, no visible nipple outline",
     "bare legs only: never tights, stockings, pantyhose, leggings or long trousers",
     "no nudity, no lingerie, nothing that looks like underwear",
-    "framing never centred on chest or bottom: always her whole figure or at least to the knees; she faces the camera or stands three-quarter, never shot from behind or from a low angle",
+    "framing never centred on chest or bottom: a close selfie, head and shoulders with her face as the subject, or her whole figure or at least to the knees; she faces the camera or stands three-quarter, never shot from behind or from a low angle",
     "no other identifiable people, passers-by only far and blurred",
     "no brand logos or readable text",
-    "always the same face, hair and body as the reference photos"
+    "always the same face and body as the reference photos"
   ]
 }
