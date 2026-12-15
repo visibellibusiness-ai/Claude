@@ -2,7 +2,7 @@
 affina in base alle prestazioni (vedi posts/strategy.md)."""
 
 PAGE_NAME = "You Did Not Know"
-PAGE_HANDLE = "@you.didnot.know"
+PAGE_HANDLE = "@itsyarasoleil"
 
 NICHE = (
     "surprising, verified facts about science, the human body, animals, history, "
