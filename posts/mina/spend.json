@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 9.8619,
+    "total": 10.1069,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -291,6 +291,11 @@
         "at": "2026-12-15 15:00",
         "what": "Prova selfie C1 (Krea 3 edit 2K, prezzo di listino)",
         "cost": 0.13
+      },
+      {
+        "at": "2026-12-15 16:30",
+        "what": "Bozza reel selfie 5 s (Kling 4.5 preview 480p, prezzo di listino; ordine di Andrea: try a reel now)",
+        "cost": 0.245
       }
     ]
   }
