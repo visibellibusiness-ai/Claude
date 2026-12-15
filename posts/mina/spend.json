@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 9.0863,
+    "total": 9.4597,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -241,6 +241,31 @@
         "at": "2026-12-15 13:20",
         "what": "Primo reel dal mare: bozza Kling 4.5 480p, 7 s (0,049 $/s, prezzo di listino)",
         "cost": 0.343
+      },
+      {
+        "at": "2026-12-15 14:00",
+        "what": "Carosello serata in hotel 4/1: foto 1 specchio (Nano Banana 3 edit, costo letto nella risposta)",
+        "cost": 0.0679
+      },
+      {
+        "at": "2026-12-15 14:00",
+        "what": "Carosello serata in hotel 4/1: foto 2 primo piano (Nano Banana 3 edit, costo letto nella risposta)",
+        "cost": 0.0731
+      },
+      {
+        "at": "2026-12-15 14:00",
+        "what": "Carosello serata in hotel 4/1: foto 3 terrazza (Nano Banana 3 edit, costo letto nella risposta)",
+        "cost": 0.0714
+      },
+      {
+        "at": "2026-12-15 14:00",
+        "what": "Carosello serata in hotel 4/1: foto 4 cena (Nano Banana 3 edit, costo letto nella risposta)",
+        "cost": 0.0705
+      },
+      {
+        "at": "2026-12-15 14:00",
+        "what": "Carosello serata in hotel 4/1: foto 4 tavola ordinata (Nano Banana 3 edit, costo letto nella risposta)",
+        "cost": 0.0905
       }
     ]
   }
