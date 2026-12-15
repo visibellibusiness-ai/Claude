@@ -1,4 +1,4 @@
-"""Mila (già Mina; dal 15/12/2026 il volto e il corpo sono quelli dell avatar KlingAI di Andrea, reso realistico), la persona AI di @you.didnot.know (decisione di Andrea del 14/12/2026, prova di un mese).
+"""Yara Soleil (già Mina e Mila; dal 15/12/2026 il volto e il corpo sono quelli dell avatar KlingAI di Andrea, reso realistico), la persona AI di @you.didnot.know (decisione di Andrea del 14/12/2026, prova di un mese).
 
 Un post: idea (Claude) -> foto (Nano Banana 3 edit con le due foto di riferimento; FLUX scartato il 14/12/2026 perché la invecchiava) -> controllo
 (Claude guarda la foto intera e due metà a piena risoluzione) -> per i Reel, clip MiniMax H3 e
