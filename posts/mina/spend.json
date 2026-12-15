@@ -1,6 +1,6 @@
 {
   "2026-12": {
-    "total": 10.1069,
+    "total": 10.4499,
     "calls": [
       {
         "at": "2026-12-14 17:00",
@@ -296,6 +296,11 @@
         "at": "2026-12-15 16:30",
         "what": "Bozza reel selfie 5 s (Kling 4.5 preview 480p, prezzo di listino; ordine di Andrea: try a reel now)",
         "cost": 0.245
+      },
+      {
+        "at": "2026-12-15 18:00",
+        "what": "Bozza camminata sulla spiaggia 7 s dall'avatar (Kling 4.5 preview 480p, prezzo di listino; ordine di Andrea: Yes, from the avatar). Due foto Seedream rifiutate dal filtro: costo non indicato nella risposta, al massimo 0,153 $ in tutto",
+        "cost": 0.343
       }
     ]
   }
