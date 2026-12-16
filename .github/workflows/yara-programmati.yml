@@ -1,0 +1,51 @@
+name: Yara programmati
+
+# Carosello di Natale: venerdì 25/12/2026 alle 17:30 italiane (16:30 UTC).
+# GitHub può partire in ritardo: si avvia prima e aspetta l'ora giusta; il secondo avvio è di riserva.
+on:
+  schedule:
+    - cron: "7 13 25 12 *"
+    - cron: "7 15 25 12 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yara-programmati
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      DAY: "2026-12-25"
+      AT: "2026-12-25 16:30:00 UTC"
+    steps:
+      - name: Aspetta l'ora
+        if: github.event_name == 'schedule'
+        run: |
+          [ "$(date -u +%F)" = "$DAY" ] || { echo "Non è il giorno"; exit 1; }
+          s=$(( $(date -u -d "$AT" +%s) - $(date -u +%s) )); [ $s -gt 0 ] && sleep $s; date -u
+      - uses: actions/checkout@v5
+        with:
+          ref: mina-prova
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install "anthropic>=0.70" "requests>=2.31" "pillow>=10.0" "imageio-ffmpeg>=0.5"
+      - name: Prova (a mano) o pubblica (programmato)
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/mina-prova
+        run: python -m bot.programmato ${{ github.event_name == 'schedule' && 'publish' || 'check' }} "$DAY"
+      - name: Salva
+        if: always() && github.event_name == 'schedule'
+        run: |
+          git config user.name "instagram-bot"
+          git config user.email "instagram-bot@users.noreply.github.com"
+          git add -A posts
+          git diff --cached --quiet || git commit -m "Yara: post programmato"
+          git push || (git pull --rebase origin mina-prova && git push)
