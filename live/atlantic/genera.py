@@ -127,7 +127,8 @@ def render(html: str, png: Path) -> None:
         for prova in range(3):  # Chrome headless a volte esce con errore: si riprova
             png.unlink(missing_ok=True)
             try:
-                subprocess.run(cmd, timeout=120, capture_output=True)
+                # niente pipe: un processo figlio di Chrome rimasto aperto terrebbe la pipe e il giro resterebbe appeso
+                subprocess.run(cmd, timeout=120, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
             except subprocess.TimeoutExpired:
                 continue
             if png.exists() and png.stat().st_size > 100_000:

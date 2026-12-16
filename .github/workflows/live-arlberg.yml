@@ -51,6 +51,20 @@ jobs:
           python-version: "3.12"
       - run: pip install requests pillow
 
+      # Volti per le Story: repository privato, letto con un token in sola lettura. Sta fuori dalla cartella del
+      # repository, così non finisce nei commit. Senza segreto, o se il clone fallisce, le Story escono senza volti.
+      - name: Volti
+        env:
+          GH_TOKEN: ${{ secrets.PBS_VOLTI_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "PBS_VOLTI_TOKEN assente: Story senza volti"; exit 0; fi
+          D="$RUNNER_TEMP/volti"
+          if gh repo clone visibellibusiness-ai/pickleballspot-volti "$D" -- --depth 1 --quiet >/dev/null 2>&1; then
+            echo "LIVE_VOLTI=$D" >> "$GITHUB_ENV"; echo "volti pronti"
+          else
+            rm -rf "$D"; echo "::warning::repository dei volti non leggibile: Story senza volti"
+          fi
+
       - name: Prova
         if: inputs.prova
         env:
@@ -60,7 +74,8 @@ jobs:
           PROVA=1 python -m live.pubblica
           bash live/avviso.sh "Live score dry run" "Cloud dry run finished. Nothing was published."
 
-      - if: inputs.prova
+      # gli artefatti sono visibili a tutti: le Story di prova si caricano solo se sono senza volti
+      - if: inputs.prova && env.LIVE_VOLTI == ''
         uses: actions/upload-artifact@v4
         with:
           name: prova-storie

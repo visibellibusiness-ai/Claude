@@ -19,6 +19,7 @@ import re
 import sys
 from pathlib import Path
 
+from live import volti as facce
 from live.adapters import get_adapter
 import time
 
@@ -84,8 +85,16 @@ def card(m: Match, known: dict, overrides: dict) -> str:
             + row(b, gb, ga, False) + '</div>')
 
 
-def page(cfg: dict, chip: str, title: str, foot: str, cards: list[str]) -> str:
+# posizioni verticali (px): template senza volti / con volti (tavola P1 approvata)
+POS = {False: {"logo": 254, "chip": 544, "chip_h": 56, "chip_px": 34, "titolo": 624, "sotto": 790, "schede": 884, "vuoto": 40,
+               "linea": 1482, "piede": 1525, "live": 1587, "credito": 1707},
+       True: {"logo": 250, "chip": 448, "chip_h": 64, "chip_px": 40, "titolo": 536, "sotto": 702, "schede": 786, "vuoto": 24,
+              "linea": 1354, "piede": 1397, "live": 1459, "credito": 1576}}
+
+
+def page(cfg: dict, chip: str, title: str, foot: str, cards: list[str], con_volti: bool = False) -> str:
     n = cfg["notte"]
+    y = POS[con_volti]
     # regola di Andrea (3 e 5/11/2026, ribadita 11/12/2026): ogni Story ha SEMPRE la foto di
     # sfondo al 35%, solo foto (niente loghi dentro), di Andrea o con diritti. Senza foto non si genera.
     foto_rel = n.get("foto")
@@ -100,15 +109,15 @@ def page(cfg: dict, chip: str, title: str, foot: str, cards: list[str]) -> str:
 <style>body{{margin:0}}</style></head><body>
 <div style="width: 1080px; height: 1920px; position: relative; overflow: hidden; background: {n.get('sfondo', '#000000')}; color: #FFFFFF">
   <img src="{foto}" alt="" style="position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; object-position: {n.get('foto_posizione', 'center')}; opacity: {n.get('foto_opacita', 0.35)}; transform: scale({n.get('foto_zoom', 1)}); transform-origin: {n.get('foto_origine_zoom', 'center bottom')}">
-  <img src="{logo}" alt="" style="position: absolute; left: 96px; top: 254px; width: {n.get('logo_larghezza', 300)}px; {n.get('logo_css', '')}">
-  <div style="position: absolute; left: 96px; top: 544px; height: 56px; padding: 0 28px; display: flex; align-items: center; background: #FFFF00; color: #000000; border-radius: 28px; font-family: 'Figtree', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 1px; text-transform: uppercase">{html.escape(chip)}</div>
-  <div class="tt" style="position: absolute; left: 92px; top: 624px; width: 900px; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 128px; line-height: 1; letter-spacing: -2px; white-space: nowrap">{html.escape(title)}</div>
-  <div style="position: absolute; left: 96px; top: 790px; font-family: 'Figtree', sans-serif; font-weight: 500; font-size: 40px; line-height: 1.3; color: #D9D9D9">{html.escape(n['sottotitolo'])}</div>
-  <div style="position: absolute; left: 96px; top: 884px; width: 888px; display: flex; flex-direction: column; gap: 40px">{''.join(cards)}</div>
-  <div style="position: absolute; left: 96px; top: 1482px; width: 888px; height: 2px; background: #262626"></div>
-  <div style="position: absolute; left: 96px; top: 1525px; width: 888px; font-family: 'Figtree', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 3px; text-transform: uppercase; line-height: 1; white-space: nowrap"><span class="ft">{html.escape(foot)}</span></div>
-  <div style="position: absolute; left: 96px; top: 1707px; width: 888px; font-family: 'Figtree', sans-serif; font-weight: 500; font-size: 26px; line-height: 1; color: #FFFFFF; white-space: nowrap">{html.escape(n['disclaimer'])}</div>
-  <img class="lsc" src="{livescore}" style="position: absolute; left: 85px; top: 1587px; width: 580px">
+  <img src="{logo}" alt="" style="position: absolute; left: 96px; top: {y["logo"]}px; width: {n.get('logo_larghezza', 300)}px; {n.get('logo_css', '')}">
+  <div style="position: absolute; left: 96px; top: {y["chip"]}px; height: {y["chip_h"]}px; padding: 0 28px; display: flex; align-items: center; background: #FFFF00; color: #000000; border-radius: 32px; font-family: 'Figtree', sans-serif; font-weight: 700; font-size: {y["chip_px"]}px; letter-spacing: 1px; text-transform: uppercase">{html.escape(chip)}</div>
+  <div class="tt" style="position: absolute; left: 92px; top: {y["titolo"]}px; width: 900px; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 128px; line-height: 1; letter-spacing: -2px; white-space: nowrap">{html.escape(title)}</div>
+  <div style="position: absolute; left: 96px; top: {y["sotto"]}px; font-family: 'Figtree', sans-serif; font-weight: 500; font-size: 40px; line-height: 1.3; color: #D9D9D9">{html.escape(n['sottotitolo'])}</div>
+  <div style="position: absolute; left: 96px; top: {y["schede"]}px; width: 888px; display: flex; flex-direction: column; gap: {y["vuoto"]}px">{''.join(cards)}</div>
+  <div style="position: absolute; left: 96px; top: {y["linea"]}px; width: 888px; height: 2px; background: #262626"></div>
+  <div style="position: absolute; left: 96px; top: {y["piede"]}px; width: 888px; font-family: 'Figtree', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 3px; text-transform: uppercase; line-height: 1; white-space: nowrap"><span class="ft">{html.escape(foot)}</span></div>
+  <div style="position: absolute; left: 96px; top: {y["credito"]}px; width: 888px; font-family: 'Figtree', sans-serif; font-weight: 500; font-size: {n.get('disclaimer_px', 26)}px; line-height: 1; color: #FFFFFF; white-space: nowrap">{html.escape(n['disclaimer'])}</div>
+  <img class="lsc" src="{livescore}" style="position: absolute; left: 85px; top: {y["live"]}px; width: 580px">
 </div>
 <script>
 // caso limite dei nomi: si scende fino a 40 px su una riga; se non basta, a capo dopo " / "
@@ -122,6 +131,7 @@ document.fonts.ready.then(() => {{
     if (el.innerHTML.includes(' / ')) {{ el.innerHTML = el.innerHTML.replace(' / ', ' /<br>'); el.style.whiteSpace = 'normal'; fit(el, 44, 34); }}
   }});
   document.querySelectorAll('.tt').forEach(el => fit(el, 128, 96));
+  document.querySelectorAll('.nm2').forEach(el => fit(el, 40, 34));
   // spazi del blocco in basso a passo regolare di 44 px (linea, piede, logo, disclaimer), Andrea 11/12/2026
   // «add more vertical space within the bottom elements»; blocco contenuti alzato di 16 px.
   // piede su UNA riga sopra il logo LiveScore (580 px, in basso a sinistra, sopra il disclaimer):
@@ -137,6 +147,9 @@ def stories(cfg: dict, snap) -> dict[str, str]:
     """{nome Story: html} di tutte le Story che i dati permettono adesso."""
     known, overrides = snap.surnames, cfg.get("cognomi", {})
     out: dict[str, str] = {}
+    volti = facce.carica(cfg)
+    con = volti is not None
+    scheda = lambda m: facce.card(m, known, cfg, volti) if con else card(m, known, overrides)
     for event, ms in snap.by_event().items():
         chip = short_event(event, cfg)
         ev = re.sub(r"[^a-z0-9]+", "-", chip.lower()).strip("-")
@@ -152,7 +165,7 @@ def stories(cfg: dict, snap) -> dict[str, str]:
                 quali = f"{da}-{a}" if a > da else f"{da}"
                 foot = f"{PHASE_FOOT.get(phase, phase)} · Live results" + (f" · {quali} of {len(rows)}" if len(chunks) > 1 else "")
                 out[f"{ev}-{phase.replace(' ', '_')}-{i}"] = page(
-                    cfg, chip, PHASE_TITLE.get(phase, phase), foot, [card(m, known, overrides) for m in ch])
+                    cfg, chip, PHASE_TITLE.get(phase, phase), foot, [scheda(m) for m in ch], con)
         for phase in cfg.get("match_stories", []):
             for m in ms:
                 if m.phase == phase and m.finished and not m.tbd:
@@ -160,7 +173,7 @@ def stories(cfg: dict, snap) -> dict[str, str]:
                     foot = f"{PHASE_FOOT.get(phase, phase)} · " + ("Live result" if phase in ("finale", "terzo posto") else "Live results")
                     mid = re.sub(r"[^A-Za-z0-9]+", "-", m.match_id.split("|")[-1]).strip("-")
                     out[f"{ev}-{phase.replace(' ', '_')}-{mid}"] = page(
-                        cfg, chip, PHASE_TITLE.get(phase, phase), foot, [card(m, known, overrides)])
+                        cfg, chip, PHASE_TITLE.get(phase, phase), foot, [scheda(m)], con)
     return out
 
 

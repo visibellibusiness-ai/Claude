@@ -15,15 +15,18 @@
     "semifinali"
   ],
   "notte": {
-    "sfondo": "#00102E",
-    "logo": "live/tornei/assets/rta-arlberg/logo_rta_negativo.webp",
-    "logo_larghezza": 380,
+    "sfondo": "#000000",
+    "logo": "live/tornei/assets/rta-arlberg/logo_arlberg_championship_white.webp",
+    "logo_larghezza": 420,
     "logo_css": "",
-    "foto": "live/tornei/assets/rta-arlberg/foto_court1.jpg",
+    "foto": "live/tornei/assets/rta-arlberg/foto_hall_rta.jpg",
     "foto_posizione": "center",
     "foto_opacita": 0.35,
     "sottotitolo": "RTA European Finals · St. Anton am Arlberg",
-    "disclaimer": "Event logo and trademarks belong to their owners. Editorial use only.",
+    "disclaimer_px": 20,
+    "volti": "volti_arlberg.json",
+    "iniziali": ["Thell-Lenntorp"],
+    "disclaimer": "Logo © RTA Pickleball Tour. Photos: PickleballSpot / RTA Pickleball Tour. Editorial use only.",
     "categorie": {
       "APC Women's Singles, 5.0+ OPEN": "Women's Singles",
       "APC Men's Singles, 5.0+ OPEN": "Men's Singles",
@@ -33,7 +36,7 @@
     }
   },
   "fonti_identita": {
-    "logo": "https://rtapickleballtour.com/wp-content/uploads/2024/11/RTA_logo_rgb_negativ.webp (scelto da Andrea il 14/12/2026)",
+    "logo": "https://rtapickleballtour.com/wp-content/uploads/2024/11/logo_arlberg_pickleball_championship_white_500x184px-300x110.webp (scelto da Andrea il 16/12/2026; sfondo nero, stesso giorno)",
     "colori": "arlberg-pickleball.com, variabili CSS del tema: navy #00102E, magenta #C41F73"
   },
   "handles": {
