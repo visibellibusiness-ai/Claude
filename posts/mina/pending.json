@@ -1,0 +1,16 @@
+{
+  "series": "mina",
+  "date": "20261216-car-wash",
+  "format": "reel",
+  "topic": "Car wash on a sunny day",
+  "caption": "Car wash day 🧽\n\n#carwash #sunnyday #lifestyle #aiinfluencer #virtualinfluencer",
+  "images": [
+    "posts/mina/posts/20261216-car-wash/cover.jpg"
+  ],
+  "video": "posts/mina/posts/20261216-car-wash/reel.mp4",
+  "alt_texts": [
+    "A smiling woman with a black ponytail and a black bikini washes a car with a green mitt on a sunny day."
+  ],
+  "ai": true,
+  "cost_month_so_far": 0
+}
