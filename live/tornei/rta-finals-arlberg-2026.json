@@ -1,56 +1,76 @@
 {
- "attivo": false,
- "adapter": "tournated",
- "base_url": "https://play.rtapickleballtour.com/tournament/8525",
- "tournament": "RTA European Finals 2026 - Arlberg Pickleball Championship",
- "slug": "rta-finals-arlberg-2026",
- "date": "2026-12-18/2026-12-20",
- "events": [],
- "match_stories": [
-  "terzo posto",
-  "finale"
- ],
- "phase_stories": [
-  "quarti",
-  "semifinali"
- ],
- "notte": {
-  "sfondo": "#00102E",
-  "logo": "live/tornei/assets/rta-arlberg/logo_arlberg.png",
-  "logo_larghezza": 380,
-  "logo_css": "filter: brightness(0) invert(1);",
-  "sottotitolo": "RTA European Finals · St. Anton am Arlberg",
-  "disclaimer": "Event logo and trademarks belong to their owners. Editorial use only.",
-  "categorie": {
-   "APC Women's Singles, 5.0+ OPEN": "Women's Singles",
-   "APC Men's Singles, 5.0+ OPEN": "Men's Singles",
-   "APC Women's Doubles, 5.0+ OPEN": "Women's Doubles",
-   "APC Men's Doubles, 5.0+ OPEN": "Men's Doubles",
-   "APC Mixed Doubles, 5.0+ OPEN": "Mixed Doubles"
-  }
- },
- "fonti_identita": {
-  "logo": "https://arlbergpickleball.b-cdn.net/wp-content/uploads/2024/02/logo_arlberg_pickleball_championship_black_500x184px-1.webp (reso bianco)",
-  "colori": "arlberg-pickleball.com, variabili CSS del tema: navy #00102E, magenta #C41F73"
- },
- "handles": {
-  "Louis Laville": "@louislaville.pb",
-  "Ben Cawston": "@ben_cawston",
-  "Bakó Bálint": "@bakobalint_pb",
-  "Thaddea Lock": "@thaddea23",
-  "David Illescas Cases": "@david.illescas.cases",
-  "Karina Zustakova": "@k_zustakova",
-  "Caroline Nothnagel": "@car0_racketsports",
-  "Pep Canyadell": "@pepcanyadell",
-  "Jesus Garcia Garre": "@jesusgarciagarre",
-  "Evie Kenna": "@pickleball.evie",
-  "Joshua Bright": "@joshbrightpb",
-  "Katherine Serrano": "@serranokatty"
- },
- "cognomi": {
-  "Bakó Bálint": "Bakó",
-  "Rachel Mccrae": "McCrae",
-  "Kristina Anna Jensen": "Kristina Anna Jensen"
- },
- "fonte_handles": "archivio giocatori locale: handle_instagram_rta_arlberg_2026.json (solo taggabile true; aggiornato da Database giocatori)"
+  "attivo": false,
+  "adapter": "tournated",
+  "base_url": "https://play.rtapickleballtour.com/tournament/8525",
+  "tournament": "RTA European Finals 2026 - Arlberg Pickleball Championship",
+  "slug": "rta-finals-arlberg-2026",
+  "date": "2026-12-18/2026-12-20",
+  "events": [],
+  "match_stories": [
+    "terzo posto",
+    "finale"
+  ],
+  "phase_stories": [
+    "quarti",
+    "semifinali"
+  ],
+  "notte": {
+    "sfondo": "#00102E",
+    "logo": "live/tornei/assets/rta-arlberg/logo_rta_negativo.webp",
+    "logo_larghezza": 380,
+    "logo_css": "",
+    "foto": "live/tornei/assets/rta-arlberg/foto_court1.jpg",
+    "foto_posizione": "center",
+    "foto_opacita": 0.35,
+    "sottotitolo": "RTA European Finals · St. Anton am Arlberg",
+    "disclaimer": "Event logo and trademarks belong to their owners. Editorial use only.",
+    "categorie": {
+      "APC Women's Singles, 5.0+ OPEN": "Women's Singles",
+      "APC Men's Singles, 5.0+ OPEN": "Men's Singles",
+      "APC Women's Doubles, 5.0+ OPEN": "Women's Doubles",
+      "APC Men's Doubles, 5.0+ OPEN": "Men's Doubles",
+      "APC Mixed Doubles, 5.0+ OPEN": "Mixed Doubles"
+    }
+  },
+  "fonti_identita": {
+    "logo": "https://rtapickleballtour.com/wp-content/uploads/2024/11/RTA_logo_rgb_negativ.webp (scelto da Andrea il 14/12/2026)",
+    "colori": "arlberg-pickleball.com, variabili CSS del tema: navy #00102E, magenta #C41F73"
+  },
+  "handles": {
+    "Louis Laville": "@louislaville.pb",
+    "Ben Cawston": "@ben_cawston",
+    "Bakó Bálint": "@bakobalint_pb",
+    "Thaddea Lock": "@thaddea23",
+    "Karina Zustakova": "@k_zustakova",
+    "Caroline Nothnagel": "@car0_racketsports",
+    "Pep Canyadell": "@pepcanyadell",
+    "Jesus Garcia Garre": "@jesusgarciagarre",
+    "Evie Kenna": "@pickleball.evie",
+    "Joshua Bright": "@joshbrightpb",
+    "Katherine Serrano": "@serranokatty",
+    "Mireia Recasens": "@mrh.sport",
+    "Ignasi De Rueda": "@derru98",
+    "Jorge Rodriguez Agudo": "@gio_rdguez99",
+    "María Fernandez Costantino": "@mariacostantino.pb",
+    "María Pintor Rodríguez": "@pinti_pickleball",
+    "Eleana Rodino": "@eleanarod_pb",
+    "James Chaudry": "@jameschaudry",
+    "Klara Thell-Lenntorp": "@klara.pickleball",
+    "Alma Thell-Lenntorp": "@almathelllenntorp",
+    "Charles Bowen-Rayner": "@charlesbr_pb",
+    "James Lofthouse": "@james_lofthouse10",
+    "Flynn Crosthwaite": "@flynnpickleball",
+    "Felix Grunert": "@fexx_7",
+    "Rosen Naydenov": "@ronynaydenov98",
+    "Emilia Richter": "@_emilia_richter_",
+    "Claudia Caymel": "@ccaymel",
+    "Rachel Mccrae": "@rachelmccrae99",
+    "Mathilde Sarcelet": "@mathilde.sarcelet"
+  },
+  "cognomi": {
+    "Bakó Bálint": "Bakó",
+    "Rachel Mccrae": "McCrae",
+    "Kristina Anna Jensen": "Kristina Anna Jensen"
+  },
+  "fonte_handles": "archivio giocatori locale: handle_instagram_rta_arlberg_2026.json (solo certezza alta e taggabile true, regola dell'11/12; allineato il 14/12/2026)"
 }

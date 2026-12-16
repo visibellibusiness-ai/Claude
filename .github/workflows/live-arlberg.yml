@@ -1,0 +1,116 @@
+name: Live torneo con tag
+
+# Giro live nel cloud: render -> immagini online -> mail -> Story con tag -> mail di esito.
+# Parte da solo il 18-20/12 (anche a Mac spento) e a mano. Un giro ogni 10 minuti; ogni run dura al massimo 5 ore e mezza,
+# mai oltre le 21:00 di Vienna, e il successivo (in attesa nella coda) gli dà il cambio.
+# Pubblica solo con "attivo": true nel file del torneo. Fermare: "Disable workflow" nella pagina Actions e annullare
+# il run in corso (annullare il run da solo non basta: il cron successivo riparte), oppure "attivo": false.
+on:
+  schedule:
+    # ora UTC (Vienna = UTC+1): ogni 30 minuti dalle 07:07 alle 20:37 di Vienna, così un cron in ritardo o saltato è coperto.
+    # GitHub tiene in attesa un solo run alla volta: quelli in più risultano "cancelled", è normale.
+    - cron: "7,37 6-19 18-20 12 *"
+  workflow_dispatch:
+    inputs:
+      config:
+        type: string
+        default: "live/tornei/rta-finals-arlberg-2026.json"
+      fino_alle:
+        description: "HH:MM (Vienna) a cui finire; vuoto = 5 ore e mezza, mai oltre le 21:00"
+        type: string
+        default: ""
+      prova:
+        description: "Prova: rende le Story di un torneo passato, niente pubblicazione"
+        type: boolean
+        default: true
+      prova_url:
+        type: string
+        default: "https://play.rtapickleballtour.com/tournament/8509"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-con-tag
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      CHROME: google-chrome
+      LIVE_CONFIG: ${{ inputs.config || 'live/tornei/rta-finals-arlberg-2026.json' }}
+      GH_TOKEN: ${{ secrets.GH_PAT }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}   # sempre l'ultimo stato, anche per un run rimasto in attesa
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow
+
+      - name: Prova
+        if: inputs.prova
+        env:
+          BASE_URL: ${{ inputs.prova_url }}
+        run: |
+          python -m live.notte "$LIVE_CONFIG" --prova prova-storie --base-url "$BASE_URL"
+          PROVA=1 python -m live.pubblica
+          bash live/avviso.sh "Live score dry run" "Cloud dry run finished. Nothing was published."
+
+      - if: inputs.prova
+        uses: actions/upload-artifact@v4
+        with:
+          name: prova-storie
+          path: prova-storie
+
+      - name: Live
+        if: ${{ !inputs.prova }}
+        env:
+          IG_USER_ID: ${{ secrets.PBS_IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.PBS_IG_ACCESS_TOKEN }}
+          BRANCH: ${{ github.ref_name }}
+          FINO_ALLE: ${{ inputs.fino_alle }}
+        run: |
+          [ -n "$IG_USER_ID" ] && [ -n "$IG_ACCESS_TOKEN" ] || { echo "::error::Chiavi PBS_IG_* mancanti"; exit 1; }
+          git config user.name "live-tornei"
+          git config user.email "live-tornei@users.noreply.github.com"
+          SLUG=$(python3 -c "import json,os; print(json.load(open(os.environ['LIVE_CONFIG']))['slug'])")
+          # un cron di un altro anno (o fuori date) non deve pubblicare nulla
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            python3 -c 'import json,os,sys,datetime as d,zoneinfo as z; a,b=json.load(open(os.environ["LIVE_CONFIG"]))["date"].split("/"); t=d.datetime.now(z.ZoneInfo("Europe/Vienna")).date().isoformat(); sys.exit(0 if a<=t<=b else 1)' || { echo "fuori dalle date del torneo"; exit 0; }
+          fi
+          FINE=$(python3 -c 'import os,datetime as d,zoneinfo as z; n=d.datetime.now(z.ZoneInfo("Europe/Vienna")); h=os.environ.get("FINO_ALLE",""); at=lambda x: n.replace(hour=int(x.split(":")[0]),minute=int(x.split(":")[1]),second=0,microsecond=0); e=at(h) if h else min(n+d.timedelta(hours=5,minutes=30),at("21:00")); print(int(min(e,n+d.timedelta(hours=5,minutes=30)).timestamp()))')
+          echo "fine del run: $(python3 -c 'import sys,datetime as d,zoneinfo as z; print(d.datetime.fromtimestamp(int(sys.argv[1]),z.ZoneInfo("Europe/Vienna")).strftime("%H:%M"))' "$FINE") (Vienna)"
+          STOP="To stop: open $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/workflows/live-arlberg.yml, choose Disable workflow, then cancel the running run."
+          in_coda() { python3 -c "import json,os; p='live/state/$SLUG.json'; print(len(json.load(open(p)).get('queue',[])) if os.path.exists(p) else 0)"; }
+          salva() { git add "live/state/$SLUG.json" "posts/live/$SLUG" 2>/dev/null
+                    git diff --cached --quiet || git commit -q -m "$1" || return 1
+                    # si spinge sempre: recupera anche un commit rimasto indietro da un giro precedente
+                    git pull -q --rebase --autostash origin "$BRANCH" && git push -q origin HEAD:"$BRANCH"; }
+          while [ "$(date +%s)" -lt "$FINE" ]; do
+            git pull -q --rebase --autostash origin "$BRANCH" || git rebase --abort 2>/dev/null || true
+            python3 -c "import json,os,sys; sys.exit(0 if json.load(open(os.environ['LIVE_CONFIG'])).get('attivo') else 1)" || { echo "torneo non attivo: mi fermo"; break; }
+            if python -m live.notte "$LIVE_CONFIG"; then
+              N=$(in_coda)
+              if [ "$N" != "0" ]; then
+                if salva "Live: nuove Story"; then
+                  SHA=$(git rev-parse HEAD); sleep 20
+                  bash live/avviso.sh "Live score: publishing $N Stories now" "Publishing now on @pickleball.spot ($SLUG). $STOP"
+                  OUT=$(MEDIA_BASE_URL="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$SHA" python -m live.pubblica 2>&1) || true
+                  echo "$OUT"
+                  salva "Live: stato dopo pubblicazione" || echo "::error::stato non salvato"
+                  R=$(in_coda)
+                  bash live/avviso.sh "Live score: $((N-R)) published, $R still in queue" "$(echo "$OUT" | grep -E 'Story pubblicata|warning')
+          $STOP"
+                else
+                  echo "::warning::push non riuscito: niente pubblicato in questo giro"; git rebase --abort 2>/dev/null || true
+                fi
+              fi
+            else
+              echo "::warning::render o lettura risultati non riusciti: riprovo al prossimo giro"
+            fi
+            sleep 600
+          done

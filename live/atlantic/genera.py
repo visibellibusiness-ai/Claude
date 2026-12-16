@@ -15,6 +15,7 @@ Uscita: posts/live/atlantic-cup-2026/*.png; coda in live/state/atlantic-cup-2026
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -26,7 +27,7 @@ DATI = HERE / "dati.json"
 SLUG = "atlantic-cup-2026"
 OUT = ROOT / "posts" / "live" / SLUG
 STATE = ROOT / "live" / "state" / f"{SLUG}.json"
-CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+CHROME = os.environ.get("CHROME") or "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 EVENT = "APP Atlantic Cup presented by Discover"
 CHIP = "USA vs Europe"
@@ -119,7 +120,7 @@ def render(html: str, png: Path) -> None:
     with tempfile.TemporaryDirectory() as d:
         src = Path(d) / "s.html"
         src.write_text(html)
-        cmd = [CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars",
+        cmd = [CHROME, *(["--no-sandbox"] if os.environ.get("CHROME") else []), "--headless=new", "--disable-gpu", "--hide-scrollbars",
                "--allow-file-access-from-files", "--window-size=1080,1920",
                f"--user-data-dir={d}/profilo", "--virtual-time-budget=6000",
                f"--screenshot={png}", src.as_uri()]
