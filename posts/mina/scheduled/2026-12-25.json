@@ -1,0 +1,24 @@
+{
+  "series": "mina",
+  "date": "20261225-christmas",
+  "format": "carousel",
+  "topic": "Merry Christmas from Yara",
+  "caption": "Merry Christmas from your favourite pixels 🎄\n\n#merrychristmas #santahat #christmasmorning #aiinfluencer #virtualinfluencer",
+  "images": [
+    "posts/mina/posts/20261225-christmas/slide1.jpg",
+    "posts/mina/posts/20261225-christmas/slide2.jpg",
+    "posts/mina/posts/20261225-christmas/slide3.jpg",
+    "posts/mina/posts/20261225-christmas/slide4.jpg",
+    "posts/mina/posts/20261225-christmas/slide5.jpg"
+  ],
+  "video": null,
+  "alt_texts": [
+    "AI-generated image of Yara in a red Santa dress and hat, laughing on a white bed.",
+    "AI-generated image of Yara in a red Santa dress, winking and holding her Santa hat.",
+    "AI-generated image of Yara in a red Santa dress and hat, smiling with her chin on her hands.",
+    "AI-generated image of Yara in a red Santa dress and hat, blowing a kiss.",
+    "AI-generated image of Yara in a red Santa dress and hat, taking a mirror selfie."
+  ],
+  "ai": true,
+  "cost_month_so_far": 0
+}
