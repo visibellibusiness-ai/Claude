@@ -42,6 +42,7 @@ jobs:
       CHROME: google-chrome
       LIVE_CONFIG: ${{ inputs.config || 'live/tornei/rta-finals-arlberg-2026.json' }}
       GH_TOKEN: ${{ secrets.GH_PAT }}
+      MAIL_TOKEN: ${{ secrets.PBS_MAIL_TOKEN }}   # solo per le mail di live/avviso.sh
     steps:
       - uses: actions/checkout@v5
         with:
